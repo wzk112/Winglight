@@ -1,5 +1,7 @@
 # Winglight
 
+![Winglight 1.7.0 · 大韩航空 747-8i、宿务太平洋 A330-900 与乐桃 A321neo](docs/releases/1.7.0-cover.jpg)
+
 Winglight 是一款用 SwiftUI 和 Metal 构建的飞机三维可视化应用。Mac 版支持 **18 种机型、31 套模型装配和 350 个机型与涂装组合**，可以观察外部灯光、几何遮挡、日照、天气和飞行动效。
 
 Native macOS aircraft visualizer with 18 aircraft types and 350 liveries. The 1.7.0 release includes a separate package of 41 self-contained glTF 2.0 aircraft scenes. See the [license notes](docs/EXPANSION_RIGHTS.md) before using the models.
@@ -18,7 +20,7 @@ Native macOS aircraft visualizer with 18 aircraft types and 350 liveries. The 1.
 
 本次新增 9 种机型和 41 个组合，覆盖 24 家航司。可按航司检索机型，切换对应发动机、翼尖或舱门布局。机型和航司详见 [本次新增清单与参考资料](docs/EXPANSION_FLEETS.md) 和 [完整涂装表](LIVERY_CATALOG.csv)。日本越洋航空 E190 为概念涂装。
 
-### 独立模型包
+### [独立模型包与导入说明](docs/GLB.md)
 
 将 GLB 压缩包解压，打开 `index.html` 查看四个视角并对比涂装。模型以米为单位，内嵌贴图并保留独立风扇节点。已通过 Khronos 校验和 Blender 复导入，未在 UE5 内实测。
 
