@@ -13,6 +13,7 @@ import WinglightCore
         guard let device=MTLCreateSystemDefaultDevice() else { return }
         let state=AppState();state.environment = .day;state.solar.followsClock=false
         state.auditUnlit=CommandLine.arguments.contains("--audit-unlit")
+        state.auditSoftbox=CommandLine.arguments.contains("--audit-softbox")
         state.focus=true;state.quality = .balanced;state.flightMotion=false;state.backgroundMotion=true;state.backdrop = .studio;state.qaTime=0.22
         let args=CommandLine.arguments
         let engines=args.contains("--engine-details") || args.contains("--engine-paints")
@@ -49,16 +50,32 @@ import WinglightCore
             else {
                 var images=[String]()
                 let angles=engines ? (engineDetails ? ["outer-left","outer-right","front-left","front-right","inner-left","inner-right","rear-left","rear-right","under-left","under-right"] : ["outer-left","outer-right"]) : (details ? ["cockpit-left","cockpit-right","forward-left","forward-right","mid-left","mid-right","aft-left","aft-right","wing-left","wing-right","belly"] : ["left","right","nose","tail"])
-                for angle in angles {
+                let geometry=state.sceneGeometry
+                // Use the signed mesh axes so each 747 nacelle gets an
+                // independent detail shot, not a view halfway between fans.
+                let shots = angles.flatMap { angle -> [(String,SIMD2<Float>?)] in
+                    guard engines,let centers=geometry.engineCenters,centers.count==4 else { return [(angle,nil)] }
+                    let sign: Double=angle.hasSuffix("left") ? -1 : 1
+                    let axes=centers.filter { $0.count==2 && $0[0]*sign>0 }.sorted { abs($0[0])<abs($1[0]) }
+                    return axes.enumerated().map { i,axis in
+                        let label=i==0 ? "inboard" : "outboard"
+                        let suffix=sign<0 ? "-left" : "-right"
+                        let name=String(angle.dropLast(suffix.count))+"-"+label+suffix
+                        return (name,SIMD2<Float>(Float(axis[0]),Float(axis[1])))
+                    }
+                }
+                for (angle,axis) in shots {
                     state.auditCameraTarget=nil
                     if engines,let (buffer,count)=renderer.models[state.assetID] {
                         let vertices=buffer.contents().bindMemory(to:Float.self,capacity:count*16)
                         let side: Float=angle.hasSuffix("left") ? -1 : 1
                         var low=SIMD3<Float>(repeating:.greatestFiniteMagnitude),high = -low
                         for i in 0..<count where vertices[i*16+15]==6 && vertices[i*16]*side>0 {
+                            if let axis,simd_distance(axis,SIMD2(vertices[i*16+8],vertices[i*16+9]))>0.0001 { continue }
                             let p=SIMD3(vertices[i*16],vertices[i*16+1],vertices[i*16+2]);low=simd_min(low,p);high=simd_max(high,p)
                         }
                         let radius=max(high.x-low.x,high.y-low.y)*0.5
+                        guard radius.isFinite && radius>0 else { row["error"]="No fan geometry for "+angle;continue }
                         var center=(low+high)*0.5;center.z+=radius*1.1
                         state.setView(.orbit);state.cameraDistance=Double(radius*10);state.cameraPitch=0.08
                         state.cameraYaw=Double(side)*1.15
@@ -70,13 +87,13 @@ import WinglightCore
                     }
                     else if details {
                         let side: Double=angle.hasSuffix("left") ? -1 : 1
-                        let length=aircraft.length,width=aircraft.bodyWidth
+                        let length=geometry.length,width=geometry.bodyWidth
                         state.setView(.orbit);state.cameraYaw=side * .pi/2;state.cameraPitch=0.08;state.cameraDistance=width*3.3
                         var target=SIMD3<Float>(0,0.5,0)
                         if angle.hasPrefix("cockpit") { target=SIMD3(0,0.7,Float(-length*0.43));state.cameraYaw=side*0.70;state.cameraPitch=0.15;state.cameraDistance=width*2.8 }
                         if angle.hasPrefix("forward") { target.z=Float(-length*0.25) }
                         if angle.hasPrefix("aft") { target.z=Float(length*0.27) }
-                        if angle.hasPrefix("wing") { target=SIMD3(Float(side*aircraft.span*0.22),0,Float(length*0.03));state.cameraYaw=side*0.9;state.cameraPitch=0.8;state.cameraDistance=aircraft.span*0.38 }
+                        if angle.hasPrefix("wing") { target=SIMD3(Float(side*geometry.span*0.22),0,Float(length*0.03));state.cameraYaw=side*0.9;state.cameraPitch=0.8;state.cameraDistance=geometry.span*0.38 }
                         if angle=="belly" { state.cameraYaw=0.6;state.cameraPitch = -0.8;state.cameraDistance=length*0.5 }
                         state.auditCameraTarget=target
                     }

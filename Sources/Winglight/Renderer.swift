@@ -286,7 +286,7 @@ struct AircraftStage: NSViewRepresentable {
     }
     func updateLivery(_ view: OrbitView) {
         let requested=state.livery,aircraft=state.settings.aircraft,asset=state.assetID,geometry=state.sceneGeometry
-        let desired=requested.isNeutral ? Livery.defaultLivery(for:aircraft) : requested
+        let desired=requested.isNeutral ? Livery.atlasReference(for:aircraft) : requested
         let key=aircraft.rawValue+"/"+requested.id
         guard requestedLiveryID != key,let device=view.device,let fallback=fallbackTexture else { return }
         requestedLiveryID=key;liveryRequest?.cancel()
@@ -317,7 +317,7 @@ struct AircraftStage: NSViewRepresentable {
                 if let cachedTextures { atlases=cachedTextures }
                 else {
                     let urls: [URL]
-                    if aircraft.isWidebody { guard let u=desired.atlasURLs,!u.isEmpty,u.count<=16 else { throw NSError(domain:"Winglight",code:4,userInfo:[NSLocalizedDescriptionKey:"涂装图集缺失"]) };urls=u }
+                    if aircraft.usesAtlas { guard let u=desired.atlasURLs,!u.isEmpty,u.count<=16 else { throw NSError(domain:"Winglight",code:4,userInfo:[NSLocalizedDescriptionKey:"涂装图集缺失"]) };urls=u }
                     else { guard let paint=desired.textureURL,let engine=desired.engineURL else { throw NSError(domain:"Winglight",code:4) };urls=[paint,engine] }
                     let loader=MTKTextureLoader(device:device)
                     var result=[MTLTexture]()
@@ -327,7 +327,9 @@ struct AircraftStage: NSViewRepresentable {
                     }
                     atlases=result
                 }
-                let maskURL=WinglightResources.bundle.url(forResource:asset+"-windows",withExtension:"png",subdirectory:"Models") ?? WinglightResources.bundle.url(forResource:aircraft.rawValue+"-windows",withExtension:"png",subdirectory:"Models")
+                let maskURL=[desired.id,asset,aircraft.rawValue].lazy.compactMap {
+                    WinglightResources.bundle.url(forResource:$0+"-windows",withExtension:"png",subdirectory:"Models")
+                }.first
                 let mask=try maskURL.map { try MTKTextureLoader(device:device).newTexture(URL:$0,options:[.SRGB:false,.generateMipmaps:true,.textureStorageMode:MTLStorageMode.private.rawValue]) }
                 guard !request.cancelled else { return }
                 DispatchQueue.main.async {
@@ -339,8 +341,13 @@ struct AircraftStage: NSViewRepresentable {
                         self.sceneTransitionStart=CACurrentMediaTime();self.state.beginSceneTransition(self.sceneTransitionDuration)
                     }
                     self.loadedLivery=desired;self.loadedAsset=asset;self.cacheLivery(desired.id,atlases)
-                    if aircraft.isWidebody { self.atlasTextures=atlases+Array(repeating:fallback,count:16-atlases.count) }
-                    else { self.textures=[atlases[0],atlases[0],atlases[1]] }
+                    if aircraft.usesAtlas {
+                        self.atlasTextures=atlases+Array(repeating:fallback,count:16-atlases.count)
+                        self.textures=Array(repeating:fallback,count:3)
+                    } else {
+                        self.textures=[atlases[0],atlases[0],atlases[1]]
+                        self.atlasTextures=Array(repeating:fallback,count:16)
+                    }
                     self.state.liveryLoading=false;self.state.liveryError=nil
                     self.shadowAircraft=nil;self.visibilityAircraft=nil
                     #if os(macOS)
@@ -391,23 +398,28 @@ struct AircraftStage: NSViewRepresentable {
         let yaw = Float(state.cameraYaw), pitch = Float(state.cameraPitch), distance = Float(state.cameraDistance)
         let target = state.auditCameraTarget ?? SIMD3<Float>(0,1.0,0)
         let direction = SIMD3<Float>(sin(yaw)*cos(pitch),sin(pitch),-cos(yaw)*cos(pitch))
-        let eye = target+direction*distance
+        // A 747 nose can extend beyond the 32 m zoom limit. Keep the eye in
+        // front of the airframe and continue zooming via the projection.
+        let geometry=state.sceneGeometry
+        let extent=Float(max(geometry.length,geometry.span))*0.5+2
+        let eyeDistance=state.auditCameraTarget == nil ? max(distance,extent) : distance
+        let eye = target+direction*eyeDistance
         let z = direction, x = simd_normalize(simd_cross(SIMD3<Float>(0,1,0),z)), y = simd_cross(z,x)
         let view = simd_float4x4(columns:(SIMD4(x.x,y.x,z.x,0),SIMD4(x.y,y.y,z.y,0),SIMD4(x.z,y.z,z.z,0),SIMD4(-simd_dot(x,eye),-simd_dot(y,eye),-simd_dot(z,eye),1)))
         let near: Float = 0.5, far: Float = 400
         var projection: simd_float4x4
         if state.viewPreset == .orbit {
             #if os(iOS)
-            let f = min(1,aspect)/tan(Float.pi/9)
+            let f = min(1,aspect)/tan(Float.pi/9)*(eyeDistance/distance)
             #else
-            let f = 1/tan(Float.pi/9)
+            let f = 1/tan(Float.pi/9)*(eyeDistance/distance)
             #endif
             projection = simd_float4x4(columns:(SIMD4(f/aspect,0,0,0),SIMD4(0,f,0,0),SIMD4(0,0,far/(near-far),-1),SIMD4(0,0,far*near/(near-far),0)))
         } else {
             #if os(iOS)
-            let halfHeight = Float(state.settings.aircraft.length)*0.60*distance/76/min(1,aspect)
+            let halfHeight = Float(geometry.length)*0.60*distance/76/min(1,aspect)
             #else
-            let halfHeight = Float(state.settings.aircraft.length)*0.60*distance/76
+            let halfHeight = Float(geometry.length)*0.60*distance/76
             #endif
             projection = simd_float4x4(columns:(SIMD4(1/(halfHeight*aspect),0,0,0),SIMD4(0,1/halfHeight,0,0),SIMD4(0,0,1/(near-far),0),SIMD4(0,0,near/(near-far),1)))
         }
@@ -470,7 +482,9 @@ struct AircraftStage: NSViewRepresentable {
         let model = modelTransform(),inverse = model.inverse
         var framing = matrix_identity_float4x4
         #if os(macOS)
-        framing.columns.3.x = state.focus ? 0 : Float(246/view.bounds.width)
+        framing.columns.3.x = state.focus ? 0 : min(0.9,Float(246/view.bounds.width))
+        let fit=min(1,Float(w)/Float(h)*(1-framing.columns.3.x))
+        framing.columns.0.x=fit;framing.columns.1.y=fit
         #endif
         let mvp = framing*cameraMVP*model,eye = (inverse*SIMD4(worldEye,1)).xyz,direction = (inverse*SIMD4(worldDirection,0)).xyz
         let orthographic=state.viewPreset != .orbit
@@ -481,7 +495,22 @@ struct AircraftStage: NSViewRepresentable {
         let sunChanged = simd_distance(sunDirection,shadowSun)>0.002 || shadowAircraft != state.assetID
         if sunChanged { shadowSun = sunDirection }
         let matrices = lightMatrices(sunDirection:shadowSun)
-        var meshUniforms = MeshUniforms(mvp:mvp,eye:SIMD4(eye,1),options:SIMD4(state.auditUnlit ? 2 : (state.wireframe ? 1 : 0),state.settings.logo ? 1 : 0,!state.livery.isNeutral && loadedLivery.aircraft == state.settings.aircraft.rawValue ? (loadedLivery.engineTexture == nil ? 1 : 2) : 0,state.settings.aircraft.isWidebody ? 2 : (state.settings.aircraft == .airbus ? 0 : 1)),conditions:SIMD4(Float(state.flightTime),state.environmentValue,state.backgroundWeights.z,state.sunDirection.y),sunlight:SIMD4(sunDirection,state.solar.followsClock && state.solar.position != nil ? 1 : 0),engineGeometry:SIMD4(Float(state.sceneGeometry.engineXY[0]),Float(state.sceneGeometry.engineXY[1]),state.backgroundWeights.w,state.assetID == "b789-genx-cxa" ? 1 : 0),logoSource:SIMD4(SIMD3<Float>(state.sceneGeometry.point("logo")),1),logoTarget:SIMD4(SIMD3<Float>(state.sceneGeometry.point("logoTarget")),1),shadow0:matrices[0],shadow1:matrices[1],sun:matrices[2],weather:state.weatherValue,surface:SIMD4(state.cabinLights ? 1 : 0,windowMask == nil ? 0 : 1,Float(state.backgroundTime),WinglightPlatform.reduceMotion ? 1 : 0),lightning:lightning)
+        let geometry=state.sceneGeometry,aircraft=state.settings.aircraft
+        // options.w selects the mesh ABI. Types 0/1 retain legacy A320/737
+        // samplers, 2 uses atlas slots, and 3 also carries per-engine axes.
+        let materialLayout: Float=aircraft.usesAtlas ? (geometry.engineCenters?.count == 4 ? 3 : 2) : (aircraft == .airbus ? 0 : 1)
+        let paintEnabled = !state.livery.isNeutral && loadedLivery.aircraft == aircraft.rawValue
+        var meshUniforms = MeshUniforms(
+            mvp:mvp,eye:SIMD4(eye,1),
+            options:SIMD4(state.auditUnlit ? 2 : (state.auditSoftbox ? -1 : (state.wireframe ? 1 : 0)),state.settings.logo ? 1 : 0,
+                          paintEnabled ? (loadedLivery.engineTexture == nil ? 1 : 2) : 0,materialLayout),
+            conditions:SIMD4(Float(state.flightTime),state.environmentValue,state.backgroundWeights.z,state.sunDirection.y),
+            sunlight:SIMD4(sunDirection,state.solar.followsClock && state.solar.position != nil ? 1 : 0),
+            engineGeometry:SIMD4(Float(geometry.engineXY[0]),Float(geometry.engineXY[1]),state.backgroundWeights.w,state.assetID == "b789-genx-cxa" ? 1 : 0),
+            logoSource:SIMD4(SIMD3<Float>(geometry.point("logo")),1),logoTarget:SIMD4(SIMD3<Float>(geometry.point("logoTarget")),1),
+            shadow0:matrices[0],shadow1:matrices[1],sun:matrices[2],weather:state.weatherValue,
+            surface:SIMD4(state.cabinLights ? 1 : 0,windowMask == nil ? 0 : 1,Float(state.backgroundTime),WinglightPlatform.reduceMotion ? 1 : 0),
+            lightning:lightning)
         var u = GPUUniforms(size:SIMD2(Float(w),Float(h)),time:Float(state.backgroundTime),environment:state.environmentValue,options:SIMD4(state.backdrop.index,state.grid && !state.focus ? 1 : 0,Float(Lighting.peak(headroom:current,hdr:state.hdr,strength:state.strength)),Float(state.glow)),motion:SIMD4(Float(state.motionIntensity),0,0,WinglightPlatform.reduceMotion ? 1 : 0),backgrounds:state.backgroundWeights,weather:state.weatherValue,lightning:lightning)
         // Aircraft, lights and shadow maps share model space. Whole-airframe motion
         // never separates lights from their housings or invalidates occlusion.
@@ -525,16 +554,16 @@ struct AircraftStage: NSViewRepresentable {
             enc.setFragmentBytes(&u,length:MemoryLayout<GPUUniforms>.stride,index:0)
             enc.drawPrimitives(type:.triangle,vertexStart:0,vertexCount:3)
             if state.backgroundWeights.y > 0.001,let pipeline = flowPipelines[samples],let (lines,count) = flows[state.assetID] {
-                var flow = FlowUniforms(mvp:framing*cameraMVP,viewport:SIMD4(Float(w),Float(h),Float(backing)*0.72,Float(Airflow.samples)),options:SIMD4(Float(state.backgroundTime),state.environmentValue,Float(state.motionIntensity),state.backgroundWeights.y),field:SIMD4(Float(state.settings.aircraft.length/39.47),0.26,0,0))
+                var flow = FlowUniforms(mvp:framing*cameraMVP,viewport:SIMD4(Float(w),Float(h),Float(backing)*0.72,Float(Airflow.samples)),options:SIMD4(Float(state.backgroundTime),state.environmentValue,Float(state.motionIntensity),state.backgroundWeights.y),field:SIMD4(Float(geometry.length/39.47),0.26,0,0))
                 func pixel(_ p: SIMD3<Float>) -> SIMD2<Float> {
                     let clip=mvp*SIMD4(p,1),ndc=SIMD2(clip.x,clip.y)/max(0.01,clip.w)
                     return SIMD2((ndc.x*0.5+0.5)*Float(w),(0.5-ndc.y*0.5)*Float(h))
                 }
-                let bodyY=Float(state.sceneGeometry.bodyCenterY),bodyRadius=Float(state.settings.aircraft.bodyWidth)*0.5
-                let a=pixel(SIMD3(0,bodyY,-Float(state.settings.aircraft.length)*0.42)),b=pixel(SIMD3(0,bodyY,Float(state.settings.aircraft.length)*0.42))
+                let bodyY=Float(geometry.bodyCenterY),bodyRadius=Float(geometry.bodyWidth)*0.5
+                let a=pixel(SIMD3(0,bodyY,-Float(geometry.length)*0.42)),b=pixel(SIMD3(0,bodyY,Float(geometry.length)*0.42))
                 let center=pixel(SIMD3(0,bodyY,0))
                 let radius=max(simd_distance(center,pixel(SIMD3(0,bodyY+bodyRadius,0))),simd_distance(center,pixel(SIMD3(bodyRadius,bodyY,0))))
-                flow.aircraftTransform=model;flow.flowBounds=Airflow.motionBounds(for:state.sceneGeometry)
+                flow.aircraftTransform=model;flow.flowBounds=Airflow.motionBounds(for:geometry)
                 flow.silhouette=SIMD4(a.x,a.y,b.x,b.y);flow.silhouetteRadius=SIMD4(radius,0,0,0)
                 enc.setRenderPipelineState(pipeline);enc.setDepthStencilState(flowDepth)
                 enc.setVertexBuffer(lines,offset:0,index:0)
@@ -543,7 +572,7 @@ struct AircraftStage: NSViewRepresentable {
                 enc.drawPrimitives(type:.triangle,vertexStart:0,vertexCount:6,instanceCount:count)
             }
             if state.weatherValue.y > 0.001,let rainPipeline=rainPipelines[samples] {
-                var rain=FlowUniforms(mvp:framing*cameraMVP,viewport:SIMD4(Float(w),Float(h),Float(backing),0),options:SIMD4(Float(state.backgroundTime),state.environmentValue,state.weatherValue.y,lightning.x),field:SIMD4(Float(max(60,state.settings.aircraft.length*1.2)),worldEye.x,worldEye.y,worldEye.z))
+                var rain=FlowUniforms(mvp:framing*cameraMVP,viewport:SIMD4(Float(w),Float(h),Float(backing),0),options:SIMD4(Float(state.backgroundTime),state.environmentValue,state.weatherValue.y,lightning.x),field:SIMD4(Float(max(60,geometry.length*1.2)),worldEye.x,worldEye.y,worldEye.z))
                 enc.setRenderPipelineState(rainPipeline);enc.setDepthStencilState(flowDepth)
                 enc.setVertexBytes(&rain,length:MemoryLayout<FlowUniforms>.stride,index:1)
                 enc.setFragmentBytes(&rain,length:MemoryLayout<FlowUniforms>.stride,index:1)
@@ -573,7 +602,10 @@ struct AircraftStage: NSViewRepresentable {
             if intensity<=0 && state.qaOutput == nil { visibility=0 }
             else if let cached=visibilityCache[lamp.id] { visibility=cached }
             else {
-                visibility=occluders[state.assetID]?.visibility(from:position,toward:toward,distance:Float(distance),radius:lamp.kind == .landing ? 0.06 : 0.025,orthographic:orthographic) ?? 0
+                // A parallel ray from an aft lamp must reach the actual eye
+                // plane even when the zoom control is shorter than the fuselage.
+                let rayLength=orthographic ? simd_dot(eye-position,direction) : Float(distance)
+                visibility=occluders[state.assetID]?.visibility(from:position,toward:toward,distance:rayLength,radius:lamp.kind == .landing ? 0.06 : 0.025,orthographic:orthographic) ?? 0
                 visibilityCache[lamp.id]=visibility
             }
             let occluded = visibility == 0

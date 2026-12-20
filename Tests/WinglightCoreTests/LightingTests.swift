@@ -73,6 +73,42 @@ final class LightingTests: XCTestCase {
         var s = LightSettings();s.strobes = false;s.beacons = false;s.navigation = false;s.logo = false
         for t in [0.0,0.13,0.6] { XCTAssertTrue(Lighting.lamps(at:t,settings:s).allSatisfy{$0.intensity == 0}) }
     }
+    func testAssemblySpecificLightPositions() throws {
+        // A livery can switch wingtip style or engine assembly on the same model.
+        for aircraft in [Aircraft.a20n, .a321, .a21n, .a339, .a35k, .b38m, .b744, .b748, .e190] {
+            let variants = AircraftGeometry.catalog.values.filter { $0.id.hasPrefix(aircraft.rawValue + "-") }
+            XCTAssertTrue(variants.contains { $0.id == aircraft.defaultAsset }, aircraft.title)
+            for geometry in variants {
+                let id = geometry.id
+                for key in ["nav", "strobe", "landing", "logo", "tail", "upper", "lower", "logoTarget"] {
+                    let point = try XCTUnwrap(geometry.lights[key], "\(id) \(key)")
+                    guard point.count == 3, point.allSatisfy(\.isFinite) else {
+                        return XCTFail("Invalid \(id) \(key) position")
+                    }
+                }
+                var settings = LightSettings()
+                settings.aircraft = aircraft
+                settings.geometry = geometry
+                settings.landing = true
+                let lamps = Lighting.lamps(at: 0.01, settings: settings)
+                for key in ["nav", "strobe", "landing", "logo"] {
+                    let left = try XCTUnwrap(lamps.first { $0.id == "left-" + key }, id)
+                    let right = try XCTUnwrap(lamps.first { $0.id == "right-" + key }, id)
+                    let p = geometry.point(key)
+                    XCTAssertEqual(left.position, SIMD3(-abs(p.x), p.y, p.z), id)
+                    XCTAssertEqual(right.position, SIMD3(abs(p.x), p.y, p.z), id)
+                    XCTAssertGreaterThan(right.intensity, 0, id)
+                    XCTAssertEqual(left.intensity, right.intensity, id)
+                    if key == "nav" || key == "strobe" {
+                        XCTAssertGreaterThan(right.x, geometry.span * 0.4, id)
+                        XCTAssertLessThan(right.x, geometry.span / 2 + 0.25, id)
+                    }
+                }
+                XCTAssertGreaterThan(geometry.point("upper").y, geometry.point("lower").y, id)
+                XCTAssertGreaterThan(geometry.point("tail").z, geometry.length * 0.35, id)
+            }
+        }
+    }
     func testWidebodyLightConfigurationAndNonStretchedGaps() {
         for aircraft in Aircraft.allCases {
             var s=LightSettings();s.aircraft=aircraft

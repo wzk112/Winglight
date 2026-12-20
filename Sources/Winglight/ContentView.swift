@@ -30,8 +30,8 @@ struct ContentView: View {
                             if state.showDimensions {
                                 VStack(alignment:.leading,spacing:6) {
                                     Text("尺寸 · m").fontWeight(.medium)
-                                    Text(String(format:"机长 %.2f   翼展 %.2f",state.settings.aircraft.length,state.settings.aircraft.span))
-                                    Text(String(format:"机身宽 %.2f   尾翼跨度 %.2f",state.settings.aircraft.bodyWidth,state.settings.aircraft.tailSpan))
+                                    Text(String(format:"机长 %.2f   翼展 %.2f",state.sceneGeometry.length,state.sceneGeometry.span))
+                                    Text(String(format:"机身宽 %.2f   尾翼跨度 %.2f",state.sceneGeometry.bodyWidth,state.sceneGeometry.tailSpan))
                                 }.font(.system(size:11,design:.monospaced)).padding(14).floatingGlass(16)
                             }
                             Spacer()
@@ -102,7 +102,7 @@ struct ContentView: View {
                                 VStack(alignment:.leading,spacing:5) {
                                     Text(state.settings.aircraft.maker).font(.system(size:9,weight:.semibold)).tracking(1.2).foregroundStyle(.secondary)
                                     Text(state.settings.aircraft.modelName).font(.system(size:19,weight:.semibold,design:.rounded))
-                                    Text(state.settings.aircraft.isWidebody ? "宽体客机" : "窄体客机").font(.system(size:10)).foregroundStyle(.secondary)
+                                    Text(state.settings.aircraft == .e190 ? "支线客机" : (state.settings.aircraft.isWidebody ? "宽体客机" : "窄体客机")).font(.system(size:10)).foregroundStyle(.secondary)
                                 }
                                 Spacer()
                                 Image(systemName:"chevron.up.chevron.down").font(.system(size:12,weight:.medium)).foregroundStyle(accent)
@@ -113,7 +113,7 @@ struct ContentView: View {
                                 Text("涂装").foregroundStyle(.secondary)
                                 Spacer()
                                 HStack(spacing:4) {
-                                    Text(state.livery.title).lineLimit(1)
+                                    Text(state.livery.displayTitle).lineLimit(1)
                                     if state.liveryLoading { ProgressView().controlSize(.mini) }
                                     else { Image(systemName:"chevron.down").font(.system(size:9,weight:.semibold)) }
                                 }.font(.system(size:11,weight:.medium)).foregroundStyle(accent)
@@ -159,12 +159,12 @@ struct ContentView: View {
         HStack(spacing:12) {
             VStack(alignment:.leading,spacing:5) {
                 Text(state.settings.aircraft.title).font(.system(size:20,weight:.semibold,design:.rounded))
-                Text(state.livery.title).font(.system(size:11)).foregroundStyle(.secondary)
+                Text(state.livery.displayTitle).font(.system(size:11)).foregroundStyle(.secondary)
             }
             Rectangle().fill(.primary.opacity(0.10)).frame(width:1,height:29)
             VStack(alignment:.leading,spacing:4) {
-                Text(String(format:"%.2f m",state.settings.aircraft.length)).font(.system(size:11,weight:.medium,design:.monospaced))
-                Text("机身长度").font(.system(size:9)).foregroundStyle(.secondary)
+                Text(String(format:"%.2f m",state.sceneGeometry.length)).font(.system(size:11,weight:.medium,design:.monospaced))
+                Text("整机长度").font(.system(size:9)).foregroundStyle(.secondary)
             }
         }.fixedSize(horizontal:true,vertical:false)
     }
@@ -201,12 +201,12 @@ struct ContentView: View {
     var info: some View {
         VStack(alignment:.leading,spacing:16) {
             Text("Winglight " + (Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? "开发版")).font(.title2)
-            Text("原生飞机三维可视化应用。模型来自 FlightGear 开源项目，已校正机长、翼展和机身宽度；其他曲面与灯位仍为近似。")
-            Text("内置 \(Livery.catalog.count) 款机型专用涂装，支持搜索与收藏。涵盖 9 个机型；787 与 A330 按涂装搭配不同发动机。历史涂装、特殊彩绘及适配限制见列表。")
-            Text("A320 翼灯为 50 ms 亮、60 ms 灭、50 ms 亮，尾闪 110 ms。A330 已核实翼尖双闪配置，其他机型的精确脉宽与相位尚未核实。亮度设置不改变时序。")
+            Text("模型采用 FlightGear 等开源资源，参考公开尺寸校准。曲面、部件和灯位仍有近似之处。")
+            Text("内置 \(Aircraft.allCases.count) 种机型和 \(Livery.catalog.count) 款涂装。在机型库搜索航司，可直接选用对应的机型与涂装。部分涂装为历史版本或近似适配，概念涂装未确认有实机对应。")
+            Text("A320-200 传统翼尖预设为 50 ms 亮、60 ms 灭、50 ms 亮，尾闪 110 ms。A330-200 和 A330-300 参考双闪翼灯配置。其他型号的闪光模式为示意，亮度设置不改变时序。")
             Text("气流采用绕体流管和尾涡近似，颜色仅辅助辨认流动变化，不是 CFD 计算结果；飞机摆动、风扇及背景为视觉动画。日照使用 NOAA / Meeus 太阳位置算法，日出日落采用标准大气折射，不包含地形。天气为手动视觉模拟，机头方向定义为北。")
             HStack {
-                Link("模型与许可证",destination:URL(string:"https://github.com/legoboyvdlp/A320-family")!)
+                Link("模型与许可证",destination:URL(string:"https://github.com/wzk112/Winglight/blob/main/THIRD_PARTY.md")!)
                 Link("太阳计算依据",destination:URL(string:"https://gml.noaa.gov/grad/solcalc/calcdetails.html")!)
                 Spacer();Button("完成") { state.showInfo=false }.keyboardShortcut(.defaultAction)
             }

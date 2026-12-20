@@ -1,0 +1,58 @@
+[
+  {
+    "name": "A320neo-CFM.xml",
+    "url": "https://raw.githubusercontent.com/legoboyvdlp/A320-family/fec1ecba767c8fffd145337b27012e89c01e3ade/Models/A320neo-CFM.xml",
+    "sha256": "47ed38cf30cdf87e89cce351aac40a8af12556be57ca07a6a5106f9ce0c8634b",
+    "bytes": 2012,
+    "license": "GPL-2.0-only"
+  },
+  {
+    "name": "A320neo-PW.xml",
+    "url": "https://raw.githubusercontent.com/legoboyvdlp/A320-family/fec1ecba767c8fffd145337b27012e89c01e3ade/Models/A320neo-PW.xml",
+    "sha256": "5ae3a3fc77afca427c065cf90fab333e95a0e1c82173300128e3a6d9398f2d1e",
+    "bytes": 1986,
+    "license": "GPL-2.0-only"
+  },
+  {
+    "name": "a320.cfm.leap.xml",
+    "url": "https://raw.githubusercontent.com/legoboyvdlp/A320-family/fec1ecba767c8fffd145337b27012e89c01e3ade/Models/Fuselage/a320.cfm.leap.xml",
+    "sha256": "c2dca187b4b2f8de775997a93e7d947ab9e2ec47b2ef5d3e63245343c150e5d3",
+    "bytes": 10712,
+    "license": "GPL-2.0-only"
+  },
+  {
+    "name": "a320.pw.xml",
+    "url": "https://raw.githubusercontent.com/legoboyvdlp/A320-family/fec1ecba767c8fffd145337b27012e89c01e3ade/Models/Fuselage/a320.pw.xml",
+    "sha256": "3e2be7da50be371249f077c97d14ec65edb011a6f12106f0556e1b6d45e7ffc6",
+    "bytes": 10920,
+    "license": "GPL-2.0-only"
+  },
+  {
+    "name": "CFMLEAP1A.ac",
+    "url": "https://raw.githubusercontent.com/legoboyvdlp/A320-family/fec1ecba767c8fffd145337b27012e89c01e3ade/Models/Fuselage/res/CFMLEAP1A.ac",
+    "sha256": "fc3603ba843d969504c58afc29bfcf117d3b32ad6b662fe722be5bfbf35d67b9",
+    "bytes": 1951850,
+    "license": "GPL-2.0-only"
+  },
+  {
+    "name": "PW1100G.ac",
+    "url": "https://raw.githubusercontent.com/legoboyvdlp/A320-family/fec1ecba767c8fffd145337b27012e89c01e3ade/Models/Fuselage/res/PW1100G.ac",
+    "sha256": "f7e5d4c8b2495aa3381d3928b771f0783bd3c2be72e4f2e916e29db91eaf75dc",
+    "bytes": 1628382,
+    "license": "GPL-2.0-only"
+  },
+  {
+    "name": "engine-leap1a.png",
+    "url": "https://raw.githubusercontent.com/legoboyvdlp/A320-family/fec1ecba767c8fffd145337b27012e89c01e3ade/Models/Fuselage/res/engine-leap1a.png",
+    "sha256": "7bb3db2c0dc923fe80a213b743c9cfe086b063ada820d426b0989c171c34f07e",
+    "bytes": 552673,
+    "license": "GPL-2.0-only"
+  },
+  {
+    "name": "engine-pwpp.png",
+    "url": "https://raw.githubusercontent.com/legoboyvdlp/A320-family/fec1ecba767c8fffd145337b27012e89c01e3ade/Models/Fuselage/res/engine-pwpp.png",
+    "sha256": "49b571624678f0f6c905ef0e3e27fd2f048afbb057a6cac69bef5be787b5445a",
+    "bytes": 525640,
+    "license": "GPL-2.0-only"
+  }
+]

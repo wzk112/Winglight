@@ -308,3 +308,44 @@ b77w,b77w-ge90-UAE-GREEN,阿联酋航空 · 世博会 · 绿色,09 EMIRATES vert
 b77w,b77w-ge90-AFL,俄罗斯航空,23 AREOFLOT,False,4096,4096,b77w-ge90,GE90-115B · 原始贴图 4096 px
 b789,b789-genx-CXA,厦门航空,XiamenAir,False,2048,2048,b789-genx-cxa,GEnx · 原始 2K · 投影适配；局部细节与原机有差异
 b789,b789-genx-CXA-UN,厦门航空 · 联合梦想号,XiamenAir United Dream,True,2048,2048,b789-genx-cxa,GEnx · 原始 2K · 投影适配；局部细节与原机有差异
+a339,a339-rr-DAL,达美航空,Delta Air Lines,False,2048,1024,a339-rr,Trent 7000 · 参考 N401DZ，标识与窗位近似
+a339,a339-rr-CHH,海南航空,Hainan Airlines,False,4096,2048,a339-rr,Trent 7000 · 参考 B-32MU 交付涂装，标识与窗位近似
+a339,a339-rr-CEB,宿务太平洋航空,Cebu Pacific Air,False,4096,2048,a339-rr,Trent 7000 · 参考 RP-C3908，标识与窗位近似
+a35k,a35k-xwb-CPA,国泰航空,Cathay Pacific (B-LXA reference),False,4096,4096,a35k-xwb,Trent XWB-97 · 参照 B-LXA 调整机身字标和注册号，局部细节为近似适配
+a35k,a35k-xwb-JAL,日本航空,Japan Airlines (JA04WJ reference),False,4096,4096,a35k-xwb,Trent XWB-97 · 参照 JA04WJ 调整机身字标和注册号，局部细节为近似适配
+a35k,a35k-xwb-BAW,英国航空,British Airways (G-XWBA reference),False,4096,4096,a35k-xwb,Trent XWB-97 · 参考 G-XWBA 双侧照片绘制，标志与接缝为近似适配
+a359,a359-xwb-KAL,大韩航空,Korean Air (HL8598),False,4096,4096,a359-xwb,Trent XWB · 2025 年首航蓝白涂装 · 参照 HL8598 重绘，标志及细节为近似适配
+b38m,b38m-leap-CSN,中国南方航空,China Southern Airlines (B-205P),False,4096,4096,b38m-leap,LEAP-1B · 参照 B-205P 重绘，标识与窗位近似适配
+b38m,b38m-leap-CXA,厦门航空,XiamenAir (B-20DX),False,4096,4096,b38m-leap,LEAP-1B · 参照 B-20DX 重绘，标识与窗位近似适配
+b38m,b38m-leap-UAL,美国联合航空,United Airlines (N27251),False,4096,4096,b38m-leap,LEAP-1B · 参照 N27251 重绘，标识与窗位近似适配
+b77w,b77w-ge90-ANA,全日空,All Nippon Airways (JA795A),False,4096,4096,b77w-ge90,GE90-115B · JA795A 外观参考 · 原生 UV 重绘，局部标识与实机有差异
+b77w,b77w-ge90-JAL,日本航空,Japan Airlines (JA735J),False,4096,4096,b77w-ge90,GE90-115B · JA735J 外观参考 · 原生 UV 重绘，局部标识与实机有差异
+b77w,b77w-ge90-KAL,大韩航空,Korean Air (HL8210),False,4096,4096,b77w-ge90,GE90-115B · HL8210 外观参考 · 原生 UV 重绘，局部标识与实机有差异 · 经典涂装
+b77w,b77w-ge90-CSN,中国南方航空,China Southern Airlines (B-2009),False,4096,4096,b77w-ge90,GE90-115B · B-2009 外观参考 · 原生 UV 重绘，局部标识与实机有差异
+b77w,b77w-ge90-CES,中国东方航空,China Eastern Airlines (B-2025),False,4096,4096,b77w-ge90,GE90-115B · B-2025 外观参考 · 原生 UV 重绘，局部标识与实机有差异
+b77w,b77w-ge90-CCA,中国国际航空,Air China (B-2087),False,4096,4096,b77w-ge90,GE90-115B · B-2087 外观参考 · 原生 UV 重绘，局部标识与实机有差异
+b77w,b77w-ge90-ANZ,新西兰航空,Air New Zealand (ZK-OKS),False,4096,4096,b77w-ge90,GE90-115B · ZK-OKS 外观参考 · 原生 UV 重绘，局部标识与实机有差异
+b78x,b78x-genx-KAL,大韩航空,Korean Air (HL8515),False,8192,8192,b78x-genx,GEnx-1B · 参考 HL8515 · 2024 年交付涂装，机身和短舱重绘，局部细节近似
+b744,b744-pw-CCA,中国国际航空,Air China (B-2447),False,4096,1024,b744-pw,PW4056 · 747-400 原生机身涂装 · PW4000 网格按 94 英寸风扇适配
+b744,b744-cf6-DLH,汉莎航空,Lufthansa (D-ABVA),False,4096,1024,b744-cf6,CF6-80C2B1F · 747-400 原生涂装 · 历史涂装
+b748,b748-genx-CCA,中国国际航空,Air China,False,2048,1024,b748-genx,GEnx-2B · 747-8i 原生涂装 · 机身 2048 × 1024 · 风扇几何适配
+b748,b748-genx-DLH,汉莎航空,Lufthansa (2018),False,2048,1024,b748-genx,GEnx-2B · 747-8i 原生涂装 · 机身 2048 × 1024 · 风扇几何适配
+b748,b748-genx-KAL,大韩航空,Korean Air,False,2048,1024,b748-genx,GEnx-2B · 747-8i 原生涂装 · 机身 2048 × 1024 · 风扇几何适配
+b789,b789-genx-AAL,美国航空,American Airlines (N835AN),False,8192,8192,b789-genx,GEnx-1B · 参考 N835AN · 机身重绘，垂尾和短舱沿用同系列图案，局部细节近似
+b789,b789-genx-AMX,墨西哥航空,Aeroméxico (XA-ADG),False,8192,8192,b789-genx,GEnx-1B · 参考 XA-ADG · 传统蓝尾，2K 标志素材适配，局部细节近似
+b789,b789-genx-CSH,上海航空,Shanghai Airlines (B-20D8),False,8192,8192,b789-genx,GEnx-1B · 参考 B-20D8 · 原生 UV 重绘，2K 标志素材适配，局部细节近似
+b789,b789-genx-CSN,中国南方航空,China Southern Airlines (B-20D7),False,8192,8192,b789-genx,GEnx-1B · 参考 B-20D7 · 蓝羽涂装，2K 标志素材适配，局部细节近似
+b789,b789-genx-QFA,澳洲航空 · 百年纪念,Qantas 100 Years (VH-ZNJ),True,4096,4096,b789-genx,GEnx-1B · 参考 VH-ZNJ · 百年纪念涂装，旧版 4K 图案重投影，局部细节近似
+b789,b789-trent-ANZ,新西兰航空,Air New Zealand (ZK-NZF),False,4096,4096,b789-trent,Trent 1000 · 参考 ZK-NZF · 黑白银蕨涂装，旧版 4K 图案重投影，局部细节近似
+b789,b789-genx-WJA,西捷航空,WestJet (C-GUDH),False,8192,8192,b789-genx,GEnx-1B · 参考 C-GUDH · 英法双语涂装，2K 标志素材适配，局部细节近似
+a21n,a21n-leap-CSN,中国南方航空,China Southern Airlines (B-303G),False,4096,2048,a21n-leap,LEAP-1A · 标准四门 · 参照 B-303G 重绘，标识及色带位置近似
+a21n,a21n-pw-ANA,全日空,All Nippon Airways (JA131A),False,4096,2048,a21n-pw,PW1100G · 标准四门 · 参照 JA131A 重绘，标识及色带位置近似
+a21n,a21n-leap-acf-APJ,乐桃航空,Peach Aviation (JA901P),False,4096,2048,a21n-leap-acf,LEAP-1A · ACF · 参照 JA901P 重绘，标识及色带位置近似
+a21n,a21n-pw-CCA,中国国际航空,Air China (B-1067),False,4096,2048,a21n-pw,PW1100G · 标准四门 · 参照 B-1067 重绘，标识及色带位置近似
+a21n,a21n-leap-acf-JST,捷星航空,Jetstar Airways (VH-OFE),False,4096,2048,a21n-leap-acf,LEAP-1A · ACF · 参照 VH-OFE 重绘，标识及色带位置近似
+a20n,a20n-pw-ANA,全日空,All Nippon Airways (JA212A),False,4096,4096,a20n-pw,PW1127G · 4K 原生机身与 2K 专用发动机贴图
+a20n,a20n-leap-APJ,乐桃航空,Peach Aviation (JA201P),False,4096,4096,a20n-leap,LEAP-1A · 参照 JA201P 两侧实机照片重绘，标志与色带位置近似
+a321,a321-cfm-CCA,中国国际航空,Air China (B-6327),False,4096,4096,a321-cfm,CFM56-5B · 翼尖围栏 · 参考 B-6327 重绘，舷窗与细节近似
+a321,a321-cfm-sl-CSN,中国南方航空,China Southern Airlines (B-8638),False,4096,4096,a321-cfm-sl,CFM56-5B · 鲨鳍小翼 · 参考 B-8638 重绘，舷窗与细节近似
+e190,e190-cf34-JTA,日本越洋航空,Japan Transocean Air (concept),False,8192,2048,e190-cf34,CF34-10E · 参照日本越洋航空 737-800 绘制的 E190 概念涂装。日本运营 E190 的是 J-AIR。
+a332,a332-rr-ALK,斯里兰卡航空,SriLankan Airlines (4R-ALC),False,2048,1024,a332-rr,Trent 700 · 参考 4R-ALC 历史涂装重绘，局部标记近似

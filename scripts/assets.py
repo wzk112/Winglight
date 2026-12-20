@@ -79,9 +79,8 @@ def pack(output, version):
     paths = sorted({p for pattern in patterns for p in ROOT.glob(pattern)})
     entries = [dict(path=p.relative_to(ROOT).as_posix(), bytes=p.stat().st_size,
                     sha256=digest(p)) for p in paths]
-    notices = sorted({ROOT / name for name in ['LICENSE', 'NOTICE', 'THIRD_PARTY.md',
-                                              'ThirdParty/NOTICE.txt']} |
-                     {p for p in (ROOT / 'ThirdParty/Licenses').rglob('*') if p.is_file()})
+    from expansion.notices import inventory
+    notices = inventory()
     notice_entries = [dict(path=p.relative_to(ROOT).as_posix(), bytes=p.stat().st_size,
                            sha256=digest(p)) for p in notices]
     output.parent.mkdir(parents=True, exist_ok=True)

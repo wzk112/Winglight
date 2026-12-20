@@ -48,13 +48,16 @@ struct MeshUniforms {
 struct MeshOut { float4 clip [[position]];float3 position;float3 normal;float4 color;float4 uv;float3 barycentric;float2 rotor; };
 vertex MeshOut meshVertex(uint id [[vertex_id]],device const MeshVertex *vertices [[buffer(0)]],constant MeshUniforms &u [[buffer(1)]]) {
     MeshVertex v = vertices[id];
-    float2 rotor=v.position.xy-float2(v.color.w*u.engineGeometry.x,u.engineGeometry.y);
+    // Four-engine meshes encode the signed axis on the fan and intake lip.
+    // Legacy twins have a side marker on fans only, not on the fixed lip.
+    float side = v.uv.w == 6 ? v.color.w : sign(v.position.x);
+    float2 center = u.options.w > 2.5 && (v.uv.w == 6 || v.uv.w == 8)
+        ? v.color.xy : float2(side*u.engineGeometry.x,u.engineGeometry.y);
+    float2 rotor = v.position.xy-center;
     if (v.uv.w == 6) {
-        float side = v.color.w;
-        float2 center = float2(side*u.engineGeometry.x,u.engineGeometry.y);
         float angle = u.conditions.x*3.8; // perceptual rotation, not a claimed engine RPM
         float2x2 r = float2x2(cos(angle),sin(angle),-sin(angle),cos(angle));
-        v.position.xy = center+r*(v.position.xy-center);v.normal.xy = r*v.normal.xy;
+        v.position.xy = center+r*rotor;v.normal.xy = r*v.normal.xy;
     }
     float3 bary = float3(0);bary[id%3] = 1;
     return {u.mvp*v.position,v.position.xyz,v.normal.xyz,v.color,v.uv,bary,rotor};
@@ -165,6 +168,9 @@ fragment float4 meshFragment(MeshOut in [[stage_in]],constant MeshUniforms &u [[
     if (part==1 && u.surface.y>0.5) cabin=windowMask.sample(tex,in.uv.xy).r*(1-smoothstep(.20,.46,max(base.r,max(base.g,base.b))));
     rough=mix(rough,max(.12,rough*.55),u.weather.y);
     ambient=mix(ambient,mix(float3(.016,.022,.030),float3(.23,.25,.28),daylight),studio);
+    // Only for catalog photography: diffuse the broadside glare over lettering.
+    bool softbox=u.options.x < 0;
+    if (softbox && part==1) rough=max(rough,.57);
     float3 color=base*ambient*hemi;
     float3 sunDirection=normalize(u.sunlight.xyz);
     float direct=u.sunlight.w>0 ? smoothstep(-.0145,.06,u.conditions.w) : smoothstep(0.0,.8,u.conditions.y);
@@ -211,12 +217,12 @@ fragment float4 meshFragment(MeshOut in [[stage_in]],constant MeshUniforms &u [[
     float3 f0=mix(float3(part==5 ? .065 : .04),base,metallic);
     float3 fresnel=f0+(1-f0)*pow(1-nv,5);
     float cavity=(part==6 || (part==4 && in.color.r<.1)) ? .22 : 1;
+    if (softbox && part==1) sky*=.25;
     color+=sky*fresnel*(1-rough*.7)*daylight*cavity;
     // Fine joints on the actual cylindrical intake; derivative AA keeps them
     // stable when zooming, without pretending that a larger atlas adds detail.
     if (part==8) {
-        float2 axis=p.xy-float2(sign(p.x)*u.engineGeometry.x,u.engineGeometry.y);
-        float angle=atan2(axis.y,axis.x);
+        float angle=atan2(in.rotor.y,in.rotor.x);
         float seam=abs(sin(angle*4));float aa=max(fwidth(seam),.001);
         color*=1-.16*(1-smoothstep(.004,.004+aa,seam));
     }

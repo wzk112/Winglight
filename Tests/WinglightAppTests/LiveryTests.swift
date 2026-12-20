@@ -6,8 +6,8 @@ import WinglightCore
 final class LiveryTests: XCTestCase {
     func testCatalogAssetsHaveCorrectResolutionAndCanLoadOnGPU() throws {
         let all=Livery.catalog
-        XCTAssertEqual(all.count,309)
-        XCTAssertEqual(Set(all.map(\.aircraft)).count,Aircraft.allCases.count)
+        XCTAssertEqual(all.count,350)
+        XCTAssertEqual(Set(all.map(\.aircraft)),Set(Aircraft.allCases.map(\.rawValue)))
         XCTAssertEqual(Set(all.map(\.id)).count,all.count)
         XCTAssertEqual(Livery.available(for:.airbus).count,50)
         XCTAssertEqual(Livery.available(for:.boeing).count,58)
@@ -21,8 +21,12 @@ final class LiveryTests: XCTestCase {
                 XCTAssertEqual(texture.width,livery.resolution,livery.id)
                 XCTAssertEqual(texture.height,livery.textureSize?[1] ?? livery.resolution,livery.id)
                 XCTAssertGreaterThan(texture.mipmapLevelCount,1,livery.id)
-                if let atlases=livery.atlasURLs {
-                    XCTAssertNotNil(AircraftGeometry.catalog[livery.asset(for:Aircraft(rawValue:livery.aircraft)!)],livery.id)
+                let aircraft=try XCTUnwrap(Aircraft(rawValue:livery.aircraft),livery.id)
+                XCTAssertNotNil(AircraftGeometry.catalog[livery.asset(for:aircraft)],livery.id)
+                if aircraft.usesAtlas {
+                    let atlases=try XCTUnwrap(livery.atlasURLs,livery.id)
+                    XCTAssertTrue((1...16).contains(atlases.count),livery.id)
+                    XCTAssertTrue(atlases.contains(url),livery.id)
                     for atlas in atlases where !loaded.contains(atlas) {
                         let mapped=try loader.newTexture(URL:atlas,options:[.SRGB:true,.generateMipmaps:true,.textureStorageMode:MTLStorageMode.private.rawValue])
                         XCTAssertGreaterThanOrEqual(mapped.width,512,livery.id)
@@ -34,9 +38,77 @@ final class LiveryTests: XCTestCase {
                     let engine=try loader.newTexture(URL:XCTUnwrap(livery.engineURL),options:[.SRGB:true,.generateMipmaps:true])
                     XCTAssertGreaterThanOrEqual(engine.width,2048,livery.id)
                 }
-                XCTAssertFalse(livery.english.localizedCaseInsensitiveContains("fictional"),livery.id)
+                if aircraft == .e190 && livery.code == "JTA" {
+                    XCTAssertEqual(livery.fictional,true,livery.id)
+                    XCTAssertTrue(livery.displayTitle.contains("概念") || livery.displayTitle.contains("假想"),livery.id)
+                } else {
+                    XCTAssertNotEqual(livery.fictional,true,livery.id)
+                    XCTAssertFalse(livery.english.localizedCaseInsensitiveContains("fictional"),livery.id)
+                }
             }
         }
+    }
+    func testExpansionPairsResolveToTheirOwnAirframe() throws {
+        let requested: [Aircraft:[String]] = [
+            .a339:["DAL","CHH","CEB"], .a35k:["CPA","JAL","BAW"], .a359:["KAL"],
+            .b38m:["CSN","CXA","UAL"], .b77w:["ANA","JAL","KAL","CSN","CES","CCA","ANZ"],
+            .b78x:["KAL"], .b744:["CCA","DLH"], .b748:["CCA","DLH","KAL"],
+            .b789:["AAL","AMX","CSH","CSN","QFA","ANZ","WJA"],
+            .a21n:["CSN","ANA","APJ","CCA","JST"], .a20n:["ANA","APJ"],
+            .a321:["CCA","CSN"], .e190:["JTA"], .a332:["ALK"]
+        ]
+        var ids=Set<String>()
+        for (aircraft,codes) in requested {
+            let available=Livery.available(for:aircraft)
+            for code in codes {
+                let label="\(aircraft.rawValue) / \(code)"
+                XCTAssertEqual(available.filter { $0.code == code }.count,1,label)
+                let row=try XCTUnwrap(Livery.matching(code,aircraft:aircraft),label)
+                XCTAssertTrue(ids.insert(row.id).inserted,label)
+                XCTAssertEqual(row.aircraft,aircraft.rawValue,label)
+                XCTAssertEqual(Livery.matching(row.id,aircraft:aircraft),row,label)
+                XCTAssertTrue(row.asset(for:aircraft).hasPrefix(aircraft.rawValue+"-"),label)
+                XCTAssertTrue(row.matches(code.lowercased()),label)
+            }
+        }
+        XCTAssertEqual(ids.count,41)
+        XCTAssertEqual(Livery.matching("CCA",aircraft:.b744)?.model,"b744-pw")
+        XCTAssertEqual(Livery.matching("DLH",aircraft:.b744)?.model,"b744-cf6")
+        XCTAssertNil(Livery.matching("CXA",aircraft:.boeing))
+        XCTAssertEqual(Livery.matching("CXA",aircraft:.b38m)?.code,"CXA")
+    }
+    func testNeutralTextureReferenceMatchesDefaultEngineAssembly() throws {
+        for aircraft in Aircraft.allCases where aircraft.usesAtlas {
+            let reference=Livery.atlasReference(for:aircraft)
+            XCTAssertEqual(reference.aircraft,aircraft.rawValue)
+            XCTAssertEqual(reference.asset(for:aircraft),aircraft.defaultAsset)
+            XCTAssertFalse(try XCTUnwrap(reference.atlasURLs).isEmpty,reference.id)
+        }
+    }
+    @MainActor func testAirlineSearchSelectionKeepsTheCorrectVariantAndRejectsForeignPaint() throws {
+        let defaults=UserDefaults.standard, key="livery-a321"
+        let previous=defaults.object(forKey:key)
+        defer {
+            if let previous { defaults.set(previous,forKey:key) }
+            else { defaults.removeObject(forKey:key) }
+        }
+        let state=AppState()
+        let classic=try XCTUnwrap(Livery.matching("CCA",aircraft:.a321))
+        let sharklet=try XCTUnwrap(Livery.matching("CSN",aircraft:.a321))
+        let neo=try XCTUnwrap(Livery.matching("CSN",aircraft:.a21n))
+        state.select(.a321,livery:classic)
+        XCTAssertEqual(state.sceneGeometry.span,34.10,accuracy:0.005)
+        state.chooseLivery(sharklet)
+        XCTAssertEqual(state.sceneGeometry.span,35.80,accuracy:0.005)
+        XCTAssertEqual(state.settings.geometry?.id,sharklet.model)
+        state.chooseLivery(neo)
+        XCTAssertEqual(state.livery,sharklet)
+        state.select(.a21n)
+        state.select(.a321,livery:neo)
+        XCTAssertEqual(state.livery,sharklet)
+        XCTAssertEqual(state.sceneGeometry.span,35.80,accuracy:0.005)
+        state.chooseLivery(.neutral)
+        XCTAssertEqual(state.sceneGeometry.id,Aircraft.a321.defaultAsset)
     }
     func testChineseEnglishAndCodeSearchDoesNotCrossAircraft() {
         XCTAssertTrue(Livery.available(for:.a333).contains { $0.matches("南航") })

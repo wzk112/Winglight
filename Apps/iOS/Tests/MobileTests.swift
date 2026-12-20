@@ -5,6 +5,31 @@ import WinglightCore
 @testable import Winglight
 
 final class MobileTests: XCTestCase {
+    func testMobileBundleContainsTheExpandedFleetAndEveryLiveryAtlas() throws {
+        // The iOS target uses its own folder references, not the macOS resource bundle.
+        let counts: [Aircraft:Int] = [
+            .airbus:50, .a20n:2, .a321:2, .a21n:5, .a332:54, .a333:49, .a339:3, .a359:31, .a35k:3,
+            .boeing:58, .b38m:3, .b744:2, .b748:3, .b77w:29, .b788:17, .b789:23, .b78x:15, .e190:1
+        ]
+        XCTAssertEqual(Set(Aircraft.allCases),Set(counts.keys))
+        XCTAssertEqual(Livery.catalog.count,counts.values.reduce(0,+))
+        XCTAssertEqual(Set(Livery.catalog.map(\.id)).count,Livery.catalog.count)
+        for (aircraft,count) in counts {
+            let paints=Livery.available(for:aircraft)
+            XCTAssertEqual(paints.count,count,aircraft.title)
+            XCTAssertEqual(Livery.atlasReference(for:aircraft).asset(for:aircraft),aircraft.defaultAsset,aircraft.title)
+            for paint in paints {
+                XCTAssertNotNil(paint.textureURL,paint.id)
+                if aircraft.usesAtlas {
+                    let urls=try XCTUnwrap(paint.atlasURLs,paint.id)
+                    XCTAssertTrue((1...16).contains(urls.count),paint.id)
+                } else {
+                    XCTAssertNotNil(paint.engineURL,paint.id)
+                }
+            }
+        }
+    }
+
     @MainActor func testEveryAircraftRendersWithSharedMetalPipelinesAndReleasesOldResources() async throws {
         let device=try XCTUnwrap(MTLCreateSystemDefaultDevice())
         let solar=SolarController(manager:CLLocationManager(),preferences:UserDefaults(suiteName:"Winglight.MobileTests")!,automatic:false)
@@ -21,13 +46,43 @@ final class MobileTests: XCTestCase {
                 (aircraft,Livery.available(for:aircraft).first { $0.asset(for:aircraft)==asset }!)
             }
         }
-        XCTAssertEqual(selections.count,17)
+        let assets=selections.map { aircraft,paint in paint.asset(for:aircraft) }
+        XCTAssertEqual(Set(assets),Set(AircraftGeometry.catalog.keys))
+        XCTAssertEqual(assets.count,Set(assets).count)
+        let originalVariants: Set<String> = [
+            "a332-ge","a332-pw","a333-ge","a333-pw",
+            "b788-trent","b789-trent","b78x-trent","b789-genx-cxa"
+        ]
+        let required=originalVariants.union(Aircraft.allCases.map(\.defaultAsset))
+        XCTAssertTrue(required.isSubset(of:Set(assets)),"Missing assemblies: \(required.subtracting(assets))")
+        let defaults=UserDefaults.standard
+        let keys=Aircraft.allCases.map { "livery-"+$0.rawValue }
+        let previous=keys.map { defaults.object(forKey:$0) }
+        defer {
+            for (key,value) in zip(keys,previous) {
+                if let value { defaults.set(value,forKey:key) } else { defaults.removeObject(forKey:key) }
+            }
+        }
         for (aircraft,livery) in selections {
             state.select(aircraft);state.chooseLivery(livery);state.qaTime=0.015;renderer.updateLivery(view)
             let deadline=Date().addingTimeInterval(120)
-            while (renderer.loadedAsset != state.assetID || state.liveryLoading) && Date()<deadline { try await Task.sleep(for:.milliseconds(50)) }
+            while (renderer.loadedAsset != state.assetID || state.liveryLoading) && state.liveryError == nil && Date()<deadline { try await Task.sleep(for:.milliseconds(50)) }
             XCTAssertFalse(state.liveryLoading,"\(aircraft): timed out")
             XCTAssertNil(state.liveryError,"\(aircraft)")
+            XCTAssertEqual(renderer.loadedAsset,state.assetID,livery.id)
+            XCTAssertEqual(state.settings.geometry?.id,state.assetID,livery.id)
+            if aircraft == .b744 || aircraft == .b748 {
+                XCTAssertEqual(state.sceneGeometry.engineCenters?.count,4,livery.id)
+            }
+            if aircraft.usesAtlas {
+                // Detect stale legacy-texture routing on the new single-aisle aircraft.
+                let slotCount=try XCTUnwrap(livery.atlasURLs,livery.id).count
+                XCTAssertGreaterThanOrEqual(renderer.atlasTextures.count,slotCount)
+                let fallback=try XCTUnwrap(renderer.fallbackTexture)
+                for atlas in renderer.atlasTextures.prefix(slotCount) {
+                    XCTAssertFalse(atlas === fallback,livery.id)
+                }
+            }
             for background in Backdrop.allCases {
                 state.backdrop=background;state.weather = .storm;state.updateMotion()
                 let command=try XCTUnwrap(renderer.draw(in:view,destination:target),"\(aircraft) / \(background)")

@@ -1,0 +1,44 @@
+[
+  {
+    "file": "ThirdParty/Expansion/paint_a321ceo/a321.paintkit.xcf",
+    "url": "https://raw.githubusercontent.com/FGMEMBERS/A320-family/00038142d3443d7f4aec9410520df608e8ae7ba8/Paintkit/a321.paintkit.xcf",
+    "bytes": 2190067,
+    "sha256": "cdf64aeb422556ce2c60928192a0411a592e94bca9e4cfb589821c12cbe5874c",
+    "license": "GPL-2.0"
+  },
+  {
+    "file": "ThirdParty/Expansion/paint_a321ceo/A321-plain.png",
+    "url": "local extraction from a321.paintkit.xcf, Background layer",
+    "bytes": 384056,
+    "sha256": "b91799c7cb3d405639c935a3587ddcc067d9ab5867f436a162b5d5da0deb3e1a",
+    "license": "GPL-2.0"
+  },
+  {
+    "file": "Sources/Winglight/Resources/Textures/engine-CFM56.png",
+    "url": "https://raw.githubusercontent.com/legoboyvdlp/A320-family/fec1ecba767c8fffd145337b27012e89c01e3ade/Models/Fuselage/res/engine-CFM56.png",
+    "bytes": 477526,
+    "sha256": "bb0ab4429993b90409b5e7fecf4bfd92cceca3a0a80c5c891e4842ec62c0d7b3",
+    "license": "GPL-2.0"
+  },
+  {
+    "file": "Sources/Winglight/Resources/Liveries/airbus-CCA.png",
+    "url": "https://raw.githubusercontent.com/legoboyvdlp/A320-family-liveries/6673dc43d191163c1a4456b3bd7b00ace35f47f6/Liveries/IAE/8k/CCA-fuselage.png",
+    "bytes": 3972319,
+    "sha256": "de62bb56789c1509bebcc7183e3aa135c824ec12b448be1f1281e48240253a2f",
+    "license": "GPL-2.0"
+  },
+  {
+    "file": "Sources/Winglight/Resources/Liveries/extra-af350f85175fd4.png",
+    "url": "https://raw.githubusercontent.com/sriemmanuel787/FG-Liveries/eae9eaf1d079afd4a558ad115209d25cf9346205/A350/CSN.png",
+    "bytes": 573761,
+    "sha256": "2395d5a5d53eb8c4df8635d5010cd4c9d403547c08ff6d6588e82d98ecfadedf",
+    "license": "GPL-2.0"
+  },
+  {
+    "file": "Sources/Winglight/Resources/Liveries/330-919ae4a7a74b14.png",
+    "url": "https://raw.githubusercontent.com/JMaverick16/Airbus_A330/f016c7c0ad8c6c48b7d9eed7ed7dde49dc69059d/Models/Liveries/A333RR/CSN.png",
+    "bytes": 412314,
+    "sha256": "6f9c418e4c4b0c2e60aeff0dfe3e0833a892bdd4a1d0280741b4f6722fdc8c3c",
+    "license": "GPL-2.0"
+  }
+]

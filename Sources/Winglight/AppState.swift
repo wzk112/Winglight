@@ -39,6 +39,7 @@ import WinglightCore
     var cameraYaw = -0.65 { didSet { if oldValue != cameraYaw { renderRequests.send() } } }
     var auditCameraTarget: SIMD3<Float>? = nil
     var auditUnlit = false
+    var auditSoftbox = false
     var cameraPitch = 0.38 { didSet { if oldValue != cameraPitch { renderRequests.send() } } }
     var cameraDistance = 68.0 { didSet { if oldValue != cameraDistance { renderRequests.send() } } }
     @Published var wireframe = false
@@ -74,13 +75,14 @@ import WinglightCore
     @Published var livery = Livery.airChina { didSet { settings.geometry=sceneGeometry } }
     var assetID: String { livery.asset(for:settings.aircraft) }
     var sceneGeometry: AircraftGeometry { AircraftGeometry.catalog[assetID] ?? settings.aircraft.geometry }
-    var orbitDistance: Double { 68 * max(1,settings.aircraft.length/39.47,settings.aircraft.span/35.79) }
+    var orbitDistance: Double { 68 * max(1,sceneGeometry.length/39.47,sceneGeometry.span/35.79) }
     var showAircraft: Bool { get { activePanel == .aircraft } set { setPanel(.aircraft,visible:newValue) } }
     var showLiveries: Bool { get { activePanel == .liveries } set { setPanel(.liveries,visible:newValue) } }
     @Published var liveryLoading = false
     @Published var liveryError: String?
     @Published var favoriteLiveries = Set(UserDefaults.standard.stringArray(forKey:"favoriteLiveries") ?? [])
     func chooseLivery(_ value: Livery) {
+        guard value.isNeutral || value.aircraft == settings.aircraft.rawValue else { return }
         livery=value;liveryError=nil
         UserDefaults.standard.set(value.id,forKey:"livery-"+settings.aircraft.rawValue)
     }
@@ -162,10 +164,18 @@ import WinglightCore
         testStart = nil
     }
     func stop() { qaTime = nil; running = false; elapsed = 0; testStart = nil; focus = false; flightPhase = 0; backgroundPhase = 0;motionStamp = CACurrentMediaTime() }
-    func select(_ aircraft: Aircraft) { qaTime = nil; settings.aircraft = aircraft
-        let saved=UserDefaults.standard.string(forKey:"livery-"+aircraft.rawValue) ?? "CCA"
-        livery=Livery.matching(saved,aircraft:aircraft) ?? Livery.defaultLivery(for:aircraft)
-        liveryError=nil;settings.geometry=sceneGeometry;cameraDistance=viewPreset == .orbit ? orbitDistance : 76
+    func preferredLivery(for aircraft: Aircraft) -> Livery {
+        let saved=UserDefaults.standard.string(forKey:"livery-"+aircraft.rawValue)
+        return saved.flatMap { Livery.matching($0,aircraft:aircraft) } ?? Livery.defaultLivery(for:aircraft)
+    }
+    func select(_ aircraft: Aircraft, livery requested: Livery? = nil) {
+        qaTime = nil; settings.aircraft = aircraft
+        if let requested, requested.isNeutral || requested.aircraft == aircraft.rawValue {
+            chooseLivery(requested)
+        } else {
+            livery = preferredLivery(for:aircraft)
+        }
+        liveryError=nil;cameraDistance=viewPreset == .orbit ? orbitDistance : 76
         elapsed = 0; origin = CACurrentMediaTime(); flightPhase = 0; backgroundPhase = 0;motionStamp = CACurrentMediaTime() }
     func testFlash() { qaTime = nil; testStart = CACurrentMediaTime() }
     func frameLamps() -> [Lamp] {

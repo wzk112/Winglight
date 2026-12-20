@@ -1,0 +1,23 @@
+[
+  {
+    "file": "CSN_Non_ACF.webp",
+    "source": "https://raw.githubusercontent.com/kolos26/GEOFS-LiverySelector/c8b037aaf12d634a7f16a71443c1b177f021587a/liveries/airbus_a321neo/CSN_Non_ACF.webp",
+    "sha256": "e49faad44b2af6a9960ad8798f566780dd04a54808d4fa07a0c49d21583f6e89",
+    "credit": "B-20AJ",
+    "license": "MIT"
+  },
+  {
+    "file": "ANA.webp",
+    "source": "https://raw.githubusercontent.com/kolos26/GEOFS-LiverySelector/c8b037aaf12d634a7f16a71443c1b177f021587a/liveries/airbus_a321-211/ANA.webp",
+    "sha256": "8fc17b57d0cd96bab62ee06f25479940c01d3229be1c36f41320ea3408170cbd",
+    "credit": "CP8888",
+    "license": "MIT"
+  },
+  {
+    "file": "CCA_Non_ACF.webp",
+    "source": "https://raw.githubusercontent.com/kolos26/GEOFS-LiverySelector/c8b037aaf12d634a7f16a71443c1b177f021587a/liveries/airbus_a321neo/CCA_Non_ACF.webp",
+    "sha256": "cba087ad5052bbee835fedaaa51c9484b1ee36803ebba6de729b2c71dc8f8009",
+    "credit": "B-20AJ",
+    "license": "MIT"
+  }
+]

@@ -2,42 +2,76 @@ import Foundation
 import simd
 
 public enum Aircraft: String, CaseIterable, Identifiable, Sendable {
-    case airbus, boeing, b77w, b788, b789, b78x, a332, a333, a359
+    // Raw values are persistent preference keys and asset directory identifiers.
+    case airbus, a20n, a321, a21n, a332, a333, a339, a359, a35k
+    case boeing, b38m, b744, b748, b77w, b788, b789, b78x
+    case e190
     public var id: String { rawValue }
     public var title: String { maker.capitalized + " " + modelName }
     public var modelName: String {
         switch self {
-        case .airbus: "A320"
+        case .airbus: "A320-200"
+        case .a20n: "A320neo"
+        case .a321: "A321-200"
+        case .a21n: "A321neo"
         case .boeing: "737-800"
+        case .b38m: "737 MAX 8"
+        case .b744: "747-400"
+        case .b748: "747-8i"
         case .b77w: "777-300ER"
         case .b788: "787-8"
         case .b789: "787-9"
         case .b78x: "787-10"
         case .a332: "A330-200"
         case .a333: "A330-300"
+        case .a339: "A330-900"
         case .a359: "A350-900"
+        case .a35k: "A350-1000"
+        case .e190: "E190"
         }
     }
     public var shortName: String { self == .airbus ? "A320" : self == .boeing ? "B738" : rawValue.uppercased() }
-    public var maker: String { [.airbus,.a332,.a333,.a359].contains(self) ? "AIRBUS" : "BOEING" }
-    public var isWidebody: Bool { self != .airbus && self != .boeing }
+    public var maker: String {
+        switch self {
+        case .airbus,.a20n,.a321,.a21n,.a332,.a333,.a339,.a359,.a35k: "AIRBUS"
+        case .boeing,.b38m,.b744,.b748,.b77w,.b788,.b789,.b78x: "BOEING"
+        case .e190: "EMBRAER"
+        }
+    }
+    public var isWidebody: Bool {
+        switch self {
+        case .a332,.a333,.a339,.a359,.a35k,.b744,.b748,.b77w,.b788,.b789,.b78x: true
+        case .airbus,.a20n,.a321,.a21n,.boeing,.b38m,.e190: false
+        }
+    }
+    /// The two original models use dedicated shader inputs. New single-aisle
+    /// models use the same texture atlas path as the widebody models.
+    public var usesAtlas: Bool { self != .airbus && self != .boeing }
     public var family: String {
         switch self {
-        case .airbus: "A320"
-        case .boeing: "737"
+        case .airbus,.a20n: "A320"
+        case .a321,.a21n: "A321"
+        case .boeing,.b38m: "737"
+        case .b744,.b748: "747"
         case .b77w: "777"
         case .b788,.b789,.b78x: "787"
-        case .a332,.a333: "A330"
-        case .a359: "A350"
+        case .a332,.a333,.a339: "A330"
+        case .a359,.a35k: "A350"
+        case .e190: "E190"
         }
     }
     public var defaultAsset: String {
         switch self {
         case .airbus,.boeing: rawValue
+        case .a20n: "a20n-pw"
+        case .a321: "a321-cfm"
+        case .a21n,.b38m: rawValue+"-leap"
+        case .b744: "b744-cf6"
         case .b77w: "b77w-ge90"
-        case .b788,.b789,.b78x: rawValue+"-genx"
-        case .a332,.a333: rawValue+"-rr"
-        case .a359: "a359-xwb"
+        case .b748,.b788,.b789,.b78x: rawValue+"-genx"
+        case .a332,.a333,.a339: rawValue+"-rr"
+        case .a359,.a35k: rawValue+"-xwb"
+        case .e190: "e190-cf34"
         }
     }
     public var geometry: AircraftGeometry { AircraftGeometry.catalog[defaultAsset]! }
@@ -45,18 +79,53 @@ public enum Aircraft: String, CaseIterable, Identifiable, Sendable {
     public var span: Double { geometry.span }
     public var bodyWidth: Double { geometry.bodyWidth }
     public var tailSpan: Double { geometry.tailSpan }
+    fileprivate var doubleWingFlash: Bool {
+        switch self {
+        case .airbus,.a20n,.a321,.a21n,.a332,.a333,.a339,.a359,.a35k: true
+        case .boeing,.b38m,.b744,.b748,.b77w,.b788,.b789,.b78x,.e190: false
+        }
+    }
     public var patternDescription: String {
         if self == .airbus { return "Collins LED · 翼尖双闪 / 尾部单闪" }
-        if self == .a332 || self == .a333 { return "翼尖双闪 / 尾部单闪；脉宽与间隔为模拟值" }
-        if self == .a359 { return "LED 双闪示意；精确时序尚未核实" }
-        return "单闪示意；精确脉宽与相位尚未核实"
+        if self == .a332 || self == .a333 { return "翼尖双闪 / 尾部单闪" }
+        return doubleWingFlash ? "翼尖双闪 / 尾部单闪示意" : "翼尖与尾部单闪示意"
+    }
+    private var aliases: [String] {
+        switch self {
+        case .airbus: ["A320ceo"]
+        case .a20n: ["320neo","A320N"]
+        case .a321: ["A321ceo"]
+        case .a21n: ["321neo","A321N"]
+        case .a339: ["A330neo","A330-900neo"]
+        case .a35k: ["A350-1K"]
+        case .b38m: ["737-8","737-8 MAX","MAX 8","7M8","Boeing 737-8"]
+        case .b748: ["747-8","747-8 Intercontinental"]
+        case .e190: ["ERJ-190","E-190","E-Jet 190"]
+        default: []
+        }
+    }
+    private static func normalized(_ value: String) -> String {
+        value.lowercased().filter { $0.isLetter || $0.isNumber }
+    }
+    private var identifiers: [String] {
+        var values = [rawValue,shortName,modelName,title] + aliases
+        if maker == "BOEING" {
+            values.append(String(shortName.dropFirst()))
+            values += ([modelName] + aliases).map { "B"+$0 }
+        }
+        return values.map(Self.normalized)
+    }
+    public func matches(_ query: String) -> Bool {
+        let q=Self.normalized(query)
+        if q.isEmpty { return true }
+        // A complete MAX designation should not be a prefix search on the NG.
+        if self == .boeing && ["7378","b7378","boeing7378"].contains(q) { return false }
+        let localMaker = maker=="AIRBUS" ? "空客 空中客车" : maker=="BOEING" ? "波音" : "巴航工 巴西航空工业"
+        return localMaker.contains(q) || identifiers.contains { $0.contains(q) }
     }
     public static func parse(_ value: String) -> Aircraft? {
-        let q=value.lowercased()
-        if q=="77w" { return .b77w }
-        if q=="a320" { return .airbus }
-        if q=="b738" || q=="738" { return .boeing }
-        return allCases.first { $0.rawValue==q || $0.modelName.lowercased()==q }
+        let q=normalized(value)
+        return allCases.first { $0.identifiers.contains(q) }
     }
 }
 public struct AircraftGeometry: Codable, Sendable {
@@ -66,6 +135,10 @@ public struct AircraftGeometry: Codable, Sendable {
     public let bodyWidth: Double
     public let tailSpan: Double
     public let engineXY: [Double]
+    /// Signed [x, y] fan axes in aircraft coordinates for four-engine assemblies.
+    public let engineCenters: [[Double]]?
+    /// Longitudinal fan positions corresponding to the axes above.
+    public let engineZ: [Double]?
     public let bodyCenterY: Double
     public let finHeight: Double
     public let lights: [String:[Double]]
@@ -109,7 +182,7 @@ public struct LightSettings {
     // Collins master beacon 8ES455967: 55 ± 5/min; the white slave lamps accept 60 ± 5/min.
     public var cyclesPerMinute: Double { aircraft == .airbus ? 55 : 60 }
     public var doubleGap: Double { 0.110 }
-    public var wingStarts: [Double] { aircraft.maker == "AIRBUS" ? [0,doubleGap] : [0] }
+    public var wingStarts: [Double] { aircraft.doubleWingFlash ? [0,doubleGap] : [0] }
     public var pulseWidth: Double { aircraft == .airbus ? 0.050 : 0.055 }
     public var tailWidth: Double { aircraft == .airbus ? 0.110 : 0.055 }
     public var beaconWidth: Double { aircraft == .airbus ? 0.200 : 0.120 }
@@ -148,6 +221,12 @@ public enum Lighting {
             }
             var landing=geometry.point("landing");landing.x=side*abs(landing.x)
             result.append(Lamp(prefix+"-landing",landing,.landing,SIMD3(1,0.94,0.83),s.landing ? 1 : 0,0.8,.forwardSpot))
+            // The 747-400 donor defines separate inboard and outboard lenses.
+            // Preserve both at their calibrated stations when supplied.
+            if geometry.lights["landingOuter"] != nil {
+                var outer=geometry.point("landingOuter");outer.x=side*abs(outer.x)
+                result.append(Lamp(prefix+"-landing-outer",outer,.landing,SIMD3(1,0.94,0.83),s.landing ? 1 : 0,0.8,.forwardSpot))
+            }
             var logo=geometry.point("logo");logo.x=side*abs(logo.x)
             result.append(Lamp(prefix+"-logo",logo,.logo,SIMD3(1,0.94,0.83),s.logo ? 0.35 : 0,0.35,left ? .logoPort : .logoStarboard))
         }

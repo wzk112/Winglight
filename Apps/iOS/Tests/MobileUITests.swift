@@ -2,6 +2,31 @@ import XCTest
 
 @MainActor final class MobileUITests: XCTestCase {
     override func setUpWithError() throws { continueAfterFailure=false }
+    private func modelButton(_ title: String, in app: XCUIApplication) -> XCUIElement {
+        // Cards announce the selected model followed by its livery count or airline.
+        app.buttons.matching(NSPredicate(format:"label == %@ OR label BEGINSWITH %@",title,title+"，")).firstMatch
+    }
+    func testSelectingA350StretchShowsItsOwnAirlines() throws {
+        let app=XCUIApplication();app.launchArguments=["--uitesting"];app.launch()
+        XCUIDevice.shared.orientation = .portrait
+        let picker=app.buttons["选择机型"].firstMatch
+        XCTAssertTrue(picker.waitForExistence(timeout:30));picker.tap()
+        let modelSearch=app.textFields.firstMatch
+        XCTAssertTrue(modelSearch.waitForExistence(timeout:10));modelSearch.tap();modelSearch.typeText("A350\n")
+        let stretch=modelButton("Airbus A350-1000",in:app)
+        XCTAssertTrue(stretch.waitForExistence(timeout:10))
+        XCTAssertTrue(modelButton("Airbus A350-900",in:app).exists)
+        stretch.tap()
+        let liveries=app.buttons["打开涂装库"].firstMatch
+        XCTAssertTrue(liveries.waitForExistence(timeout:10));liveries.tap()
+        let search=app.textFields["搜索航空公司或代码"]
+        XCTAssertTrue(search.waitForExistence(timeout:10));search.tap();search.typeText("BAW\n")
+        let britishAirways=app.buttons.matching(NSPredicate(format:"label CONTAINS %@", "英国航空")).firstMatch
+        XCTAssertTrue(britishAirways.waitForExistence(timeout:10))
+        let cathay=app.buttons.matching(NSPredicate(format:"label CONTAINS %@", "国泰航空")).firstMatch
+        XCTAssertTrue(cathay.waitForNonExistence(timeout:5))
+    }
+
     func testControlsAircraftLiveriesSettingsAndImmersionAcrossOrientations() throws {
         let app=XCUIApplication();app.launchArguments=["--uitesting"];app.launch()
         XCUIDevice.shared.orientation = .landscapeLeft
@@ -9,7 +34,7 @@ import XCTest
         screenshot("landscape")
         app.buttons["选择机型"].firstMatch.tap()
         app.textFields.firstMatch.tap();app.textFields.firstMatch.typeText("A350\n")
-        app.buttons["Airbus A350-900"].tap()
+        modelButton("Airbus A350-900",in:app).tap()
         XCTAssertTrue(app.buttons["选择机型"].firstMatch.waitForExistence(timeout:10))
         app.buttons["打开涂装库"].firstMatch.tap()
         let search=app.textFields["搜索航空公司或代码"]

@@ -21,7 +21,7 @@ struct MobileContentView: View {
                     VStack(spacing:12) {
                         if !state.focus { header(compact:!wide) }
                         if state.showDimensions {
-                            Text(String(format:"机长 %.2f m · 翼展 %.2f m\n机身宽 %.2f m · 尾翼跨度 %.2f m",state.settings.aircraft.length,state.settings.aircraft.span,state.settings.aircraft.bodyWidth,state.settings.aircraft.tailSpan))
+                            Text(String(format:"机长 %.2f m · 翼展 %.2f m\n机身宽 %.2f m · 尾翼跨度 %.2f m",state.sceneGeometry.length,state.sceneGeometry.span,state.sceneGeometry.bodyWidth,state.sceneGeometry.tailSpan))
                                 .font(.caption.monospaced()).padding(12).floatingGlass(16)
                         }
                         Spacer(minLength:0)
@@ -89,7 +89,7 @@ struct MobileContentView: View {
                     Label(state.settings.aircraft.modelName,systemImage:"airplane").font(.headline)
                 }.buttonStyle(.plain).accessibilityLabel("选择机型")
                 Button { state.showLiveries=true } label: {
-                    Text(state.livery.title).font(.caption).lineLimit(1).frame(minHeight:32).contentShape(Rectangle())
+                    Text(state.livery.displayTitle).font(.caption).lineLimit(1).frame(minHeight:32).contentShape(Rectangle())
                 }.buttonStyle(.plain).accessibilityLabel("打开涂装库")
             }.padding(14).floatingGlass(20)
             Spacer(minLength:0)

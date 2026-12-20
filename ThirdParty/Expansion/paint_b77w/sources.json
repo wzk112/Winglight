@@ -1,0 +1,169 @@
+{
+  "CA77W-01.webp": {
+    "url": "https://raw.githubusercontent.com/kolos26/GEOFS-LiverySelector/bd05e90779060883a28b467a577077628c8b355c/liveries/boeing_b777-300er/CA77W-01.webp",
+    "size": [
+      4096,
+      4096
+    ],
+    "bytes": 881304,
+    "sha256": "dd64504104b4210b1d25a11203aa9fde207c3d891d05751b589b71c8f50900c7",
+    "rows": [
+      {
+        "name": "Air China (old design)",
+        "texture": [
+          "/models/aircraft/premium/777_300/specular_0.jpg",
+          "https://cdn.jsdelivr.net/gh/kolos26/GEOFS-LiverySelector@main/liveries/boeing_b777-300er/CA77W-01.webp"
+        ],
+        "credits": "random_person_in_the_world"
+      }
+    ]
+  },
+  "Korean.webp": {
+    "url": "https://raw.githubusercontent.com/kolos26/GEOFS-LiverySelector/bd05e90779060883a28b467a577077628c8b355c/liveries/boeing_b777-300er/Korean.webp",
+    "size": [
+      4096,
+      4096
+    ],
+    "bytes": 940724,
+    "sha256": "be6dce12d0fa323cea4c0984f58707539f61108d6344331fca771028b1b08f13",
+    "rows": [
+      {
+        "name": "Korean Air Lines",
+        "texture": [
+          "/models/aircraft/premium/777_300/specular_0.jpg",
+          "https://cdn.jsdelivr.net/gh/kolos26/GEOFS-LiverySelector@main/liveries/boeing_b777-300er/Korean.webp"
+        ],
+        "credits": "KN5290"
+      }
+    ]
+  },
+  "ana.webp": {
+    "url": "https://raw.githubusercontent.com/kolos26/GEOFS-LiverySelector/bd05e90779060883a28b467a577077628c8b355c/liveries/boeing_b777-300er/ana.webp",
+    "size": [
+      4096,
+      4096
+    ],
+    "bytes": 796566,
+    "sha256": "baacba0600d8b7669bc002c27f9a0977174866225ee977b4152dd741e9c3f978",
+    "rows": [
+      {
+        "name": "ANA",
+        "texture": [
+          "/models/aircraft/premium/777_300/specular_0.jpg",
+          "https://cdn.jsdelivr.net/gh/kolos26/GEOFS-LiverySelector@main/liveries/boeing_b777-300er/ana.webp"
+        ],
+        "credits": "Ivan Dmitriev"
+      }
+    ]
+  },
+  "chinaeastern.webp": {
+    "url": "https://raw.githubusercontent.com/kolos26/GEOFS-LiverySelector/bd05e90779060883a28b467a577077628c8b355c/liveries/boeing_b777-300er/chinaeastern.webp",
+    "size": [
+      4096,
+      4096
+    ],
+    "bytes": 957928,
+    "sha256": "2419f3e94d19b28c9cf6a0aa72677bf289eb3bc59ec99a4f845eeb7638a7a20c",
+    "rows": [
+      {
+        "name": "China Eastern Airlines",
+        "texture": [
+          "/models/aircraft/premium/777_300/specular_0.jpg",
+          "https://cdn.jsdelivr.net/gh/kolos26/GEOFS-LiverySelector@main/liveries/boeing_b777-300er/chinaeastern.webp"
+        ],
+        "credits": "random_person_in_the_world"
+      }
+    ]
+  },
+  "chinasouthern.webp": {
+    "url": "https://raw.githubusercontent.com/kolos26/GEOFS-LiverySelector/bd05e90779060883a28b467a577077628c8b355c/liveries/boeing_b777-300er/chinasouthern.webp",
+    "size": [
+      4096,
+      4096
+    ],
+    "bytes": 726380,
+    "sha256": "24af416730234fae176936df34cb7614c07f2ef782b356f501558c426031287b",
+    "rows": [
+      {
+        "name": "China Southern Airlines",
+        "texture": [
+          "/models/aircraft/premium/777_300/specular_0.jpg",
+          "https://cdn.jsdelivr.net/gh/kolos26/GEOFS-LiverySelector@main/liveries/boeing_b777-300er/chinasouthern.webp"
+        ]
+      }
+    ]
+  },
+  "jaltsurumaru.webp": {
+    "url": "https://raw.githubusercontent.com/kolos26/GEOFS-LiverySelector/bd05e90779060883a28b467a577077628c8b355c/liveries/boeing_b777-300er/jaltsurumaru.webp",
+    "size": [
+      4096,
+      4096
+    ],
+    "bytes": 954728,
+    "sha256": "cc9ac7eb1f3101bb42394afe6e9122105326e758630271279be7333b411e190b",
+    "rows": [
+      {
+        "name": "Japan Airlines (Tsurmaru design)",
+        "texture": [
+          "/models/aircraft/premium/777_300/specular_0.jpg",
+          "https://cdn.jsdelivr.net/gh/kolos26/GEOFS-LiverySelector@main/liveries/boeing_b777-300er/jaltsurumaru.webp"
+        ],
+        "credits": "luca b & Ivan Dmitriev"
+      }
+    ]
+  },
+  "newzealand.webp": {
+    "url": "https://raw.githubusercontent.com/kolos26/GEOFS-LiverySelector/bd05e90779060883a28b467a577077628c8b355c/liveries/boeing_b777-300er/newzealand.webp",
+    "size": [
+      4096,
+      4096
+    ],
+    "bytes": 954628,
+    "sha256": "8192dee79199f617209de8b430cc166beb847b482015b070c57e295acba0e489",
+    "rows": [
+      {
+        "name": "Air New Zealand",
+        "texture": [
+          "/models/aircraft/premium/777_300/specular_0.jpg",
+          "https://cdn.jsdelivr.net/gh/kolos26/GEOFS-LiverySelector@main/liveries/boeing_b777-300er/newzealand.webp"
+        ],
+        "credits": "yicha.25"
+      }
+    ]
+  },
+  "AFR1blanc.png": {
+    "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR1blanc.png",
+    "sha256": "3634783944b63fc4302cb39de9a1151f5c86746e243c3ff1955c18905fc0ba49",
+    "bytes": 1821159,
+    "credit": "franck-vmd and FlightGear 777 contributors",
+    "license": "GPL-2.0"
+  },
+  "AFR4blanc.png": {
+    "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR4blanc.png",
+    "sha256": "04f588df2977017dbf71fcdbf46e1afb3e2a25cebdfcc0c325e5c98bf032666b",
+    "bytes": 871660,
+    "credit": "franck-vmd and FlightGear 777 contributors",
+    "license": "GPL-2.0"
+  },
+  "AFR5blanc.png": {
+    "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR5blanc.png",
+    "sha256": "256d48c5b2d035bfb2c960cfb59194fb7890294ce47d40353fad3749c0bb5624",
+    "bytes": 6702796,
+    "credit": "franck-vmd and FlightGear 777 contributors",
+    "license": "GPL-2.0"
+  },
+  "AFR8LAT.png": {
+    "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR8LAT.png",
+    "sha256": "76e2d426ac972f83324e606e6ac093faad63003885eb5654ef7766c5a3c09a8c",
+    "bytes": 2374698,
+    "credit": "franck-vmd and FlightGear 777 contributors",
+    "license": "GPL-2.0"
+  },
+  "AFR2blanc.xml": {
+    "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR2blanc.xml",
+    "sha256": "61de4a364512b06f4dee029a63d334067ddaa399839dbbe6b2466cacf438597b",
+    "bytes": 1688,
+    "credit": "franck-vmd and FlightGear 777 contributors",
+    "license": "GPL-2.0"
+  }
+}

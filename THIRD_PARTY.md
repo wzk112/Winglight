@@ -8,6 +8,32 @@ permission to use later GPL versions where stated upstream.
 [Package.swift](Package.swift) declares no external Swift packages.
 FlightGear's engine is not linked; its community projects provide model and artwork data.
 
+## Release 1.7.0 for macOS and GLB files
+
+The new aircraft and paints have a [per-type source and license index](docs/EXPANSION_RIGHTS.md).
+See also [airline and aircraft evidence](docs/EXPANSION_FLEETS.md) and
+[the original files and modification notes](ThirdParty/Expansion/).
+This release uses FlightGear community projects under their respective GPL
+grants and artwork from GEOFS-LiverySelector under its published MIT notice.
+The individual source records, artist names and upstream notices accompany
+the files. The original creators retain their rights. The MAX 8 repository
+later removed its 3D files without stating why. The original grant chain for
+those meshes and some contributed paintwork could not be independently confirmed.
+
+In December 2026 Winglight assembled and adapted exterior geometry, engines,
+window masks, textures and paint, generated occlusion data and exported
+self-contained glTF scenes. The A330-900 and A350-1000 are adaptations of
+the A330-300 and A350-900 respectively. JTA E190 is a fictional design.
+Corresponding source for this version comprises the [v1.7.0 tree](https://github.com/wzk112/Winglight/tree/v1.7.0)
+and [matching resource archive](https://github.com/wzk112/Winglight/releases/download/v1.7.0/Winglight-1.7.0-assets.tar.gz).
+See [build and export instructions](scripts/expansion/README.md).
+
+The GLB files retain the upstream license obligations. Unreal Engine's
+Non-Compatible Licenses clause lists GPL content. Format support does not grant
+permission to combine these files with Unreal Engine. Check the applicable
+terms and obtain compatible rights first. Blender and the Khronos glTF
+Validator are separate validation tools and are not bundled with Winglight.
+
 ## Release 1.5.1
 
 The performance and lightning update adds no third-party dependency, model or

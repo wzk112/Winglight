@@ -14,7 +14,12 @@ struct Livery: Codable, Identifiable, Hashable {
     var model: String? = nil
     var textures: [String]? = nil
     var special: Bool? = nil
+    var fictional: Bool? = nil
     var textureSize: [Int]? = nil
+    var displayTitle: String {
+        guard fictional == true, !title.contains("概念"), !title.contains("假想") else { return title }
+        return "概念涂装 · " + title
+    }
     var resolutionLabel: String { textureSize.map { "\($0[0]) × \($0[1])" } ?? "\(resolution) × \(resolution)" }
     let resolution: Int
     let note: String
@@ -36,22 +41,49 @@ struct Livery: Codable, Identifiable, Hashable {
         guard let url=WinglightResources.bundle.url(forResource:"catalog",withExtension:"json",subdirectory:"Liveries"),let data=try? Data(contentsOf:url),let result=try? JSONDecoder().decode([Livery].self,from:data) else { return [] }
         return result
     }()
-    static func available(for aircraft: Aircraft) -> [Livery] { catalog.filter { $0.aircraft == aircraft.rawValue } }
+    private static let byAircraft = Dictionary(grouping:catalog,by:\.aircraft)
+    private static let airlineCodes = Set(catalog.map { $0.code.uppercased() })
+    static func isAirlineCode(_ query: String) -> Bool {
+        query.count == 3 && airlineCodes.contains(query.uppercased())
+    }
+    static func available(for aircraft: Aircraft) -> [Livery] { byAircraft[aircraft.rawValue] ?? [] }
     static func defaultLivery(for aircraft: Aircraft) -> Livery { available(for:aircraft).first { $0.code == "CCA" } ?? available(for:aircraft).first ?? .neutral }
+    // A neutral airframe still samples the fan texture. Its atlas must use
+    // the same engine and UV layout as the unpainted default assembly.
+    static func atlasReference(for aircraft: Aircraft) -> Livery {
+        let primary = defaultLivery(for:aircraft)
+        if primary.asset(for:aircraft) == aircraft.defaultAsset { return primary }
+        return available(for:aircraft).first { $0.asset(for:aircraft) == aircraft.defaultAsset } ?? primary
+    }
     static var airChina: Livery { defaultLivery(for:.airbus) }
     static func matching(_ query: String,aircraft: Aircraft) -> Livery? {
         if query == "neutral" { return .neutral }
         return available(for:aircraft).first { $0.id == query || $0.code.caseInsensitiveCompare(query) == .orderedSame }
     }
+    private static let aliases: [String:String] = [
+        "CCA":"国航 中国国际航空","CSN":"南航 中国南方航空","CXA":"厦航 厦门航空","CES":"东航","CHH":"海航",
+        "CAL":"华航","DAL":"达美","DLH":"汉莎","QFA":"澳航 澳洲航空","BAW":"英航","AFR":"法航","ACA":"加航",
+        "UAL":"美联航 美国联合航空","JAL":"日航","ANA":"全日空","KAL":"大韩 韩航","KLM":"荷航","SWR":"瑞航",
+        "CPA":"国泰","CEB":"宿务 宿雾太平洋","AAL":"美航 美国航空","ANZ":"纽航 新西兰航空",
+        "CSH":"上航 上海航空","AMX":"墨航 墨西哥航空","WJA":"西捷","APJ":"乐桃 桃子航空",
+        "JST":"捷星","JTA":"日本越洋","ALK":"斯航 斯里兰卡"
+    ]
     func matches(_ query: String) -> Bool {
         let q=query.trimmingCharacters(in:.whitespacesAndNewlines)
-        let aliases: [String:String] = ["CCA":"国航 中国国际航空","CSN":"南航 中国南方航空","CXA":"厦航 厦门航空","CES":"东航","CHH":"海航","CAL":"华航","DAL":"达美","DLH":"汉莎","QFA":"澳航 澳洲航空","BAW":"英航","AFR":"法航","ACA":"加航","UAL":"美联航 美国联合航空","JAL":"日航","ANA":"全日空","KAL":"大韩","KLM":"荷航","SWR":"瑞航"]
-        return q.isEmpty || [title,english,code,aliases[code] ?? ""].contains { $0.localizedStandardContains(q) }
+        // Keep ANA separate from Air Canada and include codes such as CCA-GOLD.
+        if Self.isAirlineCode(q) { return code.prefix(3).uppercased() == q.uppercased() }
+        return q.isEmpty || [displayTitle,english,code,Self.aliases[String(code.prefix(3))] ?? ""].contains { $0.localizedStandardContains(q) }
     }
 }
 
 struct LiveryPicker: View {
     @ObservedObject var state: AppState
+    #if os(iOS)
+    @Environment(\.horizontalSizeClass) private var horizontalSizeClass
+    private var compact: Bool { horizontalSizeClass == .compact }
+    #else
+    private let compact = false
+    #endif
     @State private var search = ""
     @State private var region = "全部"
     @State private var favoritesOnly = false
@@ -102,19 +134,26 @@ struct LiveryPicker: View {
                                     Text(livery.code.prefix(3)).font(.system(size:11,weight:.semibold,design:.monospaced))
                                         .frame(width:42,height:42).background(.tint.opacity(0.10),in:RoundedRectangle(cornerRadius:10))
                                     VStack(alignment:.leading,spacing:4) {
-                                        Text(livery.title).font(.system(size:13,weight:.medium))
+                                        Text(livery.displayTitle).font(.system(size:13,weight:.medium))
                                         Text((livery.special == true ? "彩绘 · " : "") + livery.english).font(.system(size:10)).foregroundStyle(.secondary).lineLimit(1)
+                                        if compact {
+                                            Text(livery.resolutionLabel).font(.system(size:10,weight:.medium,design:.monospaced)).foregroundStyle(.secondary)
+                                        }
                                     }
-                                    Spacer()
-                                    VStack(alignment:.trailing,spacing:4) {
-                                        Text(livery.resolutionLabel).font(.system(size:10,weight:.medium,design:.monospaced)).foregroundStyle(.secondary)
-                                        if state.livery.id == livery.id { Image(systemName:"checkmark.circle.fill").foregroundStyle(.tint) }
-                                    }.frame(width:100,alignment:.trailing).lineLimit(1)
+                                    Spacer(minLength:0)
+                                    if !compact || state.livery.id == livery.id {
+                                        VStack(alignment:.trailing,spacing:4) {
+                                            if !compact {
+                                                Text(livery.resolutionLabel).font(.system(size:10,weight:.medium,design:.monospaced)).foregroundStyle(.secondary)
+                                            }
+                                            if state.livery.id == livery.id { Image(systemName:"checkmark.circle.fill").foregroundStyle(.tint) }
+                                        }.frame(width:compact ? 16 : 100,alignment:.trailing).lineLimit(1)
+                                    }
                                 }.contentShape(Rectangle())
                             }.buttonStyle(.plain)
                             Button { state.toggleFavorite(livery) } label: {
                                 Image(systemName:state.favoriteLiveries.contains(livery.id) ? "star.fill" : "star").foregroundStyle(state.favoriteLiveries.contains(livery.id) ? Color.orange : Color.secondary).frame(width:44,height:44)
-                            }.buttonStyle(.plain).help("收藏 \(livery.title)")
+                            }.buttonStyle(.plain).help("收藏 \(livery.displayTitle)")
                         }.padding(10).background(state.livery.id == livery.id ? Color.accentColor.opacity(0.09) : Color.primary.opacity(0.025),in:RoundedRectangle(cornerRadius:12))
                     }
                     if filtered.isEmpty { ContentUnavailableView("没有匹配的涂装",systemImage:"magnifyingglass",description:Text("试试航空公司中文名、英文名或三字代码。")) }
@@ -123,7 +162,7 @@ struct LiveryPicker: View {
             HStack(alignment:.top,spacing:10) {
                 if state.liveryLoading { ProgressView().controlSize(.small) }
                 VStack(alignment:.leading,spacing:4) {
-                    Text(state.liveryLoading ? "正在载入 \(state.livery.title)…" : state.livery.title).font(.system(size:12,weight:.medium))
+                    Text(state.liveryLoading ? "正在载入 \(state.livery.displayTitle)…" : state.livery.displayTitle).font(.system(size:12,weight:.medium))
                     Text(state.liveryError ?? state.livery.note).font(.system(size:10)).foregroundStyle(.secondary).fixedSize(horizontal:false,vertical:true)
                 }
                 Spacer()

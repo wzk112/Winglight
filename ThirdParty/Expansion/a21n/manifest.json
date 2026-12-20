@@ -1,0 +1,108 @@
+{
+  "repo": "FGMEMBERS/A320neo",
+  "version": "2b867a721e2bed334fdc47bfed7ae6d9e55e5004",
+  "files": [
+    {
+      "path": "COPYING",
+      "bytes": 18007,
+      "sha256": "dcc100d4161cc0b7177545ab6e47216f84857cda3843847c792a25289852dcaa",
+      "url": "https://raw.githubusercontent.com/FGMEMBERS/A320neo/2b867a721e2bed334fdc47bfed7ae6d9e55e5004/COPYING"
+    },
+    {
+      "path": "A321neo-set.xml",
+      "bytes": 7132,
+      "sha256": "f9b2c1c7e21def58775061695b89ed839f177e273b90129e8865d7e8dc8209f5",
+      "url": "https://raw.githubusercontent.com/FGMEMBERS/A320neo/2b867a721e2bed334fdc47bfed7ae6d9e55e5004/A321neo-set.xml"
+    },
+    {
+      "path": "Models/A321neo.xml",
+      "bytes": 9959,
+      "sha256": "f44f9ee4c49dd365cc9eaf9b2a483ab4781097914832e1be314198a9a0b902aa",
+      "url": "https://raw.githubusercontent.com/FGMEMBERS/A320neo/2b867a721e2bed334fdc47bfed7ae6d9e55e5004/Models/A321neo.xml"
+    },
+    {
+      "path": "Models/Fuselages/a321neo.fuselage.xml",
+      "bytes": 17025,
+      "sha256": "f1d4e0c389d042a1477811f5d40079b839efa4e7da2aff3572cfbb829021c3f6",
+      "url": "https://raw.githubusercontent.com/FGMEMBERS/A320neo/2b867a721e2bed334fdc47bfed7ae6d9e55e5004/Models/Fuselages/a321neo.fuselage.xml"
+    },
+    {
+      "path": "Models/Fuselages/res/a321neo.fuselage.ac",
+      "bytes": 1520193,
+      "sha256": "d89b66cc064e81003edfb4da4a67c2034d35f7771125f2d2cd9dea9e118b2d05",
+      "url": "https://raw.githubusercontent.com/FGMEMBERS/A320neo/2b867a721e2bed334fdc47bfed7ae6d9e55e5004/Models/Fuselages/res/a321neo.fuselage.ac"
+    },
+    {
+      "path": "Models/Fuselages/res/a320.hstab.ac",
+      "bytes": 103231,
+      "sha256": "4d964aec7fb87949eeef5899e85b3cf026a1b94861c933ebee56bd98d1989998",
+      "url": "https://raw.githubusercontent.com/FGMEMBERS/A320neo/2b867a721e2bed334fdc47bfed7ae6d9e55e5004/Models/Fuselages/res/a320.hstab.ac"
+    },
+    {
+      "path": "Models/Fuselages/res/a320.vstab.ac",
+      "bytes": 71344,
+      "sha256": "83a296ecbd897202e40494108b5c6792326ac0518c753bb7bb89e86db5799cad",
+      "url": "https://raw.githubusercontent.com/FGMEMBERS/A320neo/2b867a721e2bed334fdc47bfed7ae6d9e55e5004/Models/Fuselages/res/a320.vstab.ac"
+    },
+    {
+      "path": "Models/Wings/res/a320.wings.ac",
+      "bytes": 382338,
+      "sha256": "b9073f9357ff8b076920f1ba73bf9ae1522f04b8ec5c8534bbe644f27fde7b16",
+      "url": "https://raw.githubusercontent.com/FGMEMBERS/A320neo/2b867a721e2bed334fdc47bfed7ae6d9e55e5004/Models/Wings/res/a320.wings.ac"
+    },
+    {
+      "path": "Models/Wings/res/a320neo.winglets.ac",
+      "bytes": 57438,
+      "sha256": "01bb2c0c3140218548e1e4fac6c4337bcd10b3e3c327a2342d03c309e3e09959",
+      "url": "https://raw.githubusercontent.com/FGMEMBERS/A320neo/2b867a721e2bed334fdc47bfed7ae6d9e55e5004/Models/Wings/res/a320neo.winglets.ac"
+    },
+    {
+      "path": "A320neo-common.xml",
+      "bytes": 44423,
+      "sha256": "ae3d744895a8ae7fb71858c46f311da8b9f6bb2528cc39d59f8fc5c45219ff0f",
+      "url": "https://raw.githubusercontent.com/FGMEMBERS/A320neo/2b867a721e2bed334fdc47bfed7ae6d9e55e5004/A320neo-common.xml"
+    },
+    {
+      "path": "A321neo.xml",
+      "bytes": 46881,
+      "sha256": "2acbd3e5385d09e67f303ed3ecf4678cd2e7baab776cc496fe790cae2596f44a",
+      "url": "https://raw.githubusercontent.com/FGMEMBERS/A320neo/2b867a721e2bed334fdc47bfed7ae6d9e55e5004/A321neo.xml"
+    },
+    {
+      "path": "Models/Wings/res/wings_texture.png",
+      "bytes": 867019,
+      "sha256": "f411574362373f7f898478d0a1bd4553c63b6ce4d1b29371bedbe4c2c8be7aa4",
+      "url": "https://raw.githubusercontent.com/FGMEMBERS/A320neo/2b867a721e2bed334fdc47bfed7ae6d9e55e5004/Models/Wings/res/wings_texture.png"
+    },
+    {
+      "path": "Models/Fuselages/res/A321neo.png",
+      "bytes": 418584,
+      "sha256": "ca82240641220f1dafd973e38542e8e537b5f3b88a5f0897c6ae3cc67076442a",
+      "url": "https://raw.githubusercontent.com/FGMEMBERS/A320neo/2b867a721e2bed334fdc47bfed7ae6d9e55e5004/Models/Fuselages/res/A321neo.png"
+    },
+    {
+      "path": "Models/Wings/a320.wings.xml",
+      "bytes": 21546,
+      "sha256": "aa695340875807123e3cefa3d2288a77aa82b4c070ea8c1bd272c568d0f574c9",
+      "url": "https://raw.githubusercontent.com/FGMEMBERS/A320neo/2b867a721e2bed334fdc47bfed7ae6d9e55e5004/Models/Wings/a320.wings.xml"
+    },
+    {
+      "path": "Models/Wings/a320neo.winglets.xml",
+      "bytes": 859,
+      "sha256": "03edcd2f691815d0f948010f1b4423322b25e44a57f03efe0393fd49c5f64b37",
+      "url": "https://raw.githubusercontent.com/FGMEMBERS/A320neo/2b867a721e2bed334fdc47bfed7ae6d9e55e5004/Models/Wings/a320neo.winglets.xml"
+    },
+    {
+      "path": "Models/Fuselages/a320.vstab.xml",
+      "bytes": 1072,
+      "sha256": "4340e731ce15fb026cb09768874713a42fbf583c9d92900cede29c4628013861",
+      "url": "https://raw.githubusercontent.com/FGMEMBERS/A320neo/2b867a721e2bed334fdc47bfed7ae6d9e55e5004/Models/Fuselages/a320.vstab.xml"
+    },
+    {
+      "path": "Models/Fuselages/a320.hstab.xml",
+      "bytes": 1695,
+      "sha256": "f188015765681a6239c5e1b685e67439c81da056bfde170f0afa186fd06a9bb0",
+      "url": "https://raw.githubusercontent.com/FGMEMBERS/A320neo/2b867a721e2bed334fdc47bfed7ae6d9e55e5004/Models/Fuselages/a320.hstab.xml"
+    }
+  ]
+}

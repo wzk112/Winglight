@@ -23,11 +23,23 @@ public enum Airflow {
         return p+(SIMD3(moved.x,moved.y,moved.z)-p)*influence
     }
     public static func segments(for aircraft: Aircraft,geometry suppliedGeometry: AircraftGeometry? = nil) -> [Segment] {
-        let body = Float(aircraft.bodyWidth)*0.5+0.22
-        let halfLength = Float(aircraft.length)*0.5
-        let halfSpan = Float(aircraft.span)*0.5
-        let geometry=suppliedGeometry ?? aircraft.geometry,scale=Float(aircraft.length/39.47)
+        let geometry=suppliedGeometry ?? aircraft.geometry,scale=Float(geometry.length/39.47)
+        let body = Float(geometry.bodyWidth)*0.5+0.22
+        let halfLength = Float(geometry.length)*0.5
+        let halfSpan = Float(geometry.span)*0.5
         let centerY=Float(geometry.bodyCenterY),wingRoot=Float(geometry.bodyCenterY-geometry.bodyWidth*0.38)
+        // On a swept four-engine wing, outboard fans are several metres aft
+        // of the inboard pair. Shift each analytic tube to its own fan plane.
+        let engines: [(center: SIMD2<Float>, offset: Float)]
+        if let centers=geometry.engineCenters, centers.count==4, centers.allSatisfy({ $0.count==2 }) {
+            let stations=geometry.engineZ
+            engines=centers.enumerated().map { i, axis in
+                let z=stations.flatMap { $0.indices.contains(i) ? $0[i] : nil }
+                return (SIMD2(Float(axis[0]),Float(axis[1])),z.map { Float($0)+7*scale } ?? 0)
+            }
+        } else {
+            engines=[Float(-1),1].map { (SIMD2($0*Float(geometry.engineXY[0]),Float(geometry.engineXY[1])),0) }
+        }
         var seeds = [SIMD2<Float>]()
         // Twelve staggered depth layers keep the flow volumetric when orbiting.
         for column in -18...18 {
@@ -65,10 +77,10 @@ public enum Airflow {
                 let wingY: Float = wingRoot+abs(p.x)*0.065
                 let deltaY = p.y-wingY
                 p.y += (centerY+seed.y > wingRoot+abs(seed.x)*0.065 ? 1 : -1)*1.2*wing*wingProfile*exp(-deltaY*deltaY/7)
-                for side: Float in [-1,1] {
-                    let e = SIMD2<Float>(side*Float(geometry.engineXY[0]),Float(geometry.engineXY[1]))
+                for (e,offset) in engines {
                     let d = SIMD2(p.x,p.y)-e, r2 = simd_length_squared(d)
-                    let influence = smooth(-11*scale,-7*scale,z)*(1-smooth(-3*scale,scale,z))
+                    let localZ=z-offset
+                    let influence = smooth(-11*scale,-7*scale,localZ)*(1-smooth(-3*scale,scale,localZ))
                     let gain = sqrt(1+1.85*influence*influence/max(r2,0.04))
                     p.x = e.x+d.x*gain;p.y = e.y+d.y*gain
                 }

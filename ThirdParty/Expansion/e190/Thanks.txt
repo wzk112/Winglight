@@ -1,0 +1,12 @@
+Thanks to:
+
+Narendran Muraleedharan: Main developer, Thanks for all.
+Skyop : The Basic Systems and Autopilot were derived from Skyop's Airbus A320-family.
+HanselVB : All the Embraer Sounds.
+AndersG : FDM
+Brandano : FDM and the map animations
+Geir : A lot of the cockpit images and specs were from him
+James : Part of the Livery Team.
+Tristan : Part of the Livery Team.
+Chris : Organized the Livery Team and managed the progress.
+Jonathan: Conviasa livery and bugfix

@@ -1,0 +1,77 @@
+[
+  {
+    "path": "ThirdParty/Expansion/a321/A320-family/A321-211-set.xml",
+    "url": "https://raw.githubusercontent.com/FGMEMBERS/A320-family/00038142d3443d7f4aec9410520df608e8ae7ba8/A321-211-set.xml",
+    "sha256": "af3fc13dc99f65be517085144824bfebb3a096cdd871570af58353c0c8c04375"
+  },
+  {
+    "path": "ThirdParty/Expansion/a321/A320-family/COPYING",
+    "url": "https://raw.githubusercontent.com/FGMEMBERS/A320-family/00038142d3443d7f4aec9410520df608e8ae7ba8/COPYING",
+    "sha256": "dcc100d4161cc0b7177545ab6e47216f84857cda3843847c792a25289852dcaa"
+  },
+  {
+    "path": "ThirdParty/Expansion/a321/A320-family/Models/Wings/a320.winglets.ac",
+    "url": "https://raw.githubusercontent.com/FGMEMBERS/A320-family/00038142d3443d7f4aec9410520df608e8ae7ba8/Models/Wings/a320.winglets.ac",
+    "sha256": "f7cb82f20c1ccf67763fb6f50cf3ec5e8ac2d756deb0a62b19eb2b11eb0ab1b3"
+  },
+  {
+    "path": "ThirdParty/Expansion/a321/A320-family/Models/Wings/a320.wings.ac",
+    "url": "https://raw.githubusercontent.com/FGMEMBERS/A320-family/00038142d3443d7f4aec9410520df608e8ae7ba8/Models/Wings/a320.wings.ac",
+    "sha256": "15e7163e76f63b80ae34e76ef8738201660665221358d2eec3ee31db962b58d9"
+  },
+  {
+    "path": "ThirdParty/Expansion/a321/A320-family/Models/a320.hstab.ac",
+    "url": "https://raw.githubusercontent.com/FGMEMBERS/A320-family/00038142d3443d7f4aec9410520df608e8ae7ba8/Models/a320.hstab.ac",
+    "sha256": "15fa7f17198865f8d87ee8b02d81f1e5b8c728b697fde0942ac2ce895a67daae"
+  },
+  {
+    "path": "ThirdParty/Expansion/a321/A320-family/Models/a320.vstab.ac",
+    "url": "https://raw.githubusercontent.com/FGMEMBERS/A320-family/00038142d3443d7f4aec9410520df608e8ae7ba8/Models/a320.vstab.ac",
+    "sha256": "02bfc7319d358d6d0d7a97826c04a6420f8a9abf37dcbdc78eb4347757540221"
+  },
+  {
+    "path": "ThirdParty/Expansion/a321/A320-family/Models/a321.fuselage.ac",
+    "url": "https://raw.githubusercontent.com/FGMEMBERS/A320-family/00038142d3443d7f4aec9410520df608e8ae7ba8/Models/a321.fuselage.ac",
+    "sha256": "a1e3e59191d80e58c8f6303e31daf0e6a812de0d42c788890bc77c43d2e3ba4f"
+  },
+  {
+    "path": "ThirdParty/Expansion/a321/A320-family/README.md",
+    "url": "https://raw.githubusercontent.com/FGMEMBERS/A320-family/00038142d3443d7f4aec9410520df608e8ae7ba8/README.md",
+    "sha256": "8a90c2cb3cd3506ee870f7454bb3ec741706e0ff537e72618794cd09eeeca9be"
+  },
+  {
+    "path": "ThirdParty/Expansion/a321/A320-family/XMLs/A321-211.xml",
+    "url": "https://raw.githubusercontent.com/FGMEMBERS/A320-family/00038142d3443d7f4aec9410520df608e8ae7ba8/XMLs/A321-211.xml",
+    "sha256": "15c012f8748ef6ea557bd40553ef127fd76438793a3668c3497dce80b2181c4c"
+  },
+  {
+    "path": "ThirdParty/Expansion/a321/A320-family/XMLs/A321-231.xml",
+    "url": "https://raw.githubusercontent.com/FGMEMBERS/A320-family/00038142d3443d7f4aec9410520df608e8ae7ba8/XMLs/A321-231.xml",
+    "sha256": "f8aff0b1a0bdd82207694270cd59b0425d81baad44d8f6124160918e1cce4cb9"
+  },
+  {
+    "path": "ThirdParty/Expansion/a321/A320-family/XMLs/A321.xml",
+    "url": "https://raw.githubusercontent.com/FGMEMBERS/A320-family/00038142d3443d7f4aec9410520df608e8ae7ba8/XMLs/A321.xml",
+    "sha256": "ffb9d2c6e0259c5c922a1aa307d4ac60fe8319ea93de075399f7f749747a02a9"
+  },
+  {
+    "path": "ThirdParty/Expansion/a321/A320-family/XMLs/Wings/a320.wings.xml",
+    "url": "https://raw.githubusercontent.com/FGMEMBERS/A320-family/00038142d3443d7f4aec9410520df608e8ae7ba8/XMLs/Wings/a320.wings.xml",
+    "sha256": "6eeffd46466d8f66103340fa3d3539f2e856d8beb3cffa8d59ac5e7c3dc25eb2"
+  },
+  {
+    "path": "ThirdParty/Expansion/a321/A320-family/XMLs/a321.fuselage.xml",
+    "url": "https://raw.githubusercontent.com/FGMEMBERS/A320-family/00038142d3443d7f4aec9410520df608e8ae7ba8/XMLs/a321.fuselage.xml",
+    "sha256": "18f04b54bb0b90e2dec77fc3da0abc6226d6525f61f644083118ee3b10b78abb"
+  },
+  {
+    "path": "ThirdParty/A320/A320-216.ac",
+    "url": "https://raw.githubusercontent.com/legoboyvdlp/A320-family/fec1ecba767c8fffd145337b27012e89c01e3ade/Models/Fuselage/res/A320-216.ac",
+    "sha256": "0bd775520f9948f24f868ed82dc6852704dac56856696b066f9fe9ac28f8bf30"
+  },
+  {
+    "path": "ThirdParty/A320/CFM56.ac",
+    "url": "https://raw.githubusercontent.com/legoboyvdlp/A320-family/fec1ecba767c8fffd145337b27012e89c01e3ade/Models/Fuselage/res/CFM56.ac",
+    "sha256": "fe95776240aac63bdbbf33dedf1770c7b2b50b257ac018f788b9f45552dd77e5"
+  }
+]

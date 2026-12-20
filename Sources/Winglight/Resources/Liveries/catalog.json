@@ -20110,5 +20110,3483 @@
       2048,
       2048
     ]
+  },
+  {
+    "id": "a339-rr-DAL",
+    "code": "DAL",
+    "title": "达美航空",
+    "english": "Delta Air Lines",
+    "region": "美洲",
+    "aircraft": "a339",
+    "model": "a339-rr",
+    "texture": "ex-a339-dal.png",
+    "textures": [
+      "330-23267906c3d717.png",
+      "330-9054b36adccbe1.png",
+      "330-27cbd9d48bbc3a.png",
+      "ex-a339-dal.png",
+      "330-93b8ff91ca6450.png",
+      "ex-a339-dal-nacelle.png",
+      "ex-a339-dal-belly.png"
+    ],
+    "engineTexture": null,
+    "textureSize": [
+      2048,
+      1024
+    ],
+    "resolution": 2048,
+    "note": "Trent 7000 · 参考 N401DZ，标识与窗位近似",
+    "special": false,
+    "sources": [
+      {
+        "file": "330-23267906c3d717.png",
+        "url": "https://raw.githubusercontent.com/JMaverick16/Airbus_A330/f016c7c0ad8c6c48b7d9eed7ed7dde49dc69059d/Models/landing-gears.png",
+        "sha256": "84007aececab4163d461bcd33908a2476e6304258763b7364a199939b21837df",
+        "size": [
+          512,
+          256
+        ],
+        "bytes": 219135
+      },
+      {
+        "file": "330-9054b36adccbe1.png",
+        "url": "https://raw.githubusercontent.com/JMaverick16/Airbus_A330/f016c7c0ad8c6c48b7d9eed7ed7dde49dc69059d/Models/wings_main.png",
+        "sha256": "b39729ec93f92a1ee56099029876314c1ccf935a30e44ccd3404993268cc124c",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 327839
+      },
+      {
+        "file": "330-27cbd9d48bbc3a.png",
+        "url": "https://raw.githubusercontent.com/JMaverick16/Airbus_A330/f016c7c0ad8c6c48b7d9eed7ed7dde49dc69059d/Models/pw_extra.png",
+        "sha256": "4174fcb46a6e796138183f0feb9537a8f2ae80e4a738e43ecac3269626fc87e5",
+        "size": [
+          1024,
+          256
+        ],
+        "bytes": 128374
+      },
+      {
+        "file": "ex-a339-dal.png",
+        "sha256": "a196cc4d278818b039a25803c680c394a9c7514cf792f4b12de9e4bc9a4b12c8",
+        "size": [
+          2048,
+          1024
+        ],
+        "bytes": 296722,
+        "recipe": "scripts/expansion/paint_a339.py",
+        "license": "GPL-2.0-only",
+        "donor": {
+          "file": "330-c9ac0a0aa652c9.png",
+          "url": "https://raw.githubusercontent.com/JMaverick16/Airbus_A330/f016c7c0ad8c6c48b7d9eed7ed7dde49dc69059d/Models/Liveries/A333PW/DAL.png",
+          "sha256": "92e6ce89ac2eb48bb22c5ccaca924262ea918ba13ec996ab7144a05298a16d35",
+          "size": [
+            2048,
+            1024
+          ],
+          "bytes": 393022
+        }
+      },
+      {
+        "file": "330-93b8ff91ca6450.png",
+        "url": "https://raw.githubusercontent.com/JMaverick16/Airbus_A330/f016c7c0ad8c6c48b7d9eed7ed7dde49dc69059d/Models/wings_tail.png",
+        "sha256": "7acd72ffa1c4678f197c098a0523a55962b95ca37a9eecf76b3fedb754fd0b0a",
+        "size": [
+          512,
+          512
+        ],
+        "bytes": 42950
+      },
+      {
+        "file": "ex-a339-dal-nacelle.png",
+        "sha256": "293b861409b0b7edd58d45343af846a06a7b538d04d8631876a7209d58637cff",
+        "size": [
+          2048,
+          1024
+        ],
+        "bytes": 48708,
+        "recipe": "scripts/expansion/paint_a339.py",
+        "license": "GPL-2.0-only"
+      },
+      {
+        "file": "ex-a339-dal-belly.png",
+        "sha256": "05488763b5a378205731d9bfbe8acad78cc4366b1d7e0d6dd3bfb2ae362bc6ed",
+        "size": [
+          2048,
+          256
+        ],
+        "bytes": 31824,
+        "recipe": "scripts/expansion/paint_a339.py",
+        "license": "GPL-2.0-only"
+      }
+    ],
+    "credit": "JMaverick16/Airbus_A330, GPL-2.0 · Winglight A330-900 adaptation"
+  },
+  {
+    "id": "a339-rr-CHH",
+    "code": "CHH",
+    "title": "海南航空",
+    "english": "Hainan Airlines",
+    "region": "中国",
+    "aircraft": "a339",
+    "model": "a339-rr",
+    "texture": "ex-a339-chh.png",
+    "textures": [
+      "330-23267906c3d717.png",
+      "330-9054b36adccbe1.png",
+      "330-27cbd9d48bbc3a.png",
+      "ex-a339-chh.png",
+      "330-93b8ff91ca6450.png",
+      "ex-a339-chh-nacelle.png",
+      "ex-a339-chh-belly.png"
+    ],
+    "engineTexture": null,
+    "textureSize": [
+      4096,
+      2048
+    ],
+    "resolution": 4096,
+    "note": "Trent 7000 · 参考 B-32MU 交付涂装，标识与窗位近似",
+    "special": false,
+    "sources": [
+      {
+        "file": "330-23267906c3d717.png",
+        "url": "https://raw.githubusercontent.com/JMaverick16/Airbus_A330/f016c7c0ad8c6c48b7d9eed7ed7dde49dc69059d/Models/landing-gears.png",
+        "sha256": "84007aececab4163d461bcd33908a2476e6304258763b7364a199939b21837df",
+        "size": [
+          512,
+          256
+        ],
+        "bytes": 219135
+      },
+      {
+        "file": "330-9054b36adccbe1.png",
+        "url": "https://raw.githubusercontent.com/JMaverick16/Airbus_A330/f016c7c0ad8c6c48b7d9eed7ed7dde49dc69059d/Models/wings_main.png",
+        "sha256": "b39729ec93f92a1ee56099029876314c1ccf935a30e44ccd3404993268cc124c",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 327839
+      },
+      {
+        "file": "330-27cbd9d48bbc3a.png",
+        "url": "https://raw.githubusercontent.com/JMaverick16/Airbus_A330/f016c7c0ad8c6c48b7d9eed7ed7dde49dc69059d/Models/pw_extra.png",
+        "sha256": "4174fcb46a6e796138183f0feb9537a8f2ae80e4a738e43ecac3269626fc87e5",
+        "size": [
+          1024,
+          256
+        ],
+        "bytes": 128374
+      },
+      {
+        "file": "ex-a339-chh.png",
+        "sha256": "96288733052548e5516c7d62817a591bdf33b0486ee7e32dd207feb8e4f25643",
+        "size": [
+          4096,
+          2048
+        ],
+        "bytes": 1190225,
+        "recipe": "scripts/expansion/paint_a339_chh.py",
+        "license": "GPL-2.0-only",
+        "donor": {
+          "file": "330-91ed52106ddbe9.png",
+          "url": "https://raw.githubusercontent.com/JMaverick16/Airbus_A330/f016c7c0ad8c6c48b7d9eed7ed7dde49dc69059d/Models/Liveries/A332RR/CHH.png",
+          "sha256": "128253945bffdd13169f74f433fda9ca4795f38a271e281197c6013529a16a25",
+          "size": [
+            2048,
+            1024
+          ],
+          "bytes": 469931
+        }
+      },
+      {
+        "file": "330-93b8ff91ca6450.png",
+        "url": "https://raw.githubusercontent.com/JMaverick16/Airbus_A330/f016c7c0ad8c6c48b7d9eed7ed7dde49dc69059d/Models/wings_tail.png",
+        "sha256": "7acd72ffa1c4678f197c098a0523a55962b95ca37a9eecf76b3fedb754fd0b0a",
+        "size": [
+          512,
+          512
+        ],
+        "bytes": 42950
+      },
+      {
+        "file": "ex-a339-chh-nacelle.png",
+        "sha256": "a4f33e378ce7765d20777764e55acbf9bd31cf9f30591fc1d0cf8873c378a355",
+        "size": [
+          2048,
+          1024
+        ],
+        "bytes": 104443,
+        "recipe": "scripts/expansion/paint_a339.py",
+        "license": "GPL-2.0-only",
+        "donor": {
+          "file": "330-91ed52106ddbe9.png",
+          "url": "https://raw.githubusercontent.com/JMaverick16/Airbus_A330/f016c7c0ad8c6c48b7d9eed7ed7dde49dc69059d/Models/Liveries/A332RR/CHH.png",
+          "sha256": "128253945bffdd13169f74f433fda9ca4795f38a271e281197c6013529a16a25",
+          "size": [
+            2048,
+            1024
+          ],
+          "bytes": 469931
+        }
+      },
+      {
+        "file": "ex-a339-chh-belly.png",
+        "sha256": "b7db2a7209b25423acd7413c23c17174567d40159b48f0d6f425b7e17f25a391",
+        "size": [
+          2048,
+          256
+        ],
+        "bytes": 2202,
+        "recipe": "scripts/expansion/paint_a339.py",
+        "license": "GPL-2.0-only"
+      }
+    ],
+    "credit": "JMaverick16/Airbus_A330, GPL-2.0 · Winglight A330-900 adaptation"
+  },
+  {
+    "id": "a339-rr-CEB",
+    "code": "CEB",
+    "title": "宿务太平洋航空",
+    "english": "Cebu Pacific Air",
+    "region": "亚洲与中东",
+    "aircraft": "a339",
+    "model": "a339-rr",
+    "texture": "ex-a339-ceb.png",
+    "textures": [
+      "330-23267906c3d717.png",
+      "330-9054b36adccbe1.png",
+      "330-27cbd9d48bbc3a.png",
+      "ex-a339-ceb.png",
+      "330-93b8ff91ca6450.png",
+      "ex-a339-ceb-nacelle.png",
+      "ex-a339-ceb-belly.png"
+    ],
+    "engineTexture": null,
+    "textureSize": [
+      4096,
+      2048
+    ],
+    "resolution": 4096,
+    "note": "Trent 7000 · 参考 RP-C3908，标识与窗位近似",
+    "special": false,
+    "sources": [
+      {
+        "file": "330-23267906c3d717.png",
+        "url": "https://raw.githubusercontent.com/JMaverick16/Airbus_A330/f016c7c0ad8c6c48b7d9eed7ed7dde49dc69059d/Models/landing-gears.png",
+        "sha256": "84007aececab4163d461bcd33908a2476e6304258763b7364a199939b21837df",
+        "size": [
+          512,
+          256
+        ],
+        "bytes": 219135
+      },
+      {
+        "file": "330-9054b36adccbe1.png",
+        "url": "https://raw.githubusercontent.com/JMaverick16/Airbus_A330/f016c7c0ad8c6c48b7d9eed7ed7dde49dc69059d/Models/wings_main.png",
+        "sha256": "b39729ec93f92a1ee56099029876314c1ccf935a30e44ccd3404993268cc124c",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 327839
+      },
+      {
+        "file": "330-27cbd9d48bbc3a.png",
+        "url": "https://raw.githubusercontent.com/JMaverick16/Airbus_A330/f016c7c0ad8c6c48b7d9eed7ed7dde49dc69059d/Models/pw_extra.png",
+        "sha256": "4174fcb46a6e796138183f0feb9537a8f2ae80e4a738e43ecac3269626fc87e5",
+        "size": [
+          1024,
+          256
+        ],
+        "bytes": 128374
+      },
+      {
+        "file": "ex-a339-ceb.png",
+        "sha256": "38b625460d89e7350fe0bb6aa1617a9387f9e5c3a6c36c7864a9c94a6138c0b3",
+        "size": [
+          4096,
+          2048
+        ],
+        "bytes": 1221121,
+        "recipe": "scripts/expansion/paint_a339_ceb.py",
+        "license": "GPL-2.0-only",
+        "donor": {
+          "file": "330-fa6ad0160cff1b.png",
+          "url": "https://raw.githubusercontent.com/JMaverick16/Airbus_A330/f016c7c0ad8c6c48b7d9eed7ed7dde49dc69059d/Models/Liveries/A333RR/CEB.png",
+          "sha256": "6381170032a9b511b2c79c144123cc2bcff1b8cbf50e15525e21ae3f77c4926f",
+          "size": [
+            2048,
+            1024
+          ],
+          "bytes": 389656
+        }
+      },
+      {
+        "file": "330-93b8ff91ca6450.png",
+        "url": "https://raw.githubusercontent.com/JMaverick16/Airbus_A330/f016c7c0ad8c6c48b7d9eed7ed7dde49dc69059d/Models/wings_tail.png",
+        "sha256": "7acd72ffa1c4678f197c098a0523a55962b95ca37a9eecf76b3fedb754fd0b0a",
+        "size": [
+          512,
+          512
+        ],
+        "bytes": 42950
+      },
+      {
+        "file": "ex-a339-ceb-nacelle.png",
+        "sha256": "057a0bda56aefbd9603659eff5555649072d82613c0c8005862a5b3a846b9fb5",
+        "size": [
+          2048,
+          1024
+        ],
+        "bytes": 82003,
+        "recipe": "scripts/expansion/paint_a339.py",
+        "license": "GPL-2.0-only"
+      },
+      {
+        "file": "ex-a339-ceb-belly.png",
+        "sha256": "539a8e0403c002b465381382dc588addd8e9d08c1715c397f5450a53f90953bf",
+        "size": [
+          2048,
+          256
+        ],
+        "bytes": 32015,
+        "recipe": "scripts/expansion/paint_a339.py",
+        "license": "GPL-2.0-only"
+      }
+    ],
+    "credit": "JMaverick16/Airbus_A330, GPL-2.0 · Winglight A330-900 adaptation"
+  },
+  {
+    "id": "a35k-xwb-CPA",
+    "code": "CPA",
+    "title": "国泰航空",
+    "english": "Cathay Pacific (B-LXA reference)",
+    "region": "中国",
+    "aircraft": "a35k",
+    "model": "a35k-xwb",
+    "texture": "ex-a35k-CPA.png",
+    "textures": [
+      "350-8a761a7e2b430a.png",
+      "ex-a35k-CPA.png"
+    ],
+    "engineTexture": null,
+    "resolution": 4096,
+    "textureSize": [
+      4096,
+      4096
+    ],
+    "special": false,
+    "note": "Trent XWB-97 · 参照 B-LXA 调整机身字标和注册号，局部细节为近似适配",
+    "sources": [
+      {
+        "file": "350-8a761a7e2b430a.png",
+        "url": "https://raw.githubusercontent.com/FGMEMBERS/A350XWB/04da937ab1ba0b07dabfd71d91aa33eb38316b90/Models/wings.png",
+        "sha256": "f0a913753aabc46523f5c82503825ac0dcf8f4f095a560fb0ce9410275bd07f5",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 603046
+      },
+      {
+        "file": "ex-a35k-CPA.png",
+        "url": "https://raw.githubusercontent.com/sriemmanuel787/FG-Liveries/eae9eaf1d079afd4a558ad115209d25cf9346205/A350/CPA.png",
+        "sha256": "93ba7861fb7c93076940e504c3ca943dea9419a32e9a34ac67b1b48e613d4065",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 446053,
+        "derivedFrom": [
+          {
+            "file": "extra-577a3b724f6843.png",
+            "url": "https://raw.githubusercontent.com/sriemmanuel787/FG-Liveries/eae9eaf1d079afd4a558ad115209d25cf9346205/A350/CPA.png",
+            "sha256": "cbeb705335ef3a72af889edf06cf32a3bb291bdab4dd7e867472747d8b5a5d85",
+            "size": [
+              4096,
+              4096
+            ],
+            "bytes": 547139
+          },
+          {
+            "file": "extra-af350f85175fd4.png",
+            "url": "https://raw.githubusercontent.com/sriemmanuel787/FG-Liveries/eae9eaf1d079afd4a558ad115209d25cf9346205/A350/CSN.png",
+            "sha256": "2395d5a5d53eb8c4df8635d5010cd4c9d403547c08ff6d6588e82d98ecfadedf",
+            "size": [
+              4096,
+              4096
+            ],
+            "bytes": 573761
+          }
+        ],
+        "recipe": "scripts/expansion/paint_a35k.py",
+        "license": "GPL-2.0-only"
+      }
+    ],
+    "credit": "sriemmanuel787 / Naviat, Sbyx, Jormappapa and A350XWB contributors. Winglight A350-1000 adaptations."
+  },
+  {
+    "id": "a35k-xwb-JAL",
+    "code": "JAL",
+    "title": "日本航空",
+    "english": "Japan Airlines (JA04WJ reference)",
+    "region": "亚洲与中东",
+    "aircraft": "a35k",
+    "model": "a35k-xwb",
+    "texture": "ex-a35k-JAL.png",
+    "textures": [
+      "350-8a761a7e2b430a.png",
+      "ex-a35k-JAL.png"
+    ],
+    "engineTexture": null,
+    "resolution": 4096,
+    "textureSize": [
+      4096,
+      4096
+    ],
+    "special": false,
+    "note": "Trent XWB-97 · 参照 JA04WJ 调整机身字标和注册号，局部细节为近似适配",
+    "sources": [
+      {
+        "file": "350-8a761a7e2b430a.png",
+        "url": "https://raw.githubusercontent.com/FGMEMBERS/A350XWB/04da937ab1ba0b07dabfd71d91aa33eb38316b90/Models/wings.png",
+        "sha256": "f0a913753aabc46523f5c82503825ac0dcf8f4f095a560fb0ce9410275bd07f5",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 603046
+      },
+      {
+        "file": "ex-a35k-JAL.png",
+        "url": "https://raw.githubusercontent.com/sriemmanuel787/FG-Liveries/eae9eaf1d079afd4a558ad115209d25cf9346205/A350/JAL.png",
+        "sha256": "7e031789e68badb567ae7a30b8ceccda7aa21c751510e12b6620fa27ad023dfe",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 437542,
+        "derivedFrom": [
+          {
+            "file": "extra-2bcc9343a8728b.png",
+            "url": "https://raw.githubusercontent.com/sriemmanuel787/FG-Liveries/eae9eaf1d079afd4a558ad115209d25cf9346205/A350/JAL.png",
+            "sha256": "65ee351f6723ec0b443f3de0166634b588b621361d1a75be2d3d0c01005c2df9",
+            "size": [
+              4096,
+              4096
+            ],
+            "bytes": 528496
+          },
+          {
+            "file": "extra-af350f85175fd4.png",
+            "url": "https://raw.githubusercontent.com/sriemmanuel787/FG-Liveries/eae9eaf1d079afd4a558ad115209d25cf9346205/A350/CSN.png",
+            "sha256": "2395d5a5d53eb8c4df8635d5010cd4c9d403547c08ff6d6588e82d98ecfadedf",
+            "size": [
+              4096,
+              4096
+            ],
+            "bytes": 573761
+          }
+        ],
+        "recipe": "scripts/expansion/paint_a35k.py",
+        "license": "GPL-2.0-only"
+      }
+    ],
+    "credit": "sriemmanuel787 / Naviat, Sbyx, Jormappapa and A350XWB contributors. Winglight A350-1000 adaptations."
+  },
+  {
+    "id": "a35k-xwb-BAW",
+    "code": "BAW",
+    "title": "英国航空",
+    "english": "British Airways (G-XWBA reference)",
+    "region": "欧洲",
+    "aircraft": "a35k",
+    "model": "a35k-xwb",
+    "texture": "ex-a35k-BAW.png",
+    "textures": [
+      "350-8a761a7e2b430a.png",
+      "ex-a35k-BAW.png"
+    ],
+    "engineTexture": null,
+    "resolution": 4096,
+    "textureSize": [
+      4096,
+      4096
+    ],
+    "special": false,
+    "note": "Trent XWB-97 · 参考 G-XWBA 双侧照片绘制，标志与接缝为近似适配",
+    "sources": [
+      {
+        "file": "350-8a761a7e2b430a.png",
+        "url": "https://raw.githubusercontent.com/FGMEMBERS/A350XWB/04da937ab1ba0b07dabfd71d91aa33eb38316b90/Models/wings.png",
+        "sha256": "f0a913753aabc46523f5c82503825ac0dcf8f4f095a560fb0ce9410275bd07f5",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 603046
+      },
+      {
+        "file": "ex-a35k-BAW.png",
+        "sha256": "f124f7c1de94d217ce724242f9f8619dc23cae56c22556119ac4e97c3504a2b3",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 743636,
+        "url": "https://raw.githubusercontent.com/sriemmanuel787/FG-Liveries/eae9eaf1d079afd4a558ad115209d25cf9346205/A350/DAL.png",
+        "derivedFrom": [
+          {
+            "file": "extra-8bca6395326f97.png",
+            "url": "https://raw.githubusercontent.com/sriemmanuel787/FG-Liveries/eae9eaf1d079afd4a558ad115209d25cf9346205/A350/DAL.png",
+            "sha256": "1a8dc7aa2cf6960c8fd793d4af2fa10d5a7def3ff9e0ae0594befa850693365c",
+            "size": [
+              4096,
+              4096
+            ],
+            "bytes": 549935
+          },
+          {
+            "file": "787-8d65f754af3a51.png",
+            "url": "https://raw.githubusercontent.com/IskenderWang/787-family/02626b5b659d89b9399943ee167bbb0b46f0c871/Models/Liveries-10/Trent1000/BAW.png",
+            "sha256": "10bc05a5f09d46a7e70dc831f4426e103973e3a55fd71457599a6c77c47aa934",
+            "size": [
+              8192,
+              8192
+            ],
+            "bytes": 3395672
+          },
+          {
+            "file": "extra-577a3b724f6843.png",
+            "url": "https://raw.githubusercontent.com/sriemmanuel787/FG-Liveries/eae9eaf1d079afd4a558ad115209d25cf9346205/A350/CPA.png",
+            "sha256": "cbeb705335ef3a72af889edf06cf32a3bb291bdab4dd7e867472747d8b5a5d85",
+            "size": [
+              4096,
+              4096
+            ],
+            "bytes": 547139
+          }
+        ],
+        "recipe": "scripts/expansion/paint_a35kbaw.py",
+        "license": "GPL-2.0-only"
+      }
+    ],
+    "credit": "sriemmanuel787 / Naviat, IskenderWang and 787 contributors, Sbyx and A350XWB contributors. Winglight A350-1000 adaptation."
+  },
+  {
+    "id": "a359-xwb-KAL",
+    "code": "KAL",
+    "title": "大韩航空",
+    "english": "Korean Air (HL8598)",
+    "region": "亚洲与中东",
+    "aircraft": "a359",
+    "model": "a359-xwb",
+    "texture": "ex-a359-KAL.png",
+    "textures": [
+      "350-8a761a7e2b430a.png",
+      "ex-a359-KAL.png"
+    ],
+    "engineTexture": null,
+    "resolution": 4096,
+    "textureSize": [
+      4096,
+      4096
+    ],
+    "special": false,
+    "fictional": false,
+    "note": "Trent XWB · 2025 年首航蓝白涂装 · 参照 HL8598 重绘，标志及细节为近似适配",
+    "sources": [
+      {
+        "file": "350-8a761a7e2b430a.png",
+        "url": "https://raw.githubusercontent.com/FGMEMBERS/A350XWB/04da937ab1ba0b07dabfd71d91aa33eb38316b90/Models/wings.png",
+        "sha256": "f0a913753aabc46523f5c82503825ac0dcf8f4f095a560fb0ce9410275bd07f5",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 603046
+      },
+      {
+        "file": "ex-a359-KAL.png",
+        "sha256": "84a0d811c39b8ba81ac5c95097e50844bdc2a611935381e495b8f44a00a21889",
+        "bytes": 459287,
+        "size": [
+          4096,
+          4096
+        ],
+        "derivedFrom": [
+          "https://raw.githubusercontent.com/sriemmanuel787/FG-Liveries/eae9eaf1d079afd4a558ad115209d25cf9346205/A350/JAL.png",
+          "https://raw.githubusercontent.com/sriemmanuel787/FG-Liveries/eae9eaf1d079afd4a558ad115209d25cf9346205/A350/AFR.png",
+          "https://raw.githubusercontent.com/YV3399/737-800YV/9d967d89dd2ee0ae1bf01d00c49839a574aa9da5/Models/Liveries-800/KAL.png"
+        ],
+        "recipe": "scripts/expansion/paint_a359kal.py"
+      }
+    ],
+    "credit": "Winglight adaptation of sriemmanuel787, YV3399 and FGMEMBERS artwork. GPL v2."
+  },
+  {
+    "id": "b38m-leap-CSN",
+    "code": "CSN",
+    "title": "中国南方航空",
+    "region": "中国",
+    "english": "China Southern Airlines (B-205P)",
+    "aircraft": "b38m",
+    "model": "b38m-leap",
+    "textures": [
+      "ex-b38m-CSN.png"
+    ],
+    "texture": "ex-b38m-CSN.png",
+    "engineTexture": null,
+    "resolution": 4096,
+    "textureSize": [
+      4096,
+      4096
+    ],
+    "special": false,
+    "sources": [
+      {
+        "file": "ex-b38m-CSN.png",
+        "url": "https://raw.githubusercontent.com/sriemmanuel787/FG-Liveries/eae9eaf1d079afd4a558ad115209d25cf9346205/A350/CSN.png",
+        "sha256": "9857bc7a09186d0d6dc256905e0fdb6fb808bed62bc554f137a943c7da0bf7ac",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 541329,
+        "inputs": [
+          {
+            "file": "extra-af350f85175fd4.png",
+            "url": "https://raw.githubusercontent.com/sriemmanuel787/FG-Liveries/eae9eaf1d079afd4a558ad115209d25cf9346205/A350/CSN.png",
+            "sha256": "2395d5a5d53eb8c4df8635d5010cd4c9d403547c08ff6d6588e82d98ecfadedf",
+            "size": [
+              4096,
+              4096
+            ],
+            "bytes": 573761
+          }
+        ],
+        "recipe": "scripts/expansion/paint_b38m.py"
+      }
+    ],
+    "note": "LEAP-1B · 参照 B-205P 重绘，标识与窗位近似适配",
+    "credit": "sriemmanuel787 / FG-Liveries. Winglight 737-8 repaint. See ThirdParty/Expansion/paint_b38m/NOTES.md."
+  },
+  {
+    "id": "b38m-leap-CXA",
+    "code": "CXA",
+    "title": "厦门航空",
+    "region": "中国",
+    "english": "XiamenAir (B-20DX)",
+    "aircraft": "b38m",
+    "model": "b38m-leap",
+    "textures": [
+      "ex-b38m-CXA.png"
+    ],
+    "texture": "ex-b38m-CXA.png",
+    "engineTexture": null,
+    "resolution": 4096,
+    "textureSize": [
+      4096,
+      4096
+    ],
+    "special": false,
+    "sources": [
+      {
+        "file": "ex-b38m-CXA.png",
+        "url": "https://raw.githubusercontent.com/kolos26/GEOFS-LiverySelector/bd05e90779060883a28b467a577077628c8b355c/liveries/boeing_b787-9/xiamen.webp",
+        "sha256": "a6afcfa58a6cfad3ccc42972b7a0885890e0c8a892850240f3e5f0e9bdded97f",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 505641,
+        "inputs": [
+          {
+            "file": "geofs-xiamen.webp",
+            "url": "https://raw.githubusercontent.com/kolos26/GEOFS-LiverySelector/bd05e90779060883a28b467a577077628c8b355c/liveries/boeing_b787-9/xiamen.webp",
+            "sha256": "e272c6b771d40f3e6072d3fa6cd8964ad464513672413ad6ae924fd842e365fb",
+            "size": [
+              2048,
+              2048
+            ],
+            "bytes": 121504
+          }
+        ],
+        "recipe": "scripts/expansion/paint_b38m.py"
+      }
+    ],
+    "note": "LEAP-1B · 参照 B-20DX 重绘，标识与窗位近似适配",
+    "credit": "B-20AJ / TCA Design, GeoFS LiverySelector. Winglight 737-8 repaint. See ThirdParty/Expansion/paint_b38m/NOTES.md."
+  },
+  {
+    "id": "b38m-leap-UAL",
+    "code": "UAL",
+    "title": "美国联合航空",
+    "region": "美洲",
+    "english": "United Airlines (N27251)",
+    "aircraft": "b38m",
+    "model": "b38m-leap",
+    "textures": [
+      "ex-b38m-UAL.png"
+    ],
+    "texture": "ex-b38m-UAL.png",
+    "engineTexture": null,
+    "resolution": 4096,
+    "textureSize": [
+      4096,
+      4096
+    ],
+    "special": false,
+    "sources": [
+      {
+        "file": "ex-b38m-UAL.png",
+        "url": "https://raw.githubusercontent.com/naviat-dev/737-family/d9e099249d29d3e5e67a3290bb7b817c7fc8de3d/Models/Liveries-9/UAL-2019.png",
+        "sha256": "25c589585f5d36c38f5bf299416041bf91a1a76d5dd9cc660822a756b07b9ee7",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 598967,
+        "inputs": [
+          {
+            "file": "UAL-2019.png",
+            "url": "https://raw.githubusercontent.com/naviat-dev/737-family/d9e099249d29d3e5e67a3290bb7b817c7fc8de3d/Models/Liveries-9/UAL-2019.png",
+            "sha256": "7d3f29c75ed5984d220de0dbf437bd9e3e8b310ee77d3dceb0b83a8edcf248d0",
+            "size": [
+              8192,
+              8192
+            ],
+            "bytes": 2050291
+          }
+        ],
+        "recipe": "scripts/expansion/paint_b38m.py"
+      }
+    ],
+    "note": "LEAP-1B · 参照 N27251 重绘，标识与窗位近似适配",
+    "credit": "naviat-dev / 737-family. Winglight 737-8 repaint. See ThirdParty/Expansion/paint_b38m/NOTES.md."
+  },
+  {
+    "id": "b77w-ge90-ANA",
+    "aircraft": "b77w",
+    "model": "b77w-ge90",
+    "code": "ANA",
+    "title": "全日空",
+    "english": "All Nippon Airways (JA795A)",
+    "region": "亚洲与中东",
+    "texture": "ex-b77w-ANA-10.png",
+    "textures": [
+      "ex-b77w-ANA-10.png",
+      "777-ed86ab48e9c51d.png",
+      "ex-b77w-ANA-12.png",
+      "ex-b77w-ANA-13.png",
+      "ex-b77w-ANA-14.png",
+      "ex-b77w-ANA-15.png",
+      "777-63bec9365b111a.png",
+      "777-e1f2ac0eec71a9.png",
+      "ex-b77w-blank-18.png"
+    ],
+    "engineTexture": null,
+    "resolution": 4096,
+    "textureSize": [
+      4096,
+      4096
+    ],
+    "special": false,
+    "fictional": false,
+    "note": "GE90-115B · JA795A 外观参考 · 原生 UV 重绘，局部标识与实机有差异",
+    "sources": [
+      {
+        "file": "ex-b77w-ANA-10.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR1blanc.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "sha256": "e81afc71f9f03d5302867b22ced31c99b83a1fd847fab1fb2e9fa76a0506aff7",
+        "bytes": 2126369,
+        "sourceSHA256": "3634783944b63fc4302cb39de9a1151f5c86746e243c3ff1955c18905fc0ba49",
+        "adapted": true
+      },
+      {
+        "file": "777-ed86ab48e9c51d.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR7.png",
+        "sha256": "89108ff665b86609970e72bf27306dbb29c02af5e84c9d9c5fbea0ca9b596479",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 3227914
+      },
+      {
+        "file": "ex-b77w-ANA-12.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR4blanc.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "sha256": "dfbf10ce45191d8daa47b1fd7bdd704455209530defcb4a11a0bd7510227a812",
+        "bytes": 987095,
+        "sourceSHA256": "04f588df2977017dbf71fcdbf46e1afb3e2a25cebdfcc0c325e5c98bf032666b",
+        "adapted": true
+      },
+      {
+        "file": "ex-b77w-ANA-13.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR1rac.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "sha256": "63b10ef372c016659c4ba8305c986a517647b11159cde06996c96b261852cc10",
+        "bytes": 341004,
+        "sourceSHA256": "03bd93bc116be11a8d53b9d3d779f075b81874549709d247f6f26f4101de41e3",
+        "adapted": true
+      },
+      {
+        "file": "ex-b77w-ANA-14.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR3.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "sha256": "88d10041322ee9153034d4b8b53ccdf7b84c17599977298b7065d9bacaf90bf9",
+        "bytes": 1338539,
+        "sourceSHA256": "7d9159aadd38e217b1c3434357c8c4017f650a2af4c336b1115fa420b802330a",
+        "adapted": true
+      },
+      {
+        "file": "ex-b77w-ANA-15.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR5blanc.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "sha256": "03c0c22c375a2d5af4c42ad5825e8661623ea3b1304fba4f5ae196937056791f",
+        "bytes": 6521568,
+        "sourceSHA256": "256d48c5b2d035bfb2c960cfb59194fb7890294ce47d40353fad3749c0bb5624",
+        "adapted": true
+      },
+      {
+        "file": "777-63bec9365b111a.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR6.png",
+        "sha256": "1225dc748aec09b6d7f982580d6862b6cee403d6ef9fd00f30486f56d53f6c39",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 2930207
+      },
+      {
+        "file": "777-e1f2ac0eec71a9.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR2.png",
+        "sha256": "c5af194ced8273f54cc7dab5f33ef3b5810e1e683e949186fb1a479b4aad40fe",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 232539
+      },
+      {
+        "file": "ex-b77w-blank-18.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR8LAT.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "sha256": "76e2d426ac972f83324e606e6ac093faad63003885eb5654ef7766c5a3c09a8c",
+        "bytes": 2374698,
+        "sourceSHA256": "76e2d426ac972f83324e606e6ac093faad63003885eb5654ef7766c5a3c09a8c",
+        "adapted": false
+      }
+    ],
+    "artworkSources": [
+      {
+        "file": "ana.webp",
+        "url": "https://raw.githubusercontent.com/kolos26/GEOFS-LiverySelector/bd05e90779060883a28b467a577077628c8b355c/liveries/boeing_b777-300er/ana.webp",
+        "sha256": "baacba0600d8b7669bc002c27f9a0977174866225ee977b4152dd741e9c3f978",
+        "credit": "Ivan Dmitriev"
+      },
+      {
+        "file": "jaltsurumaru.webp",
+        "url": "https://raw.githubusercontent.com/kolos26/GEOFS-LiverySelector/bd05e90779060883a28b467a577077628c8b355c/liveries/boeing_b777-300er/jaltsurumaru.webp",
+        "sha256": "cc9ac7eb1f3101bb42394afe6e9122105326e758630271279be7333b411e190b",
+        "credit": "luca b & Ivan Dmitriev"
+      }
+    ],
+    "metadataURL": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR2blanc.xml",
+    "credit": "franck-vmd & FlightGear 777 contributors / GEOFS-LiverySelector: Ivan Dmitriev, luca b & Ivan Dmitriev"
+  },
+  {
+    "id": "b77w-ge90-JAL",
+    "aircraft": "b77w",
+    "model": "b77w-ge90",
+    "code": "JAL",
+    "title": "日本航空",
+    "english": "Japan Airlines (JA735J)",
+    "region": "亚洲与中东",
+    "texture": "ex-b77w-JAL-10.png",
+    "textures": [
+      "ex-b77w-JAL-10.png",
+      "777-ed86ab48e9c51d.png",
+      "ex-b77w-JAL-12.png",
+      "ex-b77w-JAL-13.png",
+      "ex-b77w-JAL-14.png",
+      "ex-b77w-JAL-15.png",
+      "777-63bec9365b111a.png",
+      "777-e1f2ac0eec71a9.png",
+      "ex-b77w-blank-18.png"
+    ],
+    "engineTexture": null,
+    "resolution": 4096,
+    "textureSize": [
+      4096,
+      4096
+    ],
+    "special": false,
+    "fictional": false,
+    "note": "GE90-115B · JA735J 外观参考 · 原生 UV 重绘，局部标识与实机有差异",
+    "sources": [
+      {
+        "file": "ex-b77w-JAL-10.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR1blanc.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "sha256": "615160285810e7f13074e768b658e8cf521a1612d897493e4747097fb1a140fd",
+        "bytes": 1944908,
+        "sourceSHA256": "3634783944b63fc4302cb39de9a1151f5c86746e243c3ff1955c18905fc0ba49",
+        "adapted": true
+      },
+      {
+        "file": "777-ed86ab48e9c51d.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR7.png",
+        "sha256": "89108ff665b86609970e72bf27306dbb29c02af5e84c9d9c5fbea0ca9b596479",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 3227914
+      },
+      {
+        "file": "ex-b77w-JAL-12.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR4blanc.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "sha256": "985923e78a360a61d7b6178f9c9bce314edbb74e204b5a3b5be9ab5fd069386a",
+        "bytes": 964375,
+        "sourceSHA256": "04f588df2977017dbf71fcdbf46e1afb3e2a25cebdfcc0c325e5c98bf032666b",
+        "adapted": true
+      },
+      {
+        "file": "ex-b77w-JAL-13.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR1rac.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "sha256": "5636e27a911af435215cab36bef21df3d37ffdc39b4065d56840c6fde0e07df6",
+        "bytes": 328413,
+        "sourceSHA256": "03bd93bc116be11a8d53b9d3d779f075b81874549709d247f6f26f4101de41e3",
+        "adapted": true
+      },
+      {
+        "file": "ex-b77w-JAL-14.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR3.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "sha256": "8f26aeedbdfdae44e808ca69f139d64664411e5615d87c6b6ef40e12a8762803",
+        "bytes": 1322258,
+        "sourceSHA256": "7d9159aadd38e217b1c3434357c8c4017f650a2af4c336b1115fa420b802330a",
+        "adapted": true
+      },
+      {
+        "file": "ex-b77w-JAL-15.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR5blanc.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "sha256": "e323a7dfceace34c42375ae3559be4e783f842abf0d2a6a74dd1cd913744ff38",
+        "bytes": 6580449,
+        "sourceSHA256": "256d48c5b2d035bfb2c960cfb59194fb7890294ce47d40353fad3749c0bb5624",
+        "adapted": true
+      },
+      {
+        "file": "777-63bec9365b111a.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR6.png",
+        "sha256": "1225dc748aec09b6d7f982580d6862b6cee403d6ef9fd00f30486f56d53f6c39",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 2930207
+      },
+      {
+        "file": "777-e1f2ac0eec71a9.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR2.png",
+        "sha256": "c5af194ced8273f54cc7dab5f33ef3b5810e1e683e949186fb1a479b4aad40fe",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 232539
+      },
+      {
+        "file": "ex-b77w-blank-18.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR8LAT.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "sha256": "76e2d426ac972f83324e606e6ac093faad63003885eb5654ef7766c5a3c09a8c",
+        "bytes": 2374698,
+        "sourceSHA256": "76e2d426ac972f83324e606e6ac093faad63003885eb5654ef7766c5a3c09a8c",
+        "adapted": false
+      }
+    ],
+    "artworkSources": [
+      {
+        "file": "jaltsurumaru.webp",
+        "url": "https://raw.githubusercontent.com/kolos26/GEOFS-LiverySelector/bd05e90779060883a28b467a577077628c8b355c/liveries/boeing_b777-300er/jaltsurumaru.webp",
+        "sha256": "cc9ac7eb1f3101bb42394afe6e9122105326e758630271279be7333b411e190b",
+        "credit": "luca b & Ivan Dmitriev"
+      }
+    ],
+    "metadataURL": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR2blanc.xml",
+    "credit": "franck-vmd & FlightGear 777 contributors / GEOFS-LiverySelector: luca b & Ivan Dmitriev"
+  },
+  {
+    "id": "b77w-ge90-KAL",
+    "aircraft": "b77w",
+    "model": "b77w-ge90",
+    "code": "KAL",
+    "title": "大韩航空",
+    "english": "Korean Air (HL8210)",
+    "region": "亚洲与中东",
+    "texture": "ex-b77w-KAL-10.png",
+    "textures": [
+      "ex-b77w-KAL-10.png",
+      "777-ed86ab48e9c51d.png",
+      "ex-b77w-KAL-12.png",
+      "ex-b77w-KAL-13.png",
+      "ex-b77w-KAL-14.png",
+      "ex-b77w-KAL-15.png",
+      "777-63bec9365b111a.png",
+      "777-e1f2ac0eec71a9.png",
+      "ex-b77w-KAL-18.png"
+    ],
+    "engineTexture": null,
+    "resolution": 4096,
+    "textureSize": [
+      4096,
+      4096
+    ],
+    "special": false,
+    "fictional": false,
+    "note": "GE90-115B · HL8210 外观参考 · 原生 UV 重绘，局部标识与实机有差异 · 经典涂装",
+    "sources": [
+      {
+        "file": "ex-b77w-KAL-10.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR1blanc.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "sha256": "124ab2cc7f2fb88d270af84068bf4d7c92fda13923113c0fc578da85e24ca0ac",
+        "bytes": 2111041,
+        "sourceSHA256": "3634783944b63fc4302cb39de9a1151f5c86746e243c3ff1955c18905fc0ba49",
+        "adapted": true
+      },
+      {
+        "file": "777-ed86ab48e9c51d.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR7.png",
+        "sha256": "89108ff665b86609970e72bf27306dbb29c02af5e84c9d9c5fbea0ca9b596479",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 3227914
+      },
+      {
+        "file": "ex-b77w-KAL-12.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR4blanc.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "sha256": "e5e61f9730c3fde8e3e95238186a594467ae2a2b702d3b6f957523924d92913e",
+        "bytes": 1095361,
+        "sourceSHA256": "04f588df2977017dbf71fcdbf46e1afb3e2a25cebdfcc0c325e5c98bf032666b",
+        "adapted": true
+      },
+      {
+        "file": "ex-b77w-KAL-13.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR1rac.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "sha256": "55af9c0b10fb51dfe6db84d6ed39aa2e5db6e970442e74fca44265bc62fce095",
+        "bytes": 339461,
+        "sourceSHA256": "03bd93bc116be11a8d53b9d3d779f075b81874549709d247f6f26f4101de41e3",
+        "adapted": true
+      },
+      {
+        "file": "ex-b77w-KAL-14.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR3.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "sha256": "ba7854ad389a03949fa8b44d996f37b91c463c9bda93552f24b6ee1e60ac3f0e",
+        "bytes": 1319275,
+        "sourceSHA256": "7d9159aadd38e217b1c3434357c8c4017f650a2af4c336b1115fa420b802330a",
+        "adapted": true
+      },
+      {
+        "file": "ex-b77w-KAL-15.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR5blanc.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "sha256": "489d9de4079cf8a33b3c3a4283f6772cb9fe44cabd871b8063303840aeb5605b",
+        "bytes": 6558377,
+        "sourceSHA256": "256d48c5b2d035bfb2c960cfb59194fb7890294ce47d40353fad3749c0bb5624",
+        "adapted": true
+      },
+      {
+        "file": "777-63bec9365b111a.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR6.png",
+        "sha256": "1225dc748aec09b6d7f982580d6862b6cee403d6ef9fd00f30486f56d53f6c39",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 2930207
+      },
+      {
+        "file": "777-e1f2ac0eec71a9.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR2.png",
+        "sha256": "c5af194ced8273f54cc7dab5f33ef3b5810e1e683e949186fb1a479b4aad40fe",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 232539
+      },
+      {
+        "file": "ex-b77w-KAL-18.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR8LAT.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "sha256": "b4b9e48345c607f8a45dea8eadd793b73afadf0e0e91fad349c374c390fb0685",
+        "bytes": 2341932,
+        "sourceSHA256": "76e2d426ac972f83324e606e6ac093faad63003885eb5654ef7766c5a3c09a8c",
+        "adapted": true
+      }
+    ],
+    "artworkSources": [
+      {
+        "file": "Korean.webp",
+        "url": "https://raw.githubusercontent.com/kolos26/GEOFS-LiverySelector/bd05e90779060883a28b467a577077628c8b355c/liveries/boeing_b777-300er/Korean.webp",
+        "sha256": "be6dce12d0fa323cea4c0984f58707539f61108d6344331fca771028b1b08f13",
+        "credit": "KN5290"
+      }
+    ],
+    "metadataURL": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR2blanc.xml",
+    "credit": "franck-vmd & FlightGear 777 contributors / GEOFS-LiverySelector: KN5290"
+  },
+  {
+    "id": "b77w-ge90-CSN",
+    "aircraft": "b77w",
+    "model": "b77w-ge90",
+    "code": "CSN",
+    "title": "中国南方航空",
+    "english": "China Southern Airlines (B-2009)",
+    "region": "中国",
+    "texture": "ex-b77w-CSN-10.png",
+    "textures": [
+      "ex-b77w-CSN-10.png",
+      "777-ed86ab48e9c51d.png",
+      "ex-b77w-CSN-12.png",
+      "ex-b77w-CSN-13.png",
+      "ex-b77w-CSN-14.png",
+      "ex-b77w-CSN-15.png",
+      "777-63bec9365b111a.png",
+      "777-e1f2ac0eec71a9.png",
+      "ex-b77w-blank-18.png"
+    ],
+    "engineTexture": null,
+    "resolution": 4096,
+    "textureSize": [
+      4096,
+      4096
+    ],
+    "special": false,
+    "fictional": false,
+    "note": "GE90-115B · B-2009 外观参考 · 原生 UV 重绘，局部标识与实机有差异",
+    "sources": [
+      {
+        "file": "ex-b77w-CSN-10.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR1blanc.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "sha256": "c5eb7612dae6dd098499387f6aa044d227d46e5030c302589aaba5246240af94",
+        "bytes": 2005984,
+        "sourceSHA256": "3634783944b63fc4302cb39de9a1151f5c86746e243c3ff1955c18905fc0ba49",
+        "adapted": true
+      },
+      {
+        "file": "777-ed86ab48e9c51d.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR7.png",
+        "sha256": "89108ff665b86609970e72bf27306dbb29c02af5e84c9d9c5fbea0ca9b596479",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 3227914
+      },
+      {
+        "file": "ex-b77w-CSN-12.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR4blanc.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "sha256": "b70548d4db42aa7f8485575826b542c098a613a9e7f87149e4507537fd181199",
+        "bytes": 866038,
+        "sourceSHA256": "04f588df2977017dbf71fcdbf46e1afb3e2a25cebdfcc0c325e5c98bf032666b",
+        "adapted": true
+      },
+      {
+        "file": "ex-b77w-CSN-13.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR1rac.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "sha256": "ba4c47649d9a11ce362a17688a4131d1ab2cdd26213e6df3d341029d7054d2c9",
+        "bytes": 336294,
+        "sourceSHA256": "03bd93bc116be11a8d53b9d3d779f075b81874549709d247f6f26f4101de41e3",
+        "adapted": true
+      },
+      {
+        "file": "ex-b77w-CSN-14.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR3.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "sha256": "4a62f14841b06c004a2addc024f4e579bb4a0268c25846a304b58c8409db7693",
+        "bytes": 1343954,
+        "sourceSHA256": "7d9159aadd38e217b1c3434357c8c4017f650a2af4c336b1115fa420b802330a",
+        "adapted": true
+      },
+      {
+        "file": "ex-b77w-CSN-15.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR5blanc.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "sha256": "a567317b8314b415f9fe004f8a54c364147cc377ef167b35d481ec788e7c5298",
+        "bytes": 6424178,
+        "sourceSHA256": "256d48c5b2d035bfb2c960cfb59194fb7890294ce47d40353fad3749c0bb5624",
+        "adapted": true
+      },
+      {
+        "file": "777-63bec9365b111a.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR6.png",
+        "sha256": "1225dc748aec09b6d7f982580d6862b6cee403d6ef9fd00f30486f56d53f6c39",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 2930207
+      },
+      {
+        "file": "777-e1f2ac0eec71a9.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR2.png",
+        "sha256": "c5af194ced8273f54cc7dab5f33ef3b5810e1e683e949186fb1a479b4aad40fe",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 232539
+      },
+      {
+        "file": "ex-b77w-blank-18.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR8LAT.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "sha256": "76e2d426ac972f83324e606e6ac093faad63003885eb5654ef7766c5a3c09a8c",
+        "bytes": 2374698,
+        "sourceSHA256": "76e2d426ac972f83324e606e6ac093faad63003885eb5654ef7766c5a3c09a8c",
+        "adapted": false
+      }
+    ],
+    "artworkSources": [
+      {
+        "file": "chinasouthern.webp",
+        "url": "https://raw.githubusercontent.com/kolos26/GEOFS-LiverySelector/bd05e90779060883a28b467a577077628c8b355c/liveries/boeing_b777-300er/chinasouthern.webp",
+        "sha256": "24af416730234fae176936df34cb7614c07f2ef782b356f501558c426031287b",
+        "credit": "No individual credit listed"
+      }
+    ],
+    "metadataURL": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR2blanc.xml",
+    "credit": "franck-vmd & FlightGear 777 contributors / GEOFS-LiverySelector: No individual credit listed"
+  },
+  {
+    "id": "b77w-ge90-CES",
+    "aircraft": "b77w",
+    "model": "b77w-ge90",
+    "code": "CES",
+    "title": "中国东方航空",
+    "english": "China Eastern Airlines (B-2025)",
+    "region": "中国",
+    "texture": "ex-b77w-CES-10.png",
+    "textures": [
+      "ex-b77w-CES-10.png",
+      "777-ed86ab48e9c51d.png",
+      "ex-b77w-CES-12.png",
+      "ex-b77w-CES-13.png",
+      "ex-b77w-CES-14.png",
+      "ex-b77w-CES-15.png",
+      "777-63bec9365b111a.png",
+      "777-e1f2ac0eec71a9.png",
+      "ex-b77w-blank-18.png"
+    ],
+    "engineTexture": null,
+    "resolution": 4096,
+    "textureSize": [
+      4096,
+      4096
+    ],
+    "special": false,
+    "fictional": false,
+    "note": "GE90-115B · B-2025 外观参考 · 原生 UV 重绘，局部标识与实机有差异",
+    "sources": [
+      {
+        "file": "ex-b77w-CES-10.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR1blanc.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "sha256": "7c82085dc4de1adb8b0dd8ab9290dc376755ba321a28a750458b4f44fbe94f83",
+        "bytes": 1986772,
+        "sourceSHA256": "3634783944b63fc4302cb39de9a1151f5c86746e243c3ff1955c18905fc0ba49",
+        "adapted": true
+      },
+      {
+        "file": "777-ed86ab48e9c51d.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR7.png",
+        "sha256": "89108ff665b86609970e72bf27306dbb29c02af5e84c9d9c5fbea0ca9b596479",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 3227914
+      },
+      {
+        "file": "ex-b77w-CES-12.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR4blanc.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "sha256": "b129cd822abaad230948932136587edfdd14cdec74cae07a24416b1abc100ce8",
+        "bytes": 872809,
+        "sourceSHA256": "04f588df2977017dbf71fcdbf46e1afb3e2a25cebdfcc0c325e5c98bf032666b",
+        "adapted": true
+      },
+      {
+        "file": "ex-b77w-CES-13.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR1rac.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "sha256": "6c6f3bc85068c4f53032bdd7d6baa474e1cbdd92afbbd00f6502051d11a90b15",
+        "bytes": 346936,
+        "sourceSHA256": "03bd93bc116be11a8d53b9d3d779f075b81874549709d247f6f26f4101de41e3",
+        "adapted": true
+      },
+      {
+        "file": "ex-b77w-CES-14.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR3.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "sha256": "b5bfc0c738d1021643b3f2412a5121f71d34e4044cd80e204811e94479e3ae33",
+        "bytes": 1321356,
+        "sourceSHA256": "7d9159aadd38e217b1c3434357c8c4017f650a2af4c336b1115fa420b802330a",
+        "adapted": true
+      },
+      {
+        "file": "ex-b77w-CES-15.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR5blanc.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "sha256": "347906ece00374f4365c8836ae948006b59e83785309d8b64b733afee39b31d8",
+        "bytes": 6374437,
+        "sourceSHA256": "256d48c5b2d035bfb2c960cfb59194fb7890294ce47d40353fad3749c0bb5624",
+        "adapted": true
+      },
+      {
+        "file": "777-63bec9365b111a.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR6.png",
+        "sha256": "1225dc748aec09b6d7f982580d6862b6cee403d6ef9fd00f30486f56d53f6c39",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 2930207
+      },
+      {
+        "file": "777-e1f2ac0eec71a9.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR2.png",
+        "sha256": "c5af194ced8273f54cc7dab5f33ef3b5810e1e683e949186fb1a479b4aad40fe",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 232539
+      },
+      {
+        "file": "ex-b77w-blank-18.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR8LAT.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "sha256": "76e2d426ac972f83324e606e6ac093faad63003885eb5654ef7766c5a3c09a8c",
+        "bytes": 2374698,
+        "sourceSHA256": "76e2d426ac972f83324e606e6ac093faad63003885eb5654ef7766c5a3c09a8c",
+        "adapted": false
+      }
+    ],
+    "artworkSources": [
+      {
+        "file": "chinaeastern.webp",
+        "url": "https://raw.githubusercontent.com/kolos26/GEOFS-LiverySelector/bd05e90779060883a28b467a577077628c8b355c/liveries/boeing_b777-300er/chinaeastern.webp",
+        "sha256": "2419f3e94d19b28c9cf6a0aa72677bf289eb3bc59ec99a4f845eeb7638a7a20c",
+        "credit": "random_person_in_the_world"
+      }
+    ],
+    "metadataURL": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR2blanc.xml",
+    "credit": "franck-vmd & FlightGear 777 contributors / GEOFS-LiverySelector: random_person_in_the_world"
+  },
+  {
+    "id": "b77w-ge90-CCA",
+    "aircraft": "b77w",
+    "model": "b77w-ge90",
+    "code": "CCA",
+    "title": "中国国际航空",
+    "english": "Air China (B-2087)",
+    "region": "中国",
+    "texture": "ex-b77w-CCA-10.png",
+    "textures": [
+      "ex-b77w-CCA-10.png",
+      "777-ed86ab48e9c51d.png",
+      "ex-b77w-CCA-12.png",
+      "ex-b77w-CCA-13.png",
+      "ex-b77w-CCA-14.png",
+      "ex-b77w-CCA-15.png",
+      "777-63bec9365b111a.png",
+      "777-e1f2ac0eec71a9.png",
+      "ex-b77w-blank-18.png"
+    ],
+    "engineTexture": null,
+    "resolution": 4096,
+    "textureSize": [
+      4096,
+      4096
+    ],
+    "special": false,
+    "fictional": false,
+    "note": "GE90-115B · B-2087 外观参考 · 原生 UV 重绘，局部标识与实机有差异",
+    "sources": [
+      {
+        "file": "ex-b77w-CCA-10.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR1blanc.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "sha256": "68d3d3ef64a51275eda6fc82373a8b7ea034a995922227af53657cd59ab9b0d9",
+        "bytes": 1928082,
+        "sourceSHA256": "3634783944b63fc4302cb39de9a1151f5c86746e243c3ff1955c18905fc0ba49",
+        "adapted": true
+      },
+      {
+        "file": "777-ed86ab48e9c51d.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR7.png",
+        "sha256": "89108ff665b86609970e72bf27306dbb29c02af5e84c9d9c5fbea0ca9b596479",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 3227914
+      },
+      {
+        "file": "ex-b77w-CCA-12.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR4blanc.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "sha256": "9afcf65f45ddf6f19c52948a9cd6cfd0752a1d7edc4cec210399d8a11a814b65",
+        "bytes": 875535,
+        "sourceSHA256": "04f588df2977017dbf71fcdbf46e1afb3e2a25cebdfcc0c325e5c98bf032666b",
+        "adapted": true
+      },
+      {
+        "file": "ex-b77w-CCA-13.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR1rac.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "sha256": "6d054d10b6d4cd5ae974da68188c16818e7b9c6c5eeb103577b0ade72abc78af",
+        "bytes": 353544,
+        "sourceSHA256": "03bd93bc116be11a8d53b9d3d779f075b81874549709d247f6f26f4101de41e3",
+        "adapted": true
+      },
+      {
+        "file": "ex-b77w-CCA-14.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR3.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "sha256": "00152b938a0277abaca9adc343a0ae353af9433859935a29badb0bc380f47524",
+        "bytes": 1332122,
+        "sourceSHA256": "7d9159aadd38e217b1c3434357c8c4017f650a2af4c336b1115fa420b802330a",
+        "adapted": true
+      },
+      {
+        "file": "ex-b77w-CCA-15.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR5blanc.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "sha256": "987e99eceae69ddd84159c21fbf9e823edb842d7f48abc5ca82c6957ad6a0039",
+        "bytes": 6417517,
+        "sourceSHA256": "256d48c5b2d035bfb2c960cfb59194fb7890294ce47d40353fad3749c0bb5624",
+        "adapted": true
+      },
+      {
+        "file": "777-63bec9365b111a.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR6.png",
+        "sha256": "1225dc748aec09b6d7f982580d6862b6cee403d6ef9fd00f30486f56d53f6c39",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 2930207
+      },
+      {
+        "file": "777-e1f2ac0eec71a9.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR2.png",
+        "sha256": "c5af194ced8273f54cc7dab5f33ef3b5810e1e683e949186fb1a479b4aad40fe",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 232539
+      },
+      {
+        "file": "ex-b77w-blank-18.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR8LAT.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "sha256": "76e2d426ac972f83324e606e6ac093faad63003885eb5654ef7766c5a3c09a8c",
+        "bytes": 2374698,
+        "sourceSHA256": "76e2d426ac972f83324e606e6ac093faad63003885eb5654ef7766c5a3c09a8c",
+        "adapted": false
+      }
+    ],
+    "artworkSources": [
+      {
+        "file": "CA77W-01.webp",
+        "url": "https://raw.githubusercontent.com/kolos26/GEOFS-LiverySelector/bd05e90779060883a28b467a577077628c8b355c/liveries/boeing_b777-300er/CA77W-01.webp",
+        "sha256": "dd64504104b4210b1d25a11203aa9fde207c3d891d05751b589b71c8f50900c7",
+        "credit": "random_person_in_the_world"
+      }
+    ],
+    "metadataURL": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR2blanc.xml",
+    "credit": "franck-vmd & FlightGear 777 contributors / GEOFS-LiverySelector: random_person_in_the_world"
+  },
+  {
+    "id": "b77w-ge90-ANZ",
+    "aircraft": "b77w",
+    "model": "b77w-ge90",
+    "code": "ANZ",
+    "title": "新西兰航空",
+    "english": "Air New Zealand (ZK-OKS)",
+    "region": "大洋洲",
+    "texture": "ex-b77w-ANZ-10.png",
+    "textures": [
+      "ex-b77w-ANZ-10.png",
+      "777-ed86ab48e9c51d.png",
+      "ex-b77w-ANZ-12.png",
+      "ex-b77w-ANZ-13.png",
+      "ex-b77w-ANZ-14.png",
+      "ex-b77w-ANZ-15.png",
+      "777-63bec9365b111a.png",
+      "777-e1f2ac0eec71a9.png",
+      "ex-b77w-blank-18.png"
+    ],
+    "engineTexture": null,
+    "resolution": 4096,
+    "textureSize": [
+      4096,
+      4096
+    ],
+    "special": false,
+    "fictional": false,
+    "note": "GE90-115B · ZK-OKS 外观参考 · 原生 UV 重绘，局部标识与实机有差异",
+    "sources": [
+      {
+        "file": "ex-b77w-ANZ-10.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR1blanc.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "sha256": "4ebf3210e0d32e0d6e8c00ed9717e5baf3df78d943fc309493d9be7fe75ca529",
+        "bytes": 1858020,
+        "sourceSHA256": "3634783944b63fc4302cb39de9a1151f5c86746e243c3ff1955c18905fc0ba49",
+        "adapted": true
+      },
+      {
+        "file": "777-ed86ab48e9c51d.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR7.png",
+        "sha256": "89108ff665b86609970e72bf27306dbb29c02af5e84c9d9c5fbea0ca9b596479",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 3227914
+      },
+      {
+        "file": "ex-b77w-ANZ-12.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR4blanc.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "sha256": "47ee6c0ddbb9c97e6be9469908e66d14d9eed397762e24de62bbe1515931cde8",
+        "bytes": 1232471,
+        "sourceSHA256": "04f588df2977017dbf71fcdbf46e1afb3e2a25cebdfcc0c325e5c98bf032666b",
+        "adapted": true
+      },
+      {
+        "file": "ex-b77w-ANZ-13.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR1rac.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "sha256": "72a249c04d507c3476c5407d2e221c583288a25b2c682ec7ebf9ea099f7dc4b6",
+        "bytes": 328914,
+        "sourceSHA256": "03bd93bc116be11a8d53b9d3d779f075b81874549709d247f6f26f4101de41e3",
+        "adapted": true
+      },
+      {
+        "file": "ex-b77w-ANZ-14.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR3.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "sha256": "4340916d3551b1b04efe49d5d574aacca75a1458bea00ad7e27c41553459f7f2",
+        "bytes": 1429642,
+        "sourceSHA256": "7d9159aadd38e217b1c3434357c8c4017f650a2af4c336b1115fa420b802330a",
+        "adapted": true
+      },
+      {
+        "file": "ex-b77w-ANZ-15.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR5blanc.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "sha256": "2c63fe03a168f4bd060349862adae7bb737fdc009cf376d4ee33a78a4c041857",
+        "bytes": 5953680,
+        "sourceSHA256": "256d48c5b2d035bfb2c960cfb59194fb7890294ce47d40353fad3749c0bb5624",
+        "adapted": true
+      },
+      {
+        "file": "777-63bec9365b111a.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR6.png",
+        "sha256": "1225dc748aec09b6d7f982580d6862b6cee403d6ef9fd00f30486f56d53f6c39",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 2930207
+      },
+      {
+        "file": "777-e1f2ac0eec71a9.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR2.png",
+        "sha256": "c5af194ced8273f54cc7dab5f33ef3b5810e1e683e949186fb1a479b4aad40fe",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 232539
+      },
+      {
+        "file": "ex-b77w-blank-18.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR8LAT.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "sha256": "76e2d426ac972f83324e606e6ac093faad63003885eb5654ef7766c5a3c09a8c",
+        "bytes": 2374698,
+        "sourceSHA256": "76e2d426ac972f83324e606e6ac093faad63003885eb5654ef7766c5a3c09a8c",
+        "adapted": false
+      }
+    ],
+    "artworkSources": [
+      {
+        "file": "newzealand.webp",
+        "url": "https://raw.githubusercontent.com/kolos26/GEOFS-LiverySelector/bd05e90779060883a28b467a577077628c8b355c/liveries/boeing_b777-300er/newzealand.webp",
+        "sha256": "8192dee79199f617209de8b430cc166beb847b482015b070c57e295acba0e489",
+        "credit": "yicha.25"
+      }
+    ],
+    "metadataURL": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR2blanc.xml",
+    "credit": "franck-vmd & FlightGear 777 contributors / GEOFS-LiverySelector: yicha.25"
+  },
+  {
+    "id": "b78x-genx-KAL",
+    "code": "KAL",
+    "title": "大韩航空",
+    "english": "Korean Air (HL8515)",
+    "region": "亚洲与中东",
+    "aircraft": "b78x",
+    "model": "b78x-genx",
+    "texture": "ex-b78x-KAL.png",
+    "textures": [
+      "ex-b78x-KAL.png",
+      "787-8a761a7e2b430a.png",
+      "ex-b78x-KAL-engine.png"
+    ],
+    "engineTexture": null,
+    "resolution": 8192,
+    "textureSize": [
+      8192,
+      8192
+    ],
+    "special": false,
+    "note": "GEnx-1B · 参考 HL8515 · 2024 年交付涂装，机身和短舱重绘，局部细节近似",
+    "sources": [
+      {
+        "file": "ex-b78x-KAL.png",
+        "url": "https://raw.githubusercontent.com/IskenderWang/787-family/02626b5b659d89b9399943ee167bbb0b46f0c871/Models/787-10.png",
+        "size": [
+          8192,
+          8192
+        ],
+        "bytes": 3260988,
+        "sha256": "c9a3e8f508c4b0e0a5c217a038354e20ea77a936c7fa5a52ac0f85873aa72819",
+        "adapted": true,
+        "sourceSHA256": "aac66bb5016d6ba90c83ec71ab5020bf59e7bb31500e1049642a81653ec65963"
+      },
+      {
+        "file": "787-8a761a7e2b430a.png",
+        "url": "https://raw.githubusercontent.com/IskenderWang/787-family/02626b5b659d89b9399943ee167bbb0b46f0c871/Models/wings.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 760726,
+        "sha256": "ce31e2c6fa8cb883c0cbdd3bb9201d18a4bfaa1944d4b579a5978c36b0a563a6"
+      },
+      {
+        "file": "ex-b78x-KAL-engine.png",
+        "url": "https://raw.githubusercontent.com/IskenderWang/787-family/02626b5b659d89b9399943ee167bbb0b46f0c871/Models/Liveries-engines/GEnx.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 2778676,
+        "sha256": "644aa4320687068a5c1cd98bfd77329c125afc484964c073a9f336e0360791be",
+        "adapted": true,
+        "sourceSHA256": "0c9b0403638681a6f9c246f9c2893853c810fca0a9721dce6288c3b10bd263bb"
+      }
+    ],
+    "artworkSources": [
+      {
+        "file": "330-7ffc2e39a0ede0.png",
+        "url": "https://raw.githubusercontent.com/JMaverick16/Airbus_A330/f016c7c0ad8c6c48b7d9eed7ed7dde49dc69059d/Models/Liveries/A333PW/KAL.png",
+        "sha256": "9c13ed2dc404e83e3f5f69a7dd28ec56027eec8d829522d9c6230af126c69db6",
+        "size": [
+          2048,
+          1024
+        ],
+        "bytes": 388905
+      },
+      {
+        "url": "https://raw.githubusercontent.com/YV3399/737-800YV/9d967d89dd2ee0ae1bf01d00c49839a574aa9da5/Models/Liveries-800/KAL.png",
+        "sha256": "f8db826ed28b09ca6870400513c993e4a31bf76239465c8b94f096aa1a88d9d8",
+        "bytes": 318773,
+        "file": "boeing-KAL.png"
+      }
+    ],
+    "credit": "IskenderWang / 787-family contributors · JMaverick16 / Airbus_A330 + YV3399 / 737-800YV",
+    "provenance": "ThirdParty/Expansion/paint_b78x_kal/NOTES.md"
+  },
+  {
+    "id": "b744-pw-CCA",
+    "code": "CCA",
+    "title": "中国国际航空",
+    "english": "Air China (B-2447)",
+    "region": "中国",
+    "aircraft": "b744",
+    "model": "b744-pw",
+    "texture": "ex-b744-CCA.png",
+    "textures": [
+      "ex-b744-CCA.png",
+      "ex-b744-747-400_wingtop.png",
+      "ex-b744-747-400_wingbottom.png",
+      "ex-b744-747-400_misc.png",
+      "330-27cbd9d48bbc3a.png",
+      "330-e579be340c94cf.png",
+      "330-88d4d01ea9a85a.png"
+    ],
+    "engineTexture": null,
+    "resolution": 4096,
+    "textureSize": [
+      4096,
+      1024
+    ],
+    "note": "PW4056 · 747-400 原生机身涂装 · PW4000 网格按 94 英寸风扇适配",
+    "special": false,
+    "sources": [
+      {
+        "file": "ex-b744-CCA.png",
+        "url": "https://raw.githubusercontent.com/FGMEMBERS/747-400/887ff4746c373e7167e664457200165fb6dfaa22/Models/Liveries/CCA.png",
+        "sha256": "d554150a676a4416f8375e6c1dd2926761f0bebf163103a91c6a85969fa5df28",
+        "size": [
+          4096,
+          1024
+        ],
+        "bytes": 203780,
+        "derivedFrom": [
+          {
+            "file": "CCA.png",
+            "url": "https://raw.githubusercontent.com/FGMEMBERS/747-400/887ff4746c373e7167e664457200165fb6dfaa22/Models/Liveries/CCA.png",
+            "sha256": "83ff5003c54d2aaef992000e9d2270a1413464fe6bc54f1bb5f6c4f0ddb61890",
+            "size": [
+              4096,
+              1024
+            ],
+            "bytes": 220094
+          }
+        ],
+        "recipe": "scripts/expansion/b744.py",
+        "license": "GPL-2.0-only"
+      },
+      {
+        "file": "ex-b744-747-400_wingtop.png",
+        "url": "https://raw.githubusercontent.com/FGMEMBERS/747-400/887ff4746c373e7167e664457200165fb6dfaa22/Models/747-400_wingtop.png",
+        "sha256": "392eaf4c1b5b457da58b78b4f4cbaad06fd3e0fac6b51a1952b8a3b50ebfde08",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 591550
+      },
+      {
+        "file": "ex-b744-747-400_wingbottom.png",
+        "url": "https://raw.githubusercontent.com/FGMEMBERS/747-400/887ff4746c373e7167e664457200165fb6dfaa22/Models/747-400_wingbottom.png",
+        "sha256": "d1170b0b506091617961ca5d8dcaf17d2881798a5403fc10eba00d830ec1cf89",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 478887
+      },
+      {
+        "file": "ex-b744-747-400_misc.png",
+        "url": "https://raw.githubusercontent.com/FGMEMBERS/747-400/887ff4746c373e7167e664457200165fb6dfaa22/Models/747-400_misc.png",
+        "sha256": "fba90258c2d28f488894c55a96b911e654315a7476ad7687f3d9d55e752c7264",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 370305
+      },
+      {
+        "file": "330-27cbd9d48bbc3a.png",
+        "url": "https://raw.githubusercontent.com/JMaverick16/Airbus_A330/f016c7c0ad8c6c48b7d9eed7ed7dde49dc69059d/Models/pw_extra.png",
+        "sha256": "4174fcb46a6e796138183f0feb9537a8f2ae80e4a738e43ecac3269626fc87e5",
+        "size": [
+          1024,
+          256
+        ],
+        "bytes": 128374
+      },
+      {
+        "file": "330-e579be340c94cf.png",
+        "url": "https://raw.githubusercontent.com/JMaverick16/Airbus_A330/f016c7c0ad8c6c48b7d9eed7ed7dde49dc69059d/Models/pw_fan.png",
+        "sha256": "bda7caf969e528a1a2bca31a87d729ca3eb2399b43c7b66b82edf2de83804af4",
+        "size": [
+          512,
+          512
+        ],
+        "bytes": 304156
+      },
+      {
+        "file": "330-88d4d01ea9a85a.png",
+        "url": "https://raw.githubusercontent.com/JMaverick16/Airbus_A330/f016c7c0ad8c6c48b7d9eed7ed7dde49dc69059d/Models/pw_inside.png",
+        "sha256": "fd621732bd8d28fa99c8b3c634cf71ac43b05cede956e966e32f4f5d9a2843be",
+        "size": [
+          512,
+          256
+        ],
+        "bytes": 167647
+      }
+    ],
+    "metadataURL": "https://raw.githubusercontent.com/FGMEMBERS/747-400/887ff4746c373e7167e664457200165fb6dfaa22/Models/Liveries/CCA.xml",
+    "credit": "FGMEMBERS/747-400, Gijs de Rooy et al. · PW4000: JMaverick16/Airbus_A330"
+  },
+  {
+    "id": "b744-cf6-DLH",
+    "code": "DLH",
+    "title": "汉莎航空",
+    "english": "Lufthansa (D-ABVA)",
+    "region": "欧洲",
+    "aircraft": "b744",
+    "model": "b744-cf6",
+    "texture": "ex-b744-DLH.png",
+    "textures": [
+      "ex-b744-DLH.png",
+      "ex-b744-747-400_wingtop.png",
+      "ex-b744-747-400_wingbottom.png",
+      "ex-b744-747-400_misc.png",
+      "ex-b744-747-400_engine.png"
+    ],
+    "engineTexture": null,
+    "resolution": 4096,
+    "textureSize": [
+      4096,
+      1024
+    ],
+    "note": "CF6-80C2B1F · 747-400 原生涂装 · 历史涂装",
+    "special": false,
+    "sources": [
+      {
+        "file": "ex-b744-DLH.png",
+        "url": "https://raw.githubusercontent.com/FGMEMBERS/747-400/887ff4746c373e7167e664457200165fb6dfaa22/Models/Liveries/DLH.png",
+        "sha256": "578dad926ba70bf6e3c0281a9ee2cecc2fd3eadf079a7e0ed3c1d1cfc8c6c6b2",
+        "size": [
+          4096,
+          1024
+        ],
+        "bytes": 133899,
+        "derivedFrom": [
+          {
+            "file": "DLH.png",
+            "url": "https://raw.githubusercontent.com/FGMEMBERS/747-400/887ff4746c373e7167e664457200165fb6dfaa22/Models/Liveries/DLH.png",
+            "sha256": "baf5dc9da1c02e65bed5a95fa2e740efe859e08e8ab1b880897b5c0f00d9a2cc",
+            "size": [
+              4096,
+              1024
+            ],
+            "bytes": 141224
+          }
+        ],
+        "recipe": "scripts/expansion/b744.py",
+        "license": "GPL-2.0-only"
+      },
+      {
+        "file": "ex-b744-747-400_wingtop.png",
+        "url": "https://raw.githubusercontent.com/FGMEMBERS/747-400/887ff4746c373e7167e664457200165fb6dfaa22/Models/747-400_wingtop.png",
+        "sha256": "392eaf4c1b5b457da58b78b4f4cbaad06fd3e0fac6b51a1952b8a3b50ebfde08",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 591550
+      },
+      {
+        "file": "ex-b744-747-400_wingbottom.png",
+        "url": "https://raw.githubusercontent.com/FGMEMBERS/747-400/887ff4746c373e7167e664457200165fb6dfaa22/Models/747-400_wingbottom.png",
+        "sha256": "d1170b0b506091617961ca5d8dcaf17d2881798a5403fc10eba00d830ec1cf89",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 478887
+      },
+      {
+        "file": "ex-b744-747-400_misc.png",
+        "url": "https://raw.githubusercontent.com/FGMEMBERS/747-400/887ff4746c373e7167e664457200165fb6dfaa22/Models/747-400_misc.png",
+        "sha256": "fba90258c2d28f488894c55a96b911e654315a7476ad7687f3d9d55e752c7264",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 370305
+      },
+      {
+        "file": "ex-b744-747-400_engine.png",
+        "url": "https://raw.githubusercontent.com/FGMEMBERS/747-400/887ff4746c373e7167e664457200165fb6dfaa22/Models/747-400_engine.png",
+        "sha256": "bfa25fa2354c80764770767aca08a600a6e19211cb61cdca99687889ed3a738b",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 364233
+      }
+    ],
+    "metadataURL": "https://raw.githubusercontent.com/FGMEMBERS/747-400/887ff4746c373e7167e664457200165fb6dfaa22/Models/Liveries/DLH.xml",
+    "credit": "FGMEMBERS/747-400, Gijs de Rooy et al."
+  },
+  {
+    "id": "b748-genx-CCA",
+    "code": "CCA",
+    "title": "中国国际航空",
+    "english": "Air China",
+    "region": "中国",
+    "aircraft": "b748",
+    "model": "b748-genx",
+    "texture": "ex-b748-CCA.png",
+    "textures": [
+      "ex-b748-CCA.png",
+      "ex-b748-wings.png",
+      "ex-b748-CCA_turbofan.png"
+    ],
+    "engineTexture": null,
+    "resolution": 2048,
+    "textureSize": [
+      2048,
+      1024
+    ],
+    "note": "GEnx-2B · 747-8i 原生涂装 · 机身 2048 × 1024 · 风扇几何适配",
+    "special": false,
+    "sources": [
+      {
+        "file": "ex-b748-CCA.png",
+        "url": "https://raw.githubusercontent.com/FirstOfficerDelta/747-8i/008f79086c5c8cbf84cd5ee18ad65f532c63c054/Models/Liveries/748I/CCA.png",
+        "sha256": "1e38b33cdcfd86dce2959979da35b173a595ee4e55df455617408fb648187dac",
+        "size": [
+          2048,
+          1024
+        ],
+        "bytes": 157930
+      },
+      {
+        "file": "ex-b748-wings.png",
+        "url": "https://raw.githubusercontent.com/FirstOfficerDelta/747-8i/008f79086c5c8cbf84cd5ee18ad65f532c63c054/Models/Liveries/748I/wings.png",
+        "sha256": "296841a86612201b001e1bf45d4aa587bc32be7944763456da74e7c01a4c92f8",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 255863
+      },
+      {
+        "file": "ex-b748-CCA_turbofan.png",
+        "url": "https://raw.githubusercontent.com/FirstOfficerDelta/747-8i/008f79086c5c8cbf84cd5ee18ad65f532c63c054/Models/Liveries/748I/CCA_turbofan.png",
+        "sha256": "f2b26a81d1e8498220a57fc339248e4774bad20948d533e0283da1df66a03076",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 359129
+      }
+    ],
+    "metadataURL": "https://raw.githubusercontent.com/FirstOfficerDelta/747-8i/008f79086c5c8cbf84cd5ee18ad65f532c63c054/Models/Liveries/748I/CCA.xml",
+    "credit": "FirstOfficerDelta/747-8i, LincolnWorks, Grupo FGBr · E-Savageair"
+  },
+  {
+    "id": "b748-genx-DLH",
+    "code": "DLH",
+    "title": "汉莎航空",
+    "english": "Lufthansa (2018)",
+    "region": "欧洲",
+    "aircraft": "b748",
+    "model": "b748-genx",
+    "texture": "ex-b748-DLH_2018.png",
+    "textures": [
+      "ex-b748-DLH_2018.png",
+      "ex-b748-wings.png",
+      "ex-b748-DLH_2018-turbofan.png"
+    ],
+    "engineTexture": null,
+    "resolution": 2048,
+    "textureSize": [
+      2048,
+      1024
+    ],
+    "note": "GEnx-2B · 747-8i 原生涂装 · 机身 2048 × 1024 · 风扇几何适配",
+    "special": false,
+    "sources": [
+      {
+        "file": "ex-b748-DLH_2018.png",
+        "url": "https://raw.githubusercontent.com/FirstOfficerDelta/747-8i/008f79086c5c8cbf84cd5ee18ad65f532c63c054/Models/Liveries/748I/DLH_2018.png",
+        "sha256": "d45cd02524431dd5eefe5ace0bce6e39ef3f42920195a0558d6c610ff3100923",
+        "size": [
+          2048,
+          1024
+        ],
+        "bytes": 76351
+      },
+      {
+        "file": "ex-b748-wings.png",
+        "url": "https://raw.githubusercontent.com/FirstOfficerDelta/747-8i/008f79086c5c8cbf84cd5ee18ad65f532c63c054/Models/Liveries/748I/wings.png",
+        "sha256": "296841a86612201b001e1bf45d4aa587bc32be7944763456da74e7c01a4c92f8",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 255863
+      },
+      {
+        "file": "ex-b748-DLH_2018-turbofan.png",
+        "url": "https://raw.githubusercontent.com/FirstOfficerDelta/747-8i/008f79086c5c8cbf84cd5ee18ad65f532c63c054/Models/Liveries/748I/DLH_2018-turbofan.png",
+        "sha256": "335d2ea67691780214e34cea536cca6faf71aebcb462f46e27d2389a5ca91583",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 393445
+      }
+    ],
+    "metadataURL": "https://raw.githubusercontent.com/FirstOfficerDelta/747-8i/008f79086c5c8cbf84cd5ee18ad65f532c63c054/Models/Liveries/748I/DLH_2018.xml",
+    "credit": "FirstOfficerDelta/747-8i, LincolnWorks, Grupo FGBr"
+  },
+  {
+    "id": "b748-genx-KAL",
+    "code": "KAL",
+    "title": "大韩航空",
+    "english": "Korean Air",
+    "region": "亚洲与中东",
+    "aircraft": "b748",
+    "model": "b748-genx",
+    "texture": "ex-b748-KAL_fuselage.png",
+    "textures": [
+      "ex-b748-KAL_fuselage.png",
+      "ex-b748-wings.png",
+      "ex-b748-KAL_turbofan.png"
+    ],
+    "engineTexture": null,
+    "resolution": 2048,
+    "textureSize": [
+      2048,
+      1024
+    ],
+    "note": "GEnx-2B · 747-8i 原生涂装 · 机身 2048 × 1024 · 风扇几何适配",
+    "special": false,
+    "sources": [
+      {
+        "file": "ex-b748-KAL_fuselage.png",
+        "url": "https://raw.githubusercontent.com/FirstOfficerDelta/747-8i/008f79086c5c8cbf84cd5ee18ad65f532c63c054/Models/Liveries/748I/KAL_fuselage.png",
+        "sha256": "add1cb33fbb20a0d8fcf1515b2ea2c6a41f67628d6b8769fd6b7482775ff25cd",
+        "size": [
+          2048,
+          1024
+        ],
+        "bytes": 168636
+      },
+      {
+        "file": "ex-b748-wings.png",
+        "url": "https://raw.githubusercontent.com/FirstOfficerDelta/747-8i/008f79086c5c8cbf84cd5ee18ad65f532c63c054/Models/Liveries/748I/wings.png",
+        "sha256": "296841a86612201b001e1bf45d4aa587bc32be7944763456da74e7c01a4c92f8",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 255863
+      },
+      {
+        "file": "ex-b748-KAL_turbofan.png",
+        "url": "https://raw.githubusercontent.com/FirstOfficerDelta/747-8i/008f79086c5c8cbf84cd5ee18ad65f532c63c054/Models/Liveries/748I/KAL_turbofan.png",
+        "sha256": "ebdeb06afad243829298693883bf46025b8df46d175a8136419621b206335d17",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 415406
+      }
+    ],
+    "metadataURL": "https://raw.githubusercontent.com/FirstOfficerDelta/747-8i/008f79086c5c8cbf84cd5ee18ad65f532c63c054/Models/Liveries/748I/KAL.xml",
+    "credit": "FirstOfficerDelta/747-8i, LincolnWorks, Grupo FGBr"
+  },
+  {
+    "id": "b789-genx-AAL",
+    "code": "AAL",
+    "title": "美国航空",
+    "english": "American Airlines (N835AN)",
+    "region": "美洲",
+    "aircraft": "b789",
+    "model": "b789-genx",
+    "texture": "ex-b789-AAL.png",
+    "textures": [
+      "ex-b789-AAL.png",
+      "787-8a761a7e2b430a.png",
+      "787-fc969abcb34548.png"
+    ],
+    "engineTexture": null,
+    "resolution": 8192,
+    "textureSize": [
+      8192,
+      8192
+    ],
+    "special": false,
+    "note": "GEnx-1B · 参考 N835AN · 机身重绘，垂尾和短舱沿用同系列图案，局部细节近似",
+    "sources": [
+      {
+        "file": "ex-b789-AAL.png",
+        "url": "https://raw.githubusercontent.com/IskenderWang/787-family/02626b5b659d89b9399943ee167bbb0b46f0c871/Models/787-9.png",
+        "size": [
+          8192,
+          8192
+        ],
+        "bytes": 3304373,
+        "sha256": "432eb9b612251dba022b3f8528d864aba6d689aa8d621cb90d7bd57b7fb07d24",
+        "adapted": true,
+        "sourceSHA256": "d7e35586de7b2003930fa19ff67a476e528706e6b63d08698a8fe050c00ece26"
+      },
+      {
+        "file": "787-8a761a7e2b430a.png",
+        "url": "https://raw.githubusercontent.com/IskenderWang/787-family/02626b5b659d89b9399943ee167bbb0b46f0c871/Models/wings.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 760726,
+        "sha256": "ce31e2c6fa8cb883c0cbdd3bb9201d18a4bfaa1944d4b579a5978c36b0a563a6"
+      },
+      {
+        "file": "787-fc969abcb34548.png",
+        "url": "https://raw.githubusercontent.com/IskenderWang/787-family/02626b5b659d89b9399943ee167bbb0b46f0c871/Models/Liveries-engines/AAL.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 2938064,
+        "sha256": "92c01a59e70c1eda79bf09f5b392870cb1816875fed249d5b2e089f5d8cd6fbe"
+      }
+    ],
+    "artworkSources": [
+      {
+        "file": "787-da3c72e0b22274.png",
+        "url": "https://raw.githubusercontent.com/IskenderWang/787-family/02626b5b659d89b9399943ee167bbb0b46f0c871/Models/Liveries-8/GEnx/AAL.png",
+        "sha256": "a46791c3b65b81fd58dc41f2746079f949785a446b587a4832fcbb32f0bd877b",
+        "size": [
+          8192,
+          8192
+        ],
+        "bytes": 3165075
+      },
+      {
+        "file": "777-71bc36fbca6e3f.png",
+        "url": "https://raw.githubusercontent.com/franck-vmd/Boeing-777-Flightgear/821f2d9cf77cf3953c1b28df46a32740c77c73d4/777-VMD/Models/Liveries-300ER/AFR1american.png",
+        "sha256": "79fc67b446dee0216227ee2282c08bb6916a4d8e8e9ef40d6e57bc1a7fb8e717",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 2182073
+      }
+    ],
+    "credit": "IskenderWang / 787-family contributors · franck-vmd / Boeing-777-Flightgear",
+    "provenance": "ThirdParty/Expansion/paint_b789/NOTES.md"
+  },
+  {
+    "id": "b789-genx-AMX",
+    "code": "AMX",
+    "title": "墨西哥航空",
+    "english": "Aeroméxico (XA-ADG)",
+    "region": "美洲",
+    "aircraft": "b789",
+    "model": "b789-genx",
+    "texture": "ex-b789-AMX.png",
+    "textures": [
+      "ex-b789-AMX.png",
+      "787-8a761a7e2b430a.png",
+      "787-2a8774bd162d54.png"
+    ],
+    "engineTexture": null,
+    "resolution": 8192,
+    "textureSize": [
+      8192,
+      8192
+    ],
+    "special": false,
+    "note": "GEnx-1B · 参考 XA-ADG · 传统蓝尾，2K 标志素材适配，局部细节近似",
+    "sources": [
+      {
+        "file": "ex-b789-AMX.png",
+        "url": "https://raw.githubusercontent.com/IskenderWang/787-family/02626b5b659d89b9399943ee167bbb0b46f0c871/Models/787-9.png",
+        "size": [
+          8192,
+          8192
+        ],
+        "bytes": 3077468,
+        "sha256": "bf83b71b72efa83329703f922598ac6d3505ff6fe4f89a1ff3f6400a9028598a",
+        "adapted": true,
+        "sourceSHA256": "d7e35586de7b2003930fa19ff67a476e528706e6b63d08698a8fe050c00ece26"
+      },
+      {
+        "file": "787-8a761a7e2b430a.png",
+        "url": "https://raw.githubusercontent.com/IskenderWang/787-family/02626b5b659d89b9399943ee167bbb0b46f0c871/Models/wings.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 760726,
+        "sha256": "ce31e2c6fa8cb883c0cbdd3bb9201d18a4bfaa1944d4b579a5978c36b0a563a6"
+      },
+      {
+        "file": "787-2a8774bd162d54.png",
+        "url": "https://raw.githubusercontent.com/IskenderWang/787-family/02626b5b659d89b9399943ee167bbb0b46f0c871/Models/Liveries-engines/GEnx.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 2910905,
+        "sha256": "0c9b0403638681a6f9c246f9c2893853c810fca0a9721dce6288c3b10bd263bb"
+      }
+    ],
+    "artworkSources": [
+      {
+        "file": "aeromexico.webp",
+        "url": "https://raw.githubusercontent.com/kolos26/GEOFS-LiverySelector/bd05e90779060883a28b467a577077628c8b355c/liveries/boeing_b787-9/aeromexico.webp",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 99054,
+        "sha256": "7fe93d993020f2fbba0030422502be5e16204d3aa3e786de02f2db00b71b5dec"
+      }
+    ],
+    "credit": "IskenderWang / 787-family contributors · kolos26 / GEOFS-LiverySelector",
+    "provenance": "ThirdParty/Expansion/paint_b789_na/NOTES.md"
+  },
+  {
+    "id": "b789-genx-CSH",
+    "code": "CSH",
+    "title": "上海航空",
+    "english": "Shanghai Airlines (B-20D8)",
+    "region": "中国",
+    "aircraft": "b789",
+    "model": "b789-genx",
+    "texture": "ex-b789-CSH.png",
+    "textures": [
+      "ex-b789-CSH.png",
+      "787-8a761a7e2b430a.png",
+      "787-2a8774bd162d54.png"
+    ],
+    "engineTexture": null,
+    "resolution": 8192,
+    "textureSize": [
+      8192,
+      8192
+    ],
+    "special": false,
+    "note": "GEnx-1B · 参考 B-20D8 · 原生 UV 重绘，2K 标志素材适配，局部细节近似",
+    "sources": [
+      {
+        "file": "ex-b789-CSH.png",
+        "url": "https://raw.githubusercontent.com/IskenderWang/787-family/02626b5b659d89b9399943ee167bbb0b46f0c871/Models/787-9.png",
+        "size": [
+          8192,
+          8192
+        ],
+        "bytes": 3374131,
+        "sha256": "103b78c0fe1b5215bd331cac6f9e9c7db483a632a922ee8d48213dfdf4ab14ad",
+        "adapted": true,
+        "sourceSHA256": "d7e35586de7b2003930fa19ff67a476e528706e6b63d08698a8fe050c00ece26"
+      },
+      {
+        "file": "787-8a761a7e2b430a.png",
+        "url": "https://raw.githubusercontent.com/IskenderWang/787-family/02626b5b659d89b9399943ee167bbb0b46f0c871/Models/wings.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 760726,
+        "sha256": "ce31e2c6fa8cb883c0cbdd3bb9201d18a4bfaa1944d4b579a5978c36b0a563a6"
+      },
+      {
+        "file": "787-2a8774bd162d54.png",
+        "url": "https://raw.githubusercontent.com/IskenderWang/787-family/02626b5b659d89b9399943ee167bbb0b46f0c871/Models/Liveries-engines/GEnx.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 2910905,
+        "sha256": "0c9b0403638681a6f9c246f9c2893853c810fca0a9721dce6288c3b10bd263bb"
+      }
+    ],
+    "artworkSources": [
+      {
+        "file": "shanghai.webp",
+        "url": "https://raw.githubusercontent.com/kolos26/GEOFS-LiverySelector/bd05e90779060883a28b467a577077628c8b355c/liveries/boeing_b787-9/shanghai.webp",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 116834,
+        "sha256": "14580f7d546c0cef0179e8126b0c5bc253c6adc332a2f5f50e3be72739909846"
+      }
+    ],
+    "credit": "IskenderWang / 787-family contributors · kolos26 / GEOFS-LiverySelector",
+    "provenance": "ThirdParty/Expansion/paint_b789_cn/NOTES.md"
+  },
+  {
+    "id": "b789-genx-CSN",
+    "code": "CSN",
+    "title": "中国南方航空",
+    "english": "China Southern Airlines (B-20D7)",
+    "region": "中国",
+    "aircraft": "b789",
+    "model": "b789-genx",
+    "texture": "ex-b789-CSN.png",
+    "textures": [
+      "ex-b789-CSN.png",
+      "787-8a761a7e2b430a.png",
+      "787-2a8774bd162d54.png"
+    ],
+    "engineTexture": null,
+    "resolution": 8192,
+    "textureSize": [
+      8192,
+      8192
+    ],
+    "special": false,
+    "note": "GEnx-1B · 参考 B-20D7 · 蓝羽涂装，2K 标志素材适配，局部细节近似",
+    "sources": [
+      {
+        "file": "ex-b789-CSN.png",
+        "url": "https://raw.githubusercontent.com/IskenderWang/787-family/02626b5b659d89b9399943ee167bbb0b46f0c871/Models/787-9.png",
+        "size": [
+          8192,
+          8192
+        ],
+        "bytes": 3805456,
+        "sha256": "73977e9f62d583f541ed493d18de6ec20dd8bcd8b1b87be3ef89d42be6359283",
+        "adapted": true,
+        "sourceSHA256": "d7e35586de7b2003930fa19ff67a476e528706e6b63d08698a8fe050c00ece26"
+      },
+      {
+        "file": "787-8a761a7e2b430a.png",
+        "url": "https://raw.githubusercontent.com/IskenderWang/787-family/02626b5b659d89b9399943ee167bbb0b46f0c871/Models/wings.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 760726,
+        "sha256": "ce31e2c6fa8cb883c0cbdd3bb9201d18a4bfaa1944d4b579a5978c36b0a563a6"
+      },
+      {
+        "file": "787-2a8774bd162d54.png",
+        "url": "https://raw.githubusercontent.com/IskenderWang/787-family/02626b5b659d89b9399943ee167bbb0b46f0c871/Models/Liveries-engines/GEnx.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 2910905,
+        "sha256": "0c9b0403638681a6f9c246f9c2893853c810fca0a9721dce6288c3b10bd263bb"
+      }
+    ],
+    "artworkSources": [
+      {
+        "file": "China_Southern_787-9_Final.webp",
+        "url": "https://raw.githubusercontent.com/kolos26/GEOFS-LiverySelector/bd05e90779060883a28b467a577077628c8b355c/liveries/boeing_b787-9/China_Southern_787-9_Final.webp",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 138252,
+        "sha256": "c508de152ef85ba1e8ce19dbe43b6f6da2b99b90ac53fdd46d21b3eea2a8749e"
+      }
+    ],
+    "credit": "IskenderWang / 787-family contributors · kolos26 / GEOFS-LiverySelector · TOMAIIM",
+    "provenance": "ThirdParty/Expansion/paint_b789_cn/NOTES.md"
+  },
+  {
+    "id": "b789-genx-QFA",
+    "code": "QFA",
+    "title": "澳洲航空 · 百年纪念",
+    "english": "Qantas 100 Years (VH-ZNJ)",
+    "region": "大洋洲",
+    "aircraft": "b789",
+    "model": "b789-genx",
+    "texture": "ex-b789-QFA.png",
+    "textures": [
+      "ex-b789-QFA.png",
+      "787-8a761a7e2b430a.png",
+      "787-2a8774bd162d54.png"
+    ],
+    "engineTexture": null,
+    "resolution": 4096,
+    "textureSize": [
+      4096,
+      4096
+    ],
+    "special": true,
+    "note": "GEnx-1B · 参考 VH-ZNJ · 百年纪念涂装，旧版 4K 图案重投影，局部细节近似",
+    "sources": [
+      {
+        "file": "ex-b789-QFA.png",
+        "url": "https://raw.githubusercontent.com/IskenderWang/787-family/02626b5b659d89b9399943ee167bbb0b46f0c871/Models/787-9.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 1469882,
+        "sha256": "8e5ac1cbe80953d4f7408e3a2a2a9f74b195f16cc057ce001e8390ad5c2e7e35",
+        "adapted": true,
+        "sourceSHA256": "d7e35586de7b2003930fa19ff67a476e528706e6b63d08698a8fe050c00ece26"
+      },
+      {
+        "file": "787-8a761a7e2b430a.png",
+        "url": "https://raw.githubusercontent.com/IskenderWang/787-family/02626b5b659d89b9399943ee167bbb0b46f0c871/Models/wings.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 760726,
+        "sha256": "ce31e2c6fa8cb883c0cbdd3bb9201d18a4bfaa1944d4b579a5978c36b0a563a6"
+      },
+      {
+        "file": "787-2a8774bd162d54.png",
+        "url": "https://raw.githubusercontent.com/IskenderWang/787-family/02626b5b659d89b9399943ee167bbb0b46f0c871/Models/Liveries-engines/GEnx.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 2910905,
+        "sha256": "0c9b0403638681a6f9c246f9c2893853c810fca0a9721dce6288c3b10bd263bb"
+      }
+    ],
+    "artworkSources": [
+      {
+        "file": "QFA-100.png",
+        "url": "https://raw.githubusercontent.com/sriemmanuel787/FG-Liveries/eae9eaf1d079afd4a558ad115209d25cf9346205/787%20%28legacy%29/Liveries-9/QFA-100.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 599987,
+        "sha256": "275656c89ff414c6826ad4b1d74ad61d7a292c89a10ff1f2f09defd1a2a388c1"
+      }
+    ],
+    "credit": "IskenderWang / 787-family contributors · sriemmanuel787 / Naviat",
+    "provenance": "ThirdParty/Expansion/paint_b789_oceania/NOTES.md"
+  },
+  {
+    "id": "b789-trent-ANZ",
+    "code": "ANZ",
+    "title": "新西兰航空",
+    "english": "Air New Zealand (ZK-NZF)",
+    "region": "大洋洲",
+    "aircraft": "b789",
+    "model": "b789-trent",
+    "texture": "ex-b789-ANZ.png",
+    "textures": [
+      "ex-b789-ANZ.png",
+      "787-8a761a7e2b430a.png",
+      "787-fbd96e521e0516.png"
+    ],
+    "engineTexture": null,
+    "resolution": 4096,
+    "textureSize": [
+      4096,
+      4096
+    ],
+    "special": false,
+    "note": "Trent 1000 · 参考 ZK-NZF · 黑白银蕨涂装，旧版 4K 图案重投影，局部细节近似",
+    "sources": [
+      {
+        "file": "ex-b789-ANZ.png",
+        "url": "https://raw.githubusercontent.com/IskenderWang/787-family/02626b5b659d89b9399943ee167bbb0b46f0c871/Models/787-9.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 1377594,
+        "sha256": "3478ea44de9925c50179e79dfe4e2ba61e689ac6787aa518077df1ac25895652",
+        "adapted": true,
+        "sourceSHA256": "d7e35586de7b2003930fa19ff67a476e528706e6b63d08698a8fe050c00ece26"
+      },
+      {
+        "file": "787-8a761a7e2b430a.png",
+        "url": "https://raw.githubusercontent.com/IskenderWang/787-family/02626b5b659d89b9399943ee167bbb0b46f0c871/Models/wings.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 760726,
+        "sha256": "ce31e2c6fa8cb883c0cbdd3bb9201d18a4bfaa1944d4b579a5978c36b0a563a6"
+      },
+      {
+        "file": "787-fbd96e521e0516.png",
+        "url": "https://raw.githubusercontent.com/IskenderWang/787-family/02626b5b659d89b9399943ee167bbb0b46f0c871/Models/Liveries-engines/Trent1000.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 2629610,
+        "sha256": "743aa62bf24de3df6e207181b1db20d34efbe7e2c590a3c2686665874f2b177c"
+      }
+    ],
+    "artworkSources": [
+      {
+        "file": "ANZ2.png",
+        "url": "https://raw.githubusercontent.com/sriemmanuel787/FG-Liveries/eae9eaf1d079afd4a558ad115209d25cf9346205/787%20%28legacy%29/Liveries-9/ANZ2.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 743190,
+        "sha256": "876491449ce1b67bb8bc227f2f78e247cf70288029a176ee7c48642894dfe54d"
+      }
+    ],
+    "credit": "IskenderWang / 787-family contributors · sriemmanuel787 / Naviat",
+    "provenance": "ThirdParty/Expansion/paint_b789_oceania/NOTES.md"
+  },
+  {
+    "id": "b789-genx-WJA",
+    "code": "WJA",
+    "title": "西捷航空",
+    "english": "WestJet (C-GUDH)",
+    "region": "美洲",
+    "aircraft": "b789",
+    "model": "b789-genx",
+    "texture": "ex-b789-WJA.png",
+    "textures": [
+      "ex-b789-WJA.png",
+      "787-8a761a7e2b430a.png",
+      "ex-b789-WJA-engine.png"
+    ],
+    "engineTexture": null,
+    "resolution": 8192,
+    "textureSize": [
+      8192,
+      8192
+    ],
+    "special": false,
+    "note": "GEnx-1B · 参考 C-GUDH · 英法双语涂装，2K 标志素材适配，局部细节近似",
+    "sources": [
+      {
+        "file": "ex-b789-WJA.png",
+        "url": "https://raw.githubusercontent.com/IskenderWang/787-family/02626b5b659d89b9399943ee167bbb0b46f0c871/Models/787-9.png",
+        "size": [
+          8192,
+          8192
+        ],
+        "bytes": 3214415,
+        "sha256": "4043c66fe6a76dcdb52f8ef912ad62bdb3136b13f7c37aa93a8f1117dff0dfd1",
+        "adapted": true,
+        "sourceSHA256": "d7e35586de7b2003930fa19ff67a476e528706e6b63d08698a8fe050c00ece26"
+      },
+      {
+        "file": "787-8a761a7e2b430a.png",
+        "url": "https://raw.githubusercontent.com/IskenderWang/787-family/02626b5b659d89b9399943ee167bbb0b46f0c871/Models/wings.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 760726,
+        "sha256": "ce31e2c6fa8cb883c0cbdd3bb9201d18a4bfaa1944d4b579a5978c36b0a563a6"
+      },
+      {
+        "file": "ex-b789-WJA-engine.png",
+        "url": "https://raw.githubusercontent.com/IskenderWang/787-family/02626b5b659d89b9399943ee167bbb0b46f0c871/Models/Liveries-engines/GEnx.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 2792667,
+        "sha256": "35d62efc7cc5383129541e6636c024a8de10024a950cc94901de03a3097fd5aa",
+        "adapted": true,
+        "sourceSHA256": "0c9b0403638681a6f9c246f9c2893853c810fca0a9721dce6288c3b10bd263bb"
+      }
+    ],
+    "artworkSources": [
+      {
+        "file": "westjet.webp",
+        "url": "https://raw.githubusercontent.com/kolos26/GEOFS-LiverySelector/bd05e90779060883a28b467a577077628c8b355c/liveries/boeing_b787-9/westjet.webp",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 125272,
+        "sha256": "3eb74369bd058b069e7dfa7fe2b80da30e07764f6b1de7ba82ad91577a212d9b"
+      }
+    ],
+    "credit": "IskenderWang / 787-family contributors · kolos26 / GEOFS-LiverySelector · Ivan Dmitriev",
+    "provenance": "ThirdParty/Expansion/paint_b789_na/NOTES.md"
+  },
+  {
+    "id": "a21n-leap-CSN",
+    "code": "CSN",
+    "title": "中国南方航空",
+    "english": "China Southern Airlines (B-303G)",
+    "region": "中国",
+    "aircraft": "a21n",
+    "model": "a21n-leap",
+    "texture": "ex-a21n-CSN.png",
+    "textures": [
+      "ex-a21n-CSN.png",
+      "ex-a21n-leap.png",
+      "ex-a21n-wing.png"
+    ],
+    "engineTexture": null,
+    "resolution": 4096,
+    "textureSize": [
+      4096,
+      2048
+    ],
+    "note": "LEAP-1A · 标准四门 · 参照 B-303G 重绘，标识及色带位置近似",
+    "special": false,
+    "sources": [
+      {
+        "file": "ex-a21n-CSN.png",
+        "url": "https://raw.githubusercontent.com/kolos26/GEOFS-LiverySelector/c8b037aaf12d634a7f16a71443c1b177f021587a/liveries/airbus_a321neo/CSN_Non_ACF.webp",
+        "sha256": "8c42135fea30e83921849ae15db9e709435403e3de9145f1d8845806f5881c5c",
+        "size": [
+          4096,
+          2048
+        ],
+        "bytes": 268717
+      },
+      {
+        "file": "ex-a21n-leap.png",
+        "url": "https://raw.githubusercontent.com/legoboyvdlp/A320-family/fec1ecba767c8fffd145337b27012e89c01e3ade/Models/Liveries/CFM-NEO/2k/CFM-LEAP-white.png",
+        "sha256": "25fbe58831d779f81f7deb738e28dbdb0e5feba7ecde9a2292d192cd962128a6",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 554420
+      },
+      {
+        "file": "ex-a21n-wing.png",
+        "url": "https://raw.githubusercontent.com/FGMEMBERS/A320neo/2b867a721e2bed334fdc47bfed7ae6d9e55e5004/Models/Wings/res/wings_texture.png",
+        "sha256": "f411574362373f7f898478d0a1bd4553c63b6ce4d1b29371bedbe4c2c8be7aa4",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 867019
+      }
+    ],
+    "reference": "https://commons.wikimedia.org/wiki/Category:B-303G_(aircraft)",
+    "credit": "B-20AJ"
+  },
+  {
+    "id": "a21n-pw-ANA",
+    "code": "ANA",
+    "title": "全日空",
+    "english": "All Nippon Airways (JA131A)",
+    "region": "亚洲与中东",
+    "aircraft": "a21n",
+    "model": "a21n-pw",
+    "texture": "ex-a21n-ANA.png",
+    "textures": [
+      "ex-a21n-ANA.png",
+      "ex-a20n-ANA-engine.png",
+      "ex-a21n-wing.png"
+    ],
+    "engineTexture": null,
+    "resolution": 4096,
+    "textureSize": [
+      4096,
+      2048
+    ],
+    "note": "PW1100G · 标准四门 · 参照 JA131A 重绘，标识及色带位置近似",
+    "special": false,
+    "sources": [
+      {
+        "file": "ex-a21n-ANA.png",
+        "url": "https://raw.githubusercontent.com/kolos26/GEOFS-LiverySelector/c8b037aaf12d634a7f16a71443c1b177f021587a/liveries/airbus_a321-211/ANA.webp",
+        "sha256": "f406b904aa33206c4a9923c47a783f52430793841e70a99483e83ced18cf912e",
+        "size": [
+          4096,
+          2048
+        ],
+        "bytes": 322479
+      },
+      {
+        "file": "ex-a20n-ANA-engine.png",
+        "url": "https://raw.githubusercontent.com/legoboyvdlp/A320-family-liveries/6673dc43d191163c1a4456b3bd7b00ace35f47f6/Liveries/PW-NEO/2k/ANA-engine.png",
+        "sha256": "f579c9b4436e1a70f15917ada1ecc8b91c79d087f91563763ae1acfbc27a617e",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 477173
+      },
+      {
+        "file": "ex-a21n-wing.png",
+        "url": "https://raw.githubusercontent.com/FGMEMBERS/A320neo/2b867a721e2bed334fdc47bfed7ae6d9e55e5004/Models/Wings/res/wings_texture.png",
+        "sha256": "f411574362373f7f898478d0a1bd4553c63b6ce4d1b29371bedbe4c2c8be7aa4",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 867019
+      }
+    ],
+    "reference": "https://commons.wikimedia.org/wiki/Category:JA131A_(aircraft)",
+    "credit": "CP8888"
+  },
+  {
+    "id": "a21n-leap-acf-APJ",
+    "code": "APJ",
+    "title": "乐桃航空",
+    "english": "Peach Aviation (JA901P)",
+    "region": "亚洲与中东",
+    "aircraft": "a21n",
+    "model": "a21n-leap-acf",
+    "texture": "ex-a21n-APJ.png",
+    "textures": [
+      "ex-a21n-APJ.png",
+      "ex-a20n-APJ-engine.png",
+      "ex-a21n-wing.png"
+    ],
+    "engineTexture": null,
+    "resolution": 4096,
+    "textureSize": [
+      4096,
+      2048
+    ],
+    "note": "LEAP-1A · ACF · 参照 JA901P 重绘，标识及色带位置近似",
+    "special": false,
+    "sources": [
+      {
+        "file": "ex-a21n-APJ.png",
+        "url": "https://commons.wikimedia.org/wiki/Category:JA901P_(aircraft)",
+        "sha256": "ec69638ab8c06306d9bbc8b1685938ef4c12252a4ce0aaed379479b99855639c",
+        "size": [
+          4096,
+          2048
+        ],
+        "bytes": 317619
+      },
+      {
+        "file": "ex-a20n-APJ-engine.png",
+        "url": "https://raw.githubusercontent.com/legoboyvdlp/A320-family/fec1ecba767c8fffd145337b27012e89c01e3ade/Models/Liveries/CFM-NEO/2k/CFM-LEAP-white.png",
+        "sha256": "2b96ffa81e078f2ede53d7a8130201d7ed101f1cf6c57a01af7583c99fa356e3",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 528804
+      },
+      {
+        "file": "ex-a21n-wing.png",
+        "url": "https://raw.githubusercontent.com/FGMEMBERS/A320neo/2b867a721e2bed334fdc47bfed7ae6d9e55e5004/Models/Wings/res/wings_texture.png",
+        "sha256": "f411574362373f7f898478d0a1bd4553c63b6ce4d1b29371bedbe4c2c8be7aa4",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 867019
+      }
+    ],
+    "reference": "https://commons.wikimedia.org/wiki/Category:JA901P_(aircraft)",
+    "credit": "Winglight"
+  },
+  {
+    "id": "a21n-pw-CCA",
+    "code": "CCA",
+    "title": "中国国际航空",
+    "english": "Air China (B-1067)",
+    "region": "中国",
+    "aircraft": "a21n",
+    "model": "a21n-pw",
+    "texture": "ex-a21n-CCA.png",
+    "textures": [
+      "ex-a21n-CCA.png",
+      "ex-a21n-pw.png",
+      "ex-a21n-wing.png"
+    ],
+    "engineTexture": null,
+    "resolution": 4096,
+    "textureSize": [
+      4096,
+      2048
+    ],
+    "note": "PW1100G · 标准四门 · 参照 B-1067 重绘，标识及色带位置近似",
+    "special": false,
+    "sources": [
+      {
+        "file": "ex-a21n-CCA.png",
+        "url": "https://raw.githubusercontent.com/kolos26/GEOFS-LiverySelector/c8b037aaf12d634a7f16a71443c1b177f021587a/liveries/airbus_a321neo/CCA_Non_ACF.webp",
+        "sha256": "3bb443db3d17aaef572b29fa4642794bf46694db8974c1071dd5ca9947cbed11",
+        "size": [
+          4096,
+          2048
+        ],
+        "bytes": 203622
+      },
+      {
+        "file": "ex-a21n-pw.png",
+        "url": "https://raw.githubusercontent.com/legoboyvdlp/A320-family-liveries/6673dc43d191163c1a4456b3bd7b00ace35f47f6/Liveries/PW-NEO/2k/ANA-engine.png",
+        "sha256": "f579c9b4436e1a70f15917ada1ecc8b91c79d087f91563763ae1acfbc27a617e",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 477173
+      },
+      {
+        "file": "ex-a21n-wing.png",
+        "url": "https://raw.githubusercontent.com/FGMEMBERS/A320neo/2b867a721e2bed334fdc47bfed7ae6d9e55e5004/Models/Wings/res/wings_texture.png",
+        "sha256": "f411574362373f7f898478d0a1bd4553c63b6ce4d1b29371bedbe4c2c8be7aa4",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 867019
+      }
+    ],
+    "reference": "https://commons.wikimedia.org/wiki/Category:B-1067_(aircraft)",
+    "credit": "B-20AJ"
+  },
+  {
+    "id": "a21n-leap-acf-JST",
+    "code": "JST",
+    "title": "捷星航空",
+    "english": "Jetstar Airways (VH-OFE)",
+    "region": "大洋洲",
+    "aircraft": "a21n",
+    "model": "a21n-leap-acf",
+    "texture": "ex-a21n-JST.png",
+    "textures": [
+      "ex-a21n-JST.png",
+      "ex-a21n-leap.png",
+      "ex-a21n-wing.png"
+    ],
+    "engineTexture": null,
+    "resolution": 4096,
+    "textureSize": [
+      4096,
+      2048
+    ],
+    "note": "LEAP-1A · ACF · 参照 VH-OFE 重绘，标识及色带位置近似",
+    "special": false,
+    "sources": [
+      {
+        "file": "ex-a21n-JST.png",
+        "url": "https://commons.wikimedia.org/wiki/Category:VH-OFE_(aircraft)",
+        "sha256": "523296c9245a4c849e826cdd6fff2bdbec35031beac3880278ef0ddb6fd3a13e",
+        "size": [
+          4096,
+          2048
+        ],
+        "bytes": 358369
+      },
+      {
+        "file": "ex-a21n-leap.png",
+        "url": "https://raw.githubusercontent.com/legoboyvdlp/A320-family/fec1ecba767c8fffd145337b27012e89c01e3ade/Models/Liveries/CFM-NEO/2k/CFM-LEAP-white.png",
+        "sha256": "25fbe58831d779f81f7deb738e28dbdb0e5feba7ecde9a2292d192cd962128a6",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 554420
+      },
+      {
+        "file": "ex-a21n-wing.png",
+        "url": "https://raw.githubusercontent.com/FGMEMBERS/A320neo/2b867a721e2bed334fdc47bfed7ae6d9e55e5004/Models/Wings/res/wings_texture.png",
+        "sha256": "f411574362373f7f898478d0a1bd4553c63b6ce4d1b29371bedbe4c2c8be7aa4",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 867019
+      }
+    ],
+    "reference": "https://commons.wikimedia.org/wiki/Category:VH-OFE_(aircraft)",
+    "credit": "Winglight"
+  },
+  {
+    "id": "a20n-pw-ANA",
+    "code": "ANA",
+    "title": "全日空",
+    "english": "All Nippon Airways (JA212A)",
+    "region": "亚洲与中东",
+    "aircraft": "a20n",
+    "model": "a20n-pw",
+    "texture": "airbus-ANA.png",
+    "textures": [
+      "airbus-ANA.png",
+      "ex-a20n-ANA-engine.png",
+      "ex-a20n-Static-Elements.png"
+    ],
+    "engineTexture": null,
+    "resolution": 4096,
+    "textureSize": [
+      4096,
+      4096
+    ],
+    "note": "PW1127G · 4K 原生机身与 2K 专用发动机贴图",
+    "credit": "Semir Gebran (semir), FlightGear A320-family contributors",
+    "special": false,
+    "sources": [
+      {
+        "file": "airbus-ANA.png",
+        "url": "https://raw.githubusercontent.com/legoboyvdlp/A320-family-liveries/6673dc43d191163c1a4456b3bd7b00ace35f47f6/Liveries/PW-NEO/4k/ANA-fuselage.png",
+        "sha256": "4e1185f4bbb379c6acb52e7b29e02281beedefec5555fb9df35d559fb67bd433",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 1753872,
+        "sourceFile": "airbus-ANA.png",
+        "sourceSHA256": "4e1185f4bbb379c6acb52e7b29e02281beedefec5555fb9df35d559fb67bd433",
+        "inputSHA256": "4e1185f4bbb379c6acb52e7b29e02281beedefec5555fb9df35d559fb67bd433",
+        "license": "GPL-2.0-only"
+      },
+      {
+        "file": "ex-a20n-ANA-engine.png",
+        "url": "https://raw.githubusercontent.com/legoboyvdlp/A320-family-liveries/6673dc43d191163c1a4456b3bd7b00ace35f47f6/Liveries/PW-NEO/2k/ANA-engine.png",
+        "sha256": "f579c9b4436e1a70f15917ada1ecc8b91c79d087f91563763ae1acfbc27a617e",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 477173,
+        "sourceFile": "ANA-engine.png",
+        "sourceSHA256": "f579c9b4436e1a70f15917ada1ecc8b91c79d087f91563763ae1acfbc27a617e",
+        "inputSHA256": "f579c9b4436e1a70f15917ada1ecc8b91c79d087f91563763ae1acfbc27a617e",
+        "license": "GPL-2.0-only"
+      },
+      {
+        "file": "ex-a20n-Static-Elements.png",
+        "url": "https://raw.githubusercontent.com/legoboyvdlp/A320-family/fec1ecba767c8fffd145337b27012e89c01e3ade/Models/Fuselage/res/Static-Elements.png",
+        "sha256": "8685bfe5fd628f3ca3bc2b949b4f0e2d6ac8eff480c685ae84728e935ecaefc9",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 1033775,
+        "sourceFile": "Static-Elements.png",
+        "sourceSHA256": "8685bfe5fd628f3ca3bc2b949b4f0e2d6ac8eff480c685ae84728e935ecaefc9",
+        "inputSHA256": "8685bfe5fd628f3ca3bc2b949b4f0e2d6ac8eff480c685ae84728e935ecaefc9",
+        "license": "GPL-2.0-only"
+      }
+    ]
+  },
+  {
+    "id": "a20n-leap-APJ",
+    "code": "APJ",
+    "title": "乐桃航空",
+    "english": "Peach Aviation (JA201P)",
+    "region": "亚洲与中东",
+    "aircraft": "a20n",
+    "model": "a20n-leap",
+    "texture": "ex-a20n-APJ.png",
+    "textures": [
+      "ex-a20n-APJ.png",
+      "ex-a20n-APJ-engine.png",
+      "ex-a20n-Static-Elements.png"
+    ],
+    "engineTexture": null,
+    "resolution": 4096,
+    "textureSize": [
+      4096,
+      4096
+    ],
+    "note": "LEAP-1A · 参照 JA201P 两侧实机照片重绘，标志与色带位置近似",
+    "credit": "Winglight repaint, FlightGear A320-family paintkit contributors",
+    "special": false,
+    "sources": [
+      {
+        "file": "ex-a20n-APJ.png",
+        "url": "https://raw.githubusercontent.com/legoboyvdlp/A320-family-liveries/6673dc43d191163c1a4456b3bd7b00ace35f47f6/PAINTKIT/A320-Family-Fuselage-Paintkit-v21b4K.zip",
+        "sha256": "ecfba540aeec30d70019ec54722b83a1eb6b20e57116f7ea4b5dfa821c08e3d0",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 1521115,
+        "sourceFile": "paintkit.png",
+        "sourceSHA256": "04e51d568dbe313facb2e27c7e3b6b1e92b1bb679c92de0f4d4213ecd8e0e312",
+        "inputSHA256": "87b4eacd4e4b40e90c796bb256727d724609c848c0838ea53dd39ee0866f82dd",
+        "license": "GPL-2.0-only"
+      },
+      {
+        "file": "ex-a20n-APJ-engine.png",
+        "url": "https://raw.githubusercontent.com/legoboyvdlp/A320-family/fec1ecba767c8fffd145337b27012e89c01e3ade/Models/Liveries/CFM-NEO/2k/CFM-LEAP-white.png",
+        "sha256": "2b96ffa81e078f2ede53d7a8130201d7ed101f1cf6c57a01af7583c99fa356e3",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 528804,
+        "sourceFile": "CFM-LEAP-white.png",
+        "sourceSHA256": "25fbe58831d779f81f7deb738e28dbdb0e5feba7ecde9a2292d192cd962128a6",
+        "inputSHA256": "25fbe58831d779f81f7deb738e28dbdb0e5feba7ecde9a2292d192cd962128a6",
+        "license": "GPL-2.0-only"
+      },
+      {
+        "file": "ex-a20n-Static-Elements.png",
+        "url": "https://raw.githubusercontent.com/legoboyvdlp/A320-family/fec1ecba767c8fffd145337b27012e89c01e3ade/Models/Fuselage/res/Static-Elements.png",
+        "sha256": "8685bfe5fd628f3ca3bc2b949b4f0e2d6ac8eff480c685ae84728e935ecaefc9",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 1033775,
+        "sourceFile": "Static-Elements.png",
+        "sourceSHA256": "8685bfe5fd628f3ca3bc2b949b4f0e2d6ac8eff480c685ae84728e935ecaefc9",
+        "inputSHA256": "8685bfe5fd628f3ca3bc2b949b4f0e2d6ac8eff480c685ae84728e935ecaefc9",
+        "license": "GPL-2.0-only"
+      }
+    ]
+  },
+  {
+    "id": "a321-cfm-CCA",
+    "code": "CCA",
+    "title": "中国国际航空",
+    "english": "Air China (B-6327)",
+    "region": "中国",
+    "aircraft": "a321",
+    "model": "a321-cfm",
+    "texture": "ex-a321-CCA.png",
+    "textures": [
+      "ex-a321-CCA.png",
+      "ex-a321-cfm56.png"
+    ],
+    "engineTexture": null,
+    "resolution": 4096,
+    "textureSize": [
+      4096,
+      4096
+    ],
+    "special": false,
+    "sources": [
+      {
+        "file": "ex-a321-CCA.png",
+        "url": "https://raw.githubusercontent.com/FGMEMBERS/A320-family/00038142d3443d7f4aec9410520df608e8ae7ba8/Paintkit/a321.paintkit.xcf",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 3004070,
+        "sha256": "15b3fcae55baefa53d3f39b22915de40bcfb417605b96584b2d7f3db776a75c1",
+        "derived": true,
+        "recipe": "scripts/expansion/paint_a321ceo.py",
+        "upstream": "ThirdParty/Expansion/paint_a321ceo/sources.json",
+        "inputs": [
+          "a321.paintkit.xcf",
+          "airbus-CCA.png"
+        ]
+      },
+      {
+        "file": "ex-a321-cfm56.png",
+        "url": "https://raw.githubusercontent.com/legoboyvdlp/A320-family/fec1ecba767c8fffd145337b27012e89c01e3ade/Models/Fuselage/res/engine-CFM56.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 477526,
+        "sha256": "bb0ab4429993b90409b5e7fecf4bfd92cceca3a0a80c5c891e4842ec62c0d7b3"
+      }
+    ],
+    "credit": "FGMEMBERS/A320-family, legoboyvdlp/A320-family, legoboyvdlp/A320-family-liveries",
+    "note": "CFM56-5B · 翼尖围栏 · 参考 B-6327 重绘，舷窗与细节近似"
+  },
+  {
+    "id": "a321-cfm-sl-CSN",
+    "code": "CSN",
+    "title": "中国南方航空",
+    "english": "China Southern Airlines (B-8638)",
+    "region": "中国",
+    "aircraft": "a321",
+    "model": "a321-cfm-sl",
+    "texture": "ex-a321-CSN.png",
+    "textures": [
+      "ex-a321-CSN.png",
+      "ex-a321-cfm56.png"
+    ],
+    "engineTexture": null,
+    "resolution": 4096,
+    "textureSize": [
+      4096,
+      4096
+    ],
+    "special": false,
+    "sources": [
+      {
+        "file": "ex-a321-CSN.png",
+        "url": "https://raw.githubusercontent.com/FGMEMBERS/A320-family/00038142d3443d7f4aec9410520df608e8ae7ba8/Paintkit/a321.paintkit.xcf",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 2815258,
+        "sha256": "3982e2511b9054118114a5742c139c78bd4cdc3a93e090c635dd2b6b9a6346fb",
+        "derived": true,
+        "recipe": "scripts/expansion/paint_a321ceo.py",
+        "upstream": "ThirdParty/Expansion/paint_a321ceo/sources.json",
+        "inputs": [
+          "a321.paintkit.xcf",
+          "extra-af350f85175fd4.png",
+          "330-919ae4a7a74b14.png"
+        ]
+      },
+      {
+        "file": "ex-a321-cfm56.png",
+        "url": "https://raw.githubusercontent.com/legoboyvdlp/A320-family/fec1ecba767c8fffd145337b27012e89c01e3ade/Models/Fuselage/res/engine-CFM56.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 477526,
+        "sha256": "bb0ab4429993b90409b5e7fecf4bfd92cceca3a0a80c5c891e4842ec62c0d7b3"
+      }
+    ],
+    "credit": "FGMEMBERS/A320-family, legoboyvdlp/A320-family, sriemmanuel787/FG-Liveries, JMaverick16/Airbus_A330",
+    "note": "CFM56-5B · 鲨鳍小翼 · 参考 B-8638 重绘，舷窗与细节近似"
+  },
+  {
+    "id": "e190-cf34-JTA",
+    "code": "JTA",
+    "title": "日本越洋航空",
+    "english": "Japan Transocean Air (concept)",
+    "region": "亚洲与中东",
+    "aircraft": "e190",
+    "model": "e190-cf34",
+    "texture": "ex-e190-JTA-body.png",
+    "textures": [
+      "ex-e190-JTA-body.png",
+      "ex-e190-JTA-fin.png",
+      "ex-e190-JTA-cf34.png",
+      "ex-e190-JTA-tip.png",
+      "ex-e190-wing.png",
+      "ex-e190-JTA-roundel.png"
+    ],
+    "engineTexture": null,
+    "resolution": 8192,
+    "textureSize": [
+      8192,
+      2048
+    ],
+    "note": "CF34-10E · 参照日本越洋航空 737-800 绘制的 E190 概念涂装。日本运营 E190 的是 J-AIR。",
+    "fictional": true,
+    "special": false,
+    "sources": [
+      {
+        "file": "ex-e190-JTA-body.png",
+        "url": "https://raw.githubusercontent.com/YV3399/737-800YV/9d967d89dd2ee0ae1bf01d00c49839a574aa9da5/Models/Liveries-800/JTA.png",
+        "sha256": "8cb18bcff49ed939dc775dbba5cf09a174b553c74e0959ae068791e712fc1372",
+        "size": [
+          8192,
+          2048
+        ],
+        "bytes": 397467,
+        "adapted": true
+      },
+      {
+        "file": "ex-e190-JTA-fin.png",
+        "url": "https://raw.githubusercontent.com/sriemmanuel787/FG-Liveries/eae9eaf1d079afd4a558ad115209d25cf9346205/A350/JAL.png",
+        "sha256": "352d394f49c23c94b373bfe0f5bab41815c54e92a3b03c4250eb3e938162319d",
+        "size": [
+          2048,
+          4096
+        ],
+        "bytes": 217972,
+        "adapted": true
+      },
+      {
+        "file": "ex-e190-JTA-cf34.png",
+        "url": "https://raw.githubusercontent.com/YV3399/E-jet-family-YV/1338d8f4a3cb884171f7136488e069e219d06611/Models/blank.png",
+        "sha256": "64dba293861a162aa812fa17ed3603539f8263f4e0308db3144b5bfbf201036c",
+        "size": [
+          2048,
+          1024
+        ],
+        "bytes": 79713,
+        "adapted": true
+      },
+      {
+        "file": "ex-e190-JTA-tip.png",
+        "url": "https://jta-okinawa.com/aircraft_information/",
+        "sha256": "c9a415b5ed716d23b7d08898509f48a3992f8ca2d9ae05aa660e9a624ad3a6be",
+        "size": [
+          512,
+          512
+        ],
+        "bytes": 1879,
+        "adapted": true
+      },
+      {
+        "file": "ex-e190-wing.png",
+        "url": "https://raw.githubusercontent.com/YV3399/E-jet-family-YV/1338d8f4a3cb884171f7136488e069e219d06611/Models/wing.png",
+        "sha256": "de22d20bec3526d2235a2f8d71ff03d598cf5820cf740835be3d2f5033fd8834",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 601634,
+        "adapted": false
+      },
+      {
+        "file": "ex-e190-JTA-roundel.png",
+        "url": "https://raw.githubusercontent.com/YV3399/E-jet-family-YV/1338d8f4a3cb884171f7136488e069e219d06611/Models/wing.png",
+        "sha256": "de0673c65f83af9e5b668ea6bcf9d8ccc296a4e0b68947684c1c421db363905e",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 545658,
+        "adapted": true
+      }
+    ],
+    "credit": "Winglight concept repaint · YV3399/E-jet-family-YV, YV3399/737-800YV, sriemmanuel787/FG-Liveries"
+  },
+  {
+    "id": "a332-rr-ALK",
+    "code": "ALK",
+    "aircraft": "a332",
+    "model": "a332-rr",
+    "title": "斯里兰卡航空",
+    "english": "SriLankan Airlines (4R-ALC)",
+    "region": "亚洲与中东",
+    "texture": "ex-a332-alk.png",
+    "textures": [
+      "ex-a332-alk.png",
+      "330-27cbd9d48bbc3a.png",
+      "330-9054b36adccbe1.png",
+      "330-93b8ff91ca6450.png",
+      "330-b15e5e3fc4612e.png",
+      "330-88d4d01ea9a85a.png",
+      "330-c72357426a2624.png"
+    ],
+    "engineTexture": null,
+    "resolution": 2048,
+    "textureSize": [
+      2048,
+      1024
+    ],
+    "note": "Trent 700 · 参考 4R-ALC 历史涂装重绘，局部标记近似",
+    "special": false,
+    "fictional": false,
+    "sources": [
+      {
+        "file": "ex-a332-alk.png",
+        "sha256": "1af9ad80019a74cf9d5691c4b68bade82188d560aa0b9ef31c80ff8cb37ca497",
+        "size": [
+          2048,
+          1024
+        ],
+        "bytes": 455301,
+        "recipe": "scripts/expansion/paint_a332_alk.py",
+        "inputs": [
+          {
+            "url": "https://raw.githubusercontent.com/JMaverick16/Airbus_A330/f016c7c0ad8c6c48b7d9eed7ed7dde49dc69059d/Models/243_blank.png",
+            "sha256": "728e55833c72d959a2b00adfd734ac7ad057dc65c6c0275dbf71fee997a8ef5a"
+          },
+          {
+            "file": "330-10c681eb6b1eb3.png",
+            "url": "https://raw.githubusercontent.com/JMaverick16/Airbus_A330/f016c7c0ad8c6c48b7d9eed7ed7dde49dc69059d/Models/Liveries/A333RR/ALK.png",
+            "sha256": "41656db9f45257847c967f2e2dd43ac3d5fc52b743f87b7ac7b06643a2cebcc6",
+            "size": [
+              2048,
+              1024
+            ],
+            "bytes": 427691
+          }
+        ]
+      },
+      {
+        "file": "330-27cbd9d48bbc3a.png",
+        "url": "https://raw.githubusercontent.com/JMaverick16/Airbus_A330/f016c7c0ad8c6c48b7d9eed7ed7dde49dc69059d/Models/pw_extra.png",
+        "sha256": "4174fcb46a6e796138183f0feb9537a8f2ae80e4a738e43ecac3269626fc87e5",
+        "size": [
+          1024,
+          256
+        ],
+        "bytes": 128374
+      },
+      {
+        "file": "330-9054b36adccbe1.png",
+        "url": "https://raw.githubusercontent.com/JMaverick16/Airbus_A330/f016c7c0ad8c6c48b7d9eed7ed7dde49dc69059d/Models/wings_main.png",
+        "sha256": "b39729ec93f92a1ee56099029876314c1ccf935a30e44ccd3404993268cc124c",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 327839
+      },
+      {
+        "file": "330-93b8ff91ca6450.png",
+        "url": "https://raw.githubusercontent.com/JMaverick16/Airbus_A330/f016c7c0ad8c6c48b7d9eed7ed7dde49dc69059d/Models/wings_tail.png",
+        "sha256": "7acd72ffa1c4678f197c098a0523a55962b95ca37a9eecf76b3fedb754fd0b0a",
+        "size": [
+          512,
+          512
+        ],
+        "bytes": 42950
+      },
+      {
+        "file": "330-b15e5e3fc4612e.png",
+        "url": "https://raw.githubusercontent.com/JMaverick16/Airbus_A330/f016c7c0ad8c6c48b7d9eed7ed7dde49dc69059d/Models/rr_fan.png",
+        "sha256": "3722e00885f13ae688e43a6912fe2435594b910b2437fd6cf10d5f4d44ac4c47",
+        "size": [
+          512,
+          512
+        ],
+        "bytes": 315566
+      },
+      {
+        "file": "330-88d4d01ea9a85a.png",
+        "url": "https://raw.githubusercontent.com/JMaverick16/Airbus_A330/f016c7c0ad8c6c48b7d9eed7ed7dde49dc69059d/Models/pw_inside.png",
+        "sha256": "fd621732bd8d28fa99c8b3c634cf71ac43b05cede956e966e32f4f5d9a2843be",
+        "size": [
+          512,
+          256
+        ],
+        "bytes": 167647
+      },
+      {
+        "file": "330-c72357426a2624.png",
+        "url": "https://raw.githubusercontent.com/JMaverick16/Airbus_A330/f016c7c0ad8c6c48b7d9eed7ed7dde49dc69059d/Models/ge_extra.png",
+        "sha256": "be4934213d6d81822572edc06feb44c5ed01795c015d1d36160b0aa528469404",
+        "size": [
+          1024,
+          256
+        ],
+        "bytes": 85367
+      }
+    ],
+    "credit": "JMaverick16/Airbus_A330 contributors, GPL v2. Winglight repaint."
   }
 ]
