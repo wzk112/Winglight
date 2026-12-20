@@ -18,7 +18,7 @@ Native macOS aircraft visualizer with 18 aircraft types and 350 liveries. The 1.
 此版本使用 Apple Development 签名，**未做 Developer ID 公证**；macOS
 可能要求在「系统设置 → 隐私与安全性」确认允许打开。也可按下文从源码构建。
 
-本次新增 9 种机型和 41 个组合，覆盖 24 家航司。可按航司检索机型，切换对应发动机、翼尖或舱门布局。机型和航司详见 [本次新增清单与参考资料](docs/EXPANSION_FLEETS.md) 和 [完整涂装表](LIVERY_CATALOG.csv)。日本越洋航空 E190 为概念涂装。
+本次新增 9 种机型和 41 个组合，覆盖 24 家航司。可按航司检索机型，切换对应发动机、翼尖或舱门布局。可查看 [130 家航司与 18 款机型对照表](docs/AIRLINES.md)、[新增组合与实机依据](docs/EXPANSION_FLEETS.md) 和 [逐款涂装表](LIVERY_CATALOG.csv)。日本越洋航空 E190 为概念涂装。
 
 ### [独立模型包与导入说明](docs/GLB.md)
 
