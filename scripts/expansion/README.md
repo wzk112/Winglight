@@ -1,5 +1,17 @@
 # Winglight 1.7.0 扩展模型
 
+在 1.8.0 源码及资源就绪后，以下命令可重建 767-300ER、五款日系涂装和对应 GLB。星悦标志的栅格化使用 librsvg 的 `rsvg-convert`。
+
+```sh
+.venv/bin/python scripts/expansion/b763.py
+.venv/bin/python scripts/expansion/paint_japan.py --install
+.venv/bin/python scripts/expansion/airlines.py
+.venv/bin/python scripts/expansion/export_glb.py --catalog .build/japan/rows.json \
+  --output outputs/Japan-Fleet/GLB
+```
+
+## 1.7.0 的首批扩展
+
 从 v1.7.0 完整源码的根目录运行以下命令。配套资源包已包含 14 套新增装配和 41 款涂装所需的网格、遮挡数据及贴图。只需导出 GLB 时可跳过重建。
 
 ## 准备资源

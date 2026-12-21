@@ -201,6 +201,9 @@ def geometry(mesh_path, meta):
         raise ValueError(f"Envelope mismatch {mesh_path.name}: {dimensions}")
     parts = tris[:, 0, 15].astype(np.int32)
     slots = tris[:, 0, 14].astype(np.int32)
+    if meta['aircraft'] == 'airbus':
+        # The legacy A320 binds skin and nacelles as two separate materials.
+        slots = np.select([slots == 1, slots == 2], [10, 11], default=0)
     if ((slots != 0) & ((slots < 10) | (slots >= 26))).any():
         raise ValueError('Only atlas assemblies are supported: ' + str(mesh_path))
     slots[np.isin(parts, [5, 7, 8, 9, 12, 13])] = 0

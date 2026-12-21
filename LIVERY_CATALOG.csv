@@ -349,3 +349,8 @@ a321,a321-cfm-CCA,中国国际航空,Air China (B-6327),False,4096,4096,a321-cfm
 a321,a321-cfm-sl-CSN,中国南方航空,China Southern Airlines (B-8638),False,4096,4096,a321-cfm-sl,CFM56-5B · 鲨鳍小翼 · 参考 B-8638 重绘，舷窗与细节近似
 e190,e190-cf34-JTA,日本越洋航空,Japan Transocean Air (concept),False,8192,2048,e190-cf34,CF34-10E · 参照日本越洋航空 737-800 绘制的 E190 概念涂装。日本运营 E190 的是 J-AIR。
 a332,a332-rr-ALK,斯里兰卡航空,SriLankan Airlines (4R-ALC),False,2048,1024,a332-rr,Trent 700 · 参考 4R-ALC 历史涂装重绘，局部标记近似
+b788,b788-genx-JAL,日本航空,Japan Airlines (JA846J),False,8192,8192,b788-genx,GEnx-1B · 现行鹤丸涂装 · 原生 UV 重绘
+b789,b789-genx-JAL,日本航空,Japan Airlines (JA862J),False,8192,8192,b789-genx,GEnx-1B · 现行鹤丸涂装 · 原生 UV 重绘
+b763,b763-cf6-JAL,日本航空,Japan Airlines (JA622J),False,2048,2048,b763-cf6,CF6-80C2 · 标准翼尖 · 现行鹤丸涂装
+b763,b763-cf6-ANA,全日空,All Nippon Airways,False,2048,2048,b763-cf6,CF6-80C2 · 标准翼尖 · ANA 蓝色横带涂装
+airbus,airbus-SFJ,星悦航空,StarFlyer (JA07MC),False,4096,4096,airbus,A320-214 · CFM56-5B4/3 · 左黑右白垂尾 · 原生 UV 重绘

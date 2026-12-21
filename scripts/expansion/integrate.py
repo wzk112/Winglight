@@ -148,10 +148,11 @@ def main():
     source.add_argument("--catalog",type=Path,help="Read an already consolidated expansion.json")
     args = p.parse_args()
     base = [r for r in load(CAT) if pair(r) not in PAIRS]
-    require(len(base) == 309, "Unexpected base livery count, refusing to overwrite")
+    original_count = sum(r.get("provenance") != "ThirdParty/Expansion/japan/NOTES.md" for r in base)
+    require(original_count == 309, "Unexpected base livery count, refusing to overwrite")
     original = {r.get("model",r["aircraft"]) for r in base}
     core = [r for r in load(CORE) if r["id"] in original]
-    require(len(core) == len(original) == 17, "Original assemblies incomplete")
+    require(len(core) == len(original), "Existing assemblies incomplete")
     if args.from_runtime or args.catalog:
         rows = [r for r in load(CAT) if pair(r) in PAIRS] if args.from_runtime else load(args.catalog)
         staged = {pair(r): r for r in rows}

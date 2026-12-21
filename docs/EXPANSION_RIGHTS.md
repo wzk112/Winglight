@@ -26,9 +26,12 @@
 | 737 MAX 8 | [naviat-dev/737-family](https://github.com/naviat-dev/737-family/tree/d9e099249d29d3e5e67a3290bb7b817c7fc8de3d) · 原始三维模型署名 omri_ha_muglob，其他贡献者见 README | 仓库 LICENSE，GPL v2，另见下方待核实事项 |
 | 747-400 | [FGMEMBERS/747-400](https://github.com/FGMEMBERS/747-400/tree/887ff4746c373e7167e664457200165fb6dfaa22) · Gijs de Rooy 等 | COPYING，GPL v2 |
 | 747-8i | [FirstOfficerDelta/747-8i](https://github.com/FirstOfficerDelta/747-8i/tree/008f79086c5c8cbf84cd5ee18ad65f532c63c054) · Gijs de Rooy、Grupo FGBr、John Williams、LincolnWorks 等，国航涂装署名 E-Savageair | README 与 LICENSE，GPL v2 |
+| 767-300ER | [FGMEMBERS/767-300](https://github.com/FGMEMBERS/767-300/tree/2afcefc662fa815fd3a369d23433dddd337e646c) · Liam Gathercole、Isaías V. Prestes、John Williams 等 | LICENCE，GPL v3 |
 | 777-300ER | [franck-vmd/Boeing-777-Flightgear](https://github.com/franck-vmd/Boeing-777-Flightgear/tree/821f2d9cf77cf3953c1b28df46a32740c77c73d4) · franck-vmd 和 FlightGear 777 贡献者 | GPL v2 |
 | 787-9、787-10 | [IskenderWang/787-family](https://github.com/IskenderWang/787-family/tree/02626b5b659d89b9399943ee167bbb0b46f0c871) · IskenderWang、Marsdolphin、Pilot2938、Nicolás Castellán、Naviat 等 | GPL v2 |
 | E190 | [YV3399/E-jet-family-YV](https://github.com/YV3399/E-jet-family-YV/tree/1338d8f4a3cb884171f7136488e069e219d06611) · Narendran Muraleedharan、Gabriel Hernandez、D-ECHO、Tobias Dammers、Semir Gebran、Stefan Frank 等 | COPYING.md 对外部模型适用 GPL v2 或更高版本 |
+
+日系机队的新增来源与改动详见 [五款涂装](../ThirdParty/Expansion/japan/NOTES.md) 和 [767-300ER](../ThirdParty/Expansion/b763/NOTES.md)。
 
 **跨机型改动。** Winglight 在 2026 年 12 月对所选机体进行了装配、尺寸校准、外观与贴图适配、材质划分和格式转换。A321-200 与 A321neo 使用 legoboyvdlp/A320-family 的发动机，国航 747-400 的 PW4000 部件取自 A330 项目，747-8i 的风扇使用 787 项目的部件。部分涂装元素还取自 [A320-family-liveries](https://github.com/legoboyvdlp/A320-family-liveries/blob/6673dc43d191163c1a4456b3bd7b00ace35f47f6/README.md#L18)、[sriemmanuel787 / Naviat 的 FG-Liveries](https://github.com/naviat-dev/FG-Liveries/tree/eae9eaf1d079afd4a558ad115209d25cf9346205) 和 [YV3399/737-800YV](https://github.com/YV3399/737-800YV/tree/9d967d89dd2ee0ae1bf01d00c49839a574aa9da5)。这些项目提供 GPL v2 条款。逐款适配及原始署名以源文件和对应记录为准。
 

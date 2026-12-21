@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "version": "1.7.0",
-  "url": "https://github.com/wzk112/Winglight/releases/download/v1.7.0/Winglight-1.7.0-assets.tar.gz",
+  "version": "1.8.0",
+  "url": "https://github.com/wzk112/Winglight/releases/download/v1.8.0/Winglight-1.8.0-assets.tar.gz",
   "archive": {
-    "name": "Winglight-1.7.0-assets.tar.gz",
-    "bytes": 1392594832,
-    "sha256": "aab3cf046575c88dec3c049ba68aa29349567f449aa74635805024017a0b4ee3"
+    "name": "Winglight-1.8.0-assets.tar.gz",
+    "bytes": 1409709956,
+    "sha256": "64e00784ddc21293341559907a74910f070029758ee4dc22b9dd28fe18a43fc8"
   },
   "files": [
     {
@@ -1539,6 +1539,11 @@
       "sha256": "ff52adc379a5a091dca4bef08f41bbc0f323284efb595f96f610377cf384f767"
     },
     {
+      "path": "Sources/Winglight/Resources/Liveries/airbus-SFJ.png",
+      "bytes": 1197835,
+      "sha256": "8be17e25feac2d635434c184219058329eac25bb1196128db5b7f85d368ec486"
+    },
+    {
       "path": "Sources/Winglight/Resources/Liveries/airbus-SKU.png",
       "bytes": 2107089,
       "sha256": "f14b7f1a289a6e99d95f1b140592e28c941cee7ae9b402478dc9e72984114fda"
@@ -1984,6 +1989,11 @@
       "sha256": "aa94d0fec24538fd7d837b90c57d67efa0a1dda39e067112558ecd7bad2b515e"
     },
     {
+      "path": "Sources/Winglight/Resources/Liveries/engine-SFJ.png",
+      "bytes": 492072,
+      "sha256": "de91c1c3530f75d1ef9dba10d013ad73b7b476cc10a412fec037b26c18a07de3"
+    },
+    {
       "path": "Sources/Winglight/Resources/Liveries/engine-SWR.png",
       "bytes": 495833,
       "sha256": "aa416852b556c283d58f06f1abdbfeba79d7b7533f46f5f2c849f2345ed50640"
@@ -2224,6 +2234,21 @@
       "sha256": "296841a86612201b001e1bf45d4aa587bc32be7944763456da74e7c01a4c92f8"
     },
     {
+      "path": "Sources/Winglight/Resources/Liveries/ex-b763-ANA.png",
+      "bytes": 1482288,
+      "sha256": "e4fcfa53628c1b11dc88be63eae6d8422806f4097e464de6fed5926e2d663777"
+    },
+    {
+      "path": "Sources/Winglight/Resources/Liveries/ex-b763-JAL.png",
+      "bytes": 741364,
+      "sha256": "5b5fab31484c33d36deae44ff0aec47977eeb889131e36ed512f0e233fd87f1c"
+    },
+    {
+      "path": "Sources/Winglight/Resources/Liveries/ex-b763-wings.png",
+      "bytes": 3135880,
+      "sha256": "d16bc45436373f55f21af540105fec68f09d5730352efcfa29e17939d24dcd78"
+    },
+    {
       "path": "Sources/Winglight/Resources/Liveries/ex-b77w-ANA-10.png",
       "bytes": 2126369,
       "sha256": "e81afc71f9f03d5302867b22ced31c99b83a1fd847fab1fb2e9fa76a0506aff7"
@@ -2409,6 +2434,11 @@
       "sha256": "76e2d426ac972f83324e606e6ac093faad63003885eb5654ef7766c5a3c09a8c"
     },
     {
+      "path": "Sources/Winglight/Resources/Liveries/ex-b788-JAL.png",
+      "bytes": 3000043,
+      "sha256": "3879df2465201bb464bb236f1c6b1bbb3be9c7ef977e4f60327c6fd4d05902bb"
+    },
+    {
       "path": "Sources/Winglight/Resources/Liveries/ex-b789-AAL.png",
       "bytes": 3304373,
       "sha256": "432eb9b612251dba022b3f8528d864aba6d689aa8d621cb90d7bd57b7fb07d24"
@@ -2432,6 +2462,11 @@
       "path": "Sources/Winglight/Resources/Liveries/ex-b789-CSN.png",
       "bytes": 3805456,
       "sha256": "73977e9f62d583f541ed493d18de6ec20dd8bcd8b1b87be3ef89d42be6359283"
+    },
+    {
+      "path": "Sources/Winglight/Resources/Liveries/ex-b789-JAL.png",
+      "bytes": 2945101,
+      "sha256": "37a594a3f51c3983486478c628a8b1c279cd19da4fd79fb04f9751e7bfbc38f0"
     },
     {
       "path": "Sources/Winglight/Resources/Liveries/ex-b789-QFA.png",
@@ -3029,6 +3064,16 @@
       "sha256": "c16dc04cd97a02917b4dcb50ef99646f9801926cd4c4ebeb3972e8361a1fe507"
     },
     {
+      "path": "Sources/Winglight/Resources/Models/b763-cf6.bvh",
+      "bytes": 5528636,
+      "sha256": "21a312098144a268ff4b3931dabe8a96de74b1c115e210af989f407b40dd1981"
+    },
+    {
+      "path": "Sources/Winglight/Resources/Models/b763-cf6.mesh",
+      "bytes": 22495680,
+      "sha256": "3e958ccadfce3df934cf65432bf03afb2fc39f1855ad67dc8355707a5b680117"
+    },
+    {
       "path": "Sources/Winglight/Resources/Models/b77w-ge90.bvh",
       "bytes": 26954584,
       "sha256": "2e50ed01f2427b13e42ad18e4506d6ae106c3e3a7946b5d364978e6d4ed68268"
@@ -3491,6 +3536,36 @@
       "sha256": "8c7a4ddac5e87d9074d38a90ff4cebb4db250ea132c88a30161aa20f11e9be49"
     },
     {
+      "path": "ThirdParty/Expansion/b763/LICENCE",
+      "bytes": 55340,
+      "sha256": "46d1316cfd45dd703ecfaf5be8f998c29fc94185719d76b7fd439389cdcbd34f"
+    },
+    {
+      "path": "ThirdParty/Expansion/b763/Models/767-300.xml",
+      "bytes": 42588,
+      "sha256": "553106e45c2b22e4d178593cf5195ad3511c9fd8debac4f17a01181cd21ffb89"
+    },
+    {
+      "path": "ThirdParty/Expansion/b763/Models/Liveries/ANA.xml",
+      "bytes": 233,
+      "sha256": "f45cb61b9aa371952812b16258af2cdc9f52d498d72290361883f3c6f1b17b2d"
+    },
+    {
+      "path": "ThirdParty/Expansion/b763/NOTES.md",
+      "bytes": 1064,
+      "sha256": "fad9bde2239719e6be1d4908ad5cecb6963e8de5b93c7b0f2a0d649f1dbb153b"
+    },
+    {
+      "path": "ThirdParty/Expansion/b763/README",
+      "bytes": 3422,
+      "sha256": "aa503a6eb2e3be1f7d3141447447c5fe25c5c9a5df3f7ed05a730fc5d7ea6d14"
+    },
+    {
+      "path": "ThirdParty/Expansion/b763/Thanks.txt",
+      "bytes": 659,
+      "sha256": "00a2554eb167a3a2d398d118509b173f19451744dc2373933fdd09311f4e9ce9"
+    },
+    {
       "path": "ThirdParty/Expansion/e190/COPYING.md",
       "bytes": 826,
       "sha256": "62c6aebba0837d2310bd294364033edd80b5bb1c942c580e1cfcb0d5fa788b7c"
@@ -3534,6 +3609,11 @@
       "path": "ThirdParty/Expansion/e190/sources.json",
       "bytes": 2110,
       "sha256": "5e4f3b31c5d97109ce99c89de1800c10e4583e050ec94e22f1ad3668e25b7df9"
+    },
+    {
+      "path": "ThirdParty/Expansion/japan/NOTES.md",
+      "bytes": 1863,
+      "sha256": "747967257b5da719d16f32dfa357e49bfd936627d777662a2ffb12bf6b3abd8e"
     },
     {
       "path": "ThirdParty/Expansion/paint_a320neo/NOTES.md",
@@ -3922,8 +4002,8 @@
     },
     {
       "path": "docs/EXPANSION_RIGHTS.md",
-      "bytes": 7733,
-      "sha256": "54bd416ec18079a8765948b9922e045c4f754ac2e325278f74e26528f2c63f90"
+      "bytes": 8089,
+      "sha256": "e0e3bf5fe9b8ec5a56c33fcf08f79b2dab9d7f549b9be2c992e1013b594a0a76"
     }
   ]
 }

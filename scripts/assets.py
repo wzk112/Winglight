@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Fetch, verify, or package the versioned binary resources (Python stdlib only)."""
 import argparse
+import gzip
 import hashlib
 import json
 from pathlib import Path, PurePosixPath
@@ -84,7 +85,9 @@ def pack(output, version):
     notice_entries = [dict(path=p.relative_to(ROOT).as_posix(), bytes=p.stat().st_size,
                            sha256=digest(p)) for p in notices]
     output.parent.mkdir(parents=True, exist_ok=True)
-    with tarfile.open(output, 'w:gz', compresslevel=6) as archive:
+    with output.open('wb') as destination, gzip.GzipFile(filename='', fileobj=destination,
+                                                         mode='wb', mtime=0, compresslevel=6) as compressed, \
+            tarfile.open(fileobj=compressed, mode='w|') as archive:
         for path in paths + notices:
             info = archive.gettarinfo(str(path), arcname=path.relative_to(ROOT).as_posix())
             info.uid = info.gid = info.mtime = 0

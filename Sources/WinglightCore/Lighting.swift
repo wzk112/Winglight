@@ -4,7 +4,7 @@ import simd
 public enum Aircraft: String, CaseIterable, Identifiable, Sendable {
     // Raw values are persistent preference keys and asset directory identifiers.
     case airbus, a20n, a321, a21n, a332, a333, a339, a359, a35k
-    case boeing, b38m, b744, b748, b77w, b788, b789, b78x
+    case boeing, b38m, b744, b748, b763, b77w, b788, b789, b78x
     case e190
     public var id: String { rawValue }
     public var title: String { maker.capitalized + " " + modelName }
@@ -18,6 +18,7 @@ public enum Aircraft: String, CaseIterable, Identifiable, Sendable {
         case .b38m: "737 MAX 8"
         case .b744: "747-400"
         case .b748: "747-8i"
+        case .b763: "767-300ER"
         case .b77w: "777-300ER"
         case .b788: "787-8"
         case .b789: "787-9"
@@ -34,13 +35,13 @@ public enum Aircraft: String, CaseIterable, Identifiable, Sendable {
     public var maker: String {
         switch self {
         case .airbus,.a20n,.a321,.a21n,.a332,.a333,.a339,.a359,.a35k: "AIRBUS"
-        case .boeing,.b38m,.b744,.b748,.b77w,.b788,.b789,.b78x: "BOEING"
+        case .boeing,.b38m,.b744,.b748,.b763,.b77w,.b788,.b789,.b78x: "BOEING"
         case .e190: "EMBRAER"
         }
     }
     public var isWidebody: Bool {
         switch self {
-        case .a332,.a333,.a339,.a359,.a35k,.b744,.b748,.b77w,.b788,.b789,.b78x: true
+        case .a332,.a333,.a339,.a359,.a35k,.b744,.b748,.b763,.b77w,.b788,.b789,.b78x: true
         case .airbus,.a20n,.a321,.a21n,.boeing,.b38m,.e190: false
         }
     }
@@ -53,6 +54,7 @@ public enum Aircraft: String, CaseIterable, Identifiable, Sendable {
         case .a321,.a21n: "A321"
         case .boeing,.b38m: "737"
         case .b744,.b748: "747"
+        case .b763: "767"
         case .b77w: "777"
         case .b788,.b789,.b78x: "787"
         case .a332,.a333,.a339: "A330"
@@ -66,7 +68,7 @@ public enum Aircraft: String, CaseIterable, Identifiable, Sendable {
         case .a20n: "a20n-pw"
         case .a321: "a321-cfm"
         case .a21n,.b38m: rawValue+"-leap"
-        case .b744: "b744-cf6"
+        case .b744,.b763: rawValue+"-cf6"
         case .b77w: "b77w-ge90"
         case .b748,.b788,.b789,.b78x: rawValue+"-genx"
         case .a332,.a333,.a339: rawValue+"-rr"
@@ -82,7 +84,7 @@ public enum Aircraft: String, CaseIterable, Identifiable, Sendable {
     fileprivate var doubleWingFlash: Bool {
         switch self {
         case .airbus,.a20n,.a321,.a21n,.a332,.a333,.a339,.a359,.a35k: true
-        case .boeing,.b38m,.b744,.b748,.b77w,.b788,.b789,.b78x,.e190: false
+        case .boeing,.b38m,.b744,.b748,.b763,.b77w,.b788,.b789,.b78x,.e190: false
         }
     }
     public var patternDescription: String {
@@ -100,6 +102,7 @@ public enum Aircraft: String, CaseIterable, Identifiable, Sendable {
         case .a35k: ["A350-1K"]
         case .b38m: ["737-8","737-8 MAX","MAX 8","7M8","Boeing 737-8"]
         case .b748: ["747-8","747-8 Intercontinental"]
+        case .b763: ["767-300", "B763ER"]
         case .e190: ["ERJ-190","E-190","E-Jet 190"]
         default: []
         }

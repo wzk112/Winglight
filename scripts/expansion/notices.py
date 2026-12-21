@@ -15,7 +15,7 @@ def inventory():
     paths.update(p for p in (ROOT / 'ThirdParty/Licenses').rglob('*') if p.is_file())
     for path in (ROOT / 'ThirdParty/Expansion').rglob('*'):
         if path.is_file() and (path.suffix.lower() in ('.md', '.txt', '.xml', '.json')
-                               or path.name.upper().startswith(('COPYING', 'LICENSE', 'AUTHORS',
+                               or path.name.upper().startswith(('COPYING', 'LICENSE', 'LICENCE', 'AUTHORS',
                                                                  'README', 'SHA256SUMS'))):
             paths.add(path)
     return sorted(paths)

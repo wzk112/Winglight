@@ -23588,5 +23588,311 @@
       }
     ],
     "credit": "JMaverick16/Airbus_A330 contributors, GPL v2. Winglight repaint."
+  },
+  {
+    "id": "b788-genx-JAL",
+    "code": "JAL",
+    "title": "日本航空",
+    "english": "Japan Airlines (JA846J)",
+    "region": "亚洲与中东",
+    "aircraft": "b788",
+    "model": "b788-genx",
+    "texture": "ex-b788-JAL.png",
+    "textures": [
+      "ex-b788-JAL.png",
+      "787-8a761a7e2b430a.png",
+      "787-2a8774bd162d54.png"
+    ],
+    "engineTexture": null,
+    "resolution": 8192,
+    "textureSize": [
+      8192,
+      8192
+    ],
+    "special": false,
+    "note": "GEnx-1B · 现行鹤丸涂装 · 原生 UV 重绘",
+    "sources": [
+      {
+        "file": "ex-b788-JAL.png",
+        "size": [
+          8192,
+          8192
+        ],
+        "bytes": 3000043,
+        "sha256": "3879df2465201bb464bb236f1c6b1bbb3be9c7ef977e4f60327c6fd4d05902bb",
+        "recipe": "scripts/expansion/paint_japan.py",
+        "derivedFrom": [
+          {
+            "file": "787-8.png",
+            "sha256": "924a38dce9db806b2f19ba6d29efab876377abfca45a1911b90412c8ccaf01e0"
+          },
+          {
+            "file": "extra-2bcc9343a8728b.png",
+            "url": "https://raw.githubusercontent.com/sriemmanuel787/FG-Liveries/eae9eaf1d079afd4a558ad115209d25cf9346205/A350/JAL.png",
+            "sha256": "65ee351f6723ec0b443f3de0166634b588b621361d1a75be2d3d0c01005c2df9",
+            "size": [
+              4096,
+              4096
+            ],
+            "bytes": 528496
+          }
+        ]
+      },
+      {
+        "file": "787-8a761a7e2b430a.png",
+        "url": "https://raw.githubusercontent.com/IskenderWang/787-family/02626b5b659d89b9399943ee167bbb0b46f0c871/Models/wings.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 760726,
+        "sha256": "ce31e2c6fa8cb883c0cbdd3bb9201d18a4bfaa1944d4b579a5978c36b0a563a6"
+      },
+      {
+        "file": "787-2a8774bd162d54.png",
+        "url": "https://raw.githubusercontent.com/IskenderWang/787-family/02626b5b659d89b9399943ee167bbb0b46f0c871/Models/Liveries-engines/GEnx.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 2910905,
+        "sha256": "0c9b0403638681a6f9c246f9c2893853c810fca0a9721dce6288c3b10bd263bb"
+      }
+    ],
+    "credit": "IskenderWang / 787-family · FGMEMBERS/A350XWB and contributors",
+    "provenance": "ThirdParty/Expansion/japan/NOTES.md"
+  },
+  {
+    "id": "b789-genx-JAL",
+    "code": "JAL",
+    "title": "日本航空",
+    "english": "Japan Airlines (JA862J)",
+    "region": "亚洲与中东",
+    "aircraft": "b789",
+    "model": "b789-genx",
+    "texture": "ex-b789-JAL.png",
+    "textures": [
+      "ex-b789-JAL.png",
+      "787-8a761a7e2b430a.png",
+      "787-2a8774bd162d54.png"
+    ],
+    "engineTexture": null,
+    "resolution": 8192,
+    "textureSize": [
+      8192,
+      8192
+    ],
+    "special": false,
+    "note": "GEnx-1B · 现行鹤丸涂装 · 原生 UV 重绘",
+    "sources": [
+      {
+        "file": "ex-b789-JAL.png",
+        "size": [
+          8192,
+          8192
+        ],
+        "bytes": 2945101,
+        "sha256": "37a594a3f51c3983486478c628a8b1c279cd19da4fd79fb04f9751e7bfbc38f0",
+        "recipe": "scripts/expansion/paint_japan.py",
+        "derivedFrom": [
+          {
+            "file": "787-79f92d8e8c83d8.png",
+            "sha256": "d7e35586de7b2003930fa19ff67a476e528706e6b63d08698a8fe050c00ece26"
+          },
+          {
+            "file": "extra-2bcc9343a8728b.png",
+            "url": "https://raw.githubusercontent.com/sriemmanuel787/FG-Liveries/eae9eaf1d079afd4a558ad115209d25cf9346205/A350/JAL.png",
+            "sha256": "65ee351f6723ec0b443f3de0166634b588b621361d1a75be2d3d0c01005c2df9",
+            "size": [
+              4096,
+              4096
+            ],
+            "bytes": 528496
+          }
+        ]
+      },
+      {
+        "file": "787-8a761a7e2b430a.png",
+        "url": "https://raw.githubusercontent.com/IskenderWang/787-family/02626b5b659d89b9399943ee167bbb0b46f0c871/Models/wings.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 760726,
+        "sha256": "ce31e2c6fa8cb883c0cbdd3bb9201d18a4bfaa1944d4b579a5978c36b0a563a6"
+      },
+      {
+        "file": "787-2a8774bd162d54.png",
+        "url": "https://raw.githubusercontent.com/IskenderWang/787-family/02626b5b659d89b9399943ee167bbb0b46f0c871/Models/Liveries-engines/GEnx.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 2910905,
+        "sha256": "0c9b0403638681a6f9c246f9c2893853c810fca0a9721dce6288c3b10bd263bb"
+      }
+    ],
+    "credit": "IskenderWang / 787-family · FGMEMBERS/A350XWB and contributors",
+    "provenance": "ThirdParty/Expansion/japan/NOTES.md"
+  },
+  {
+    "id": "b763-cf6-JAL",
+    "code": "JAL",
+    "title": "日本航空",
+    "english": "Japan Airlines (JA622J)",
+    "region": "亚洲与中东",
+    "aircraft": "b763",
+    "model": "b763-cf6",
+    "texture": "ex-b763-JAL.png",
+    "textures": [
+      "ex-b763-JAL.png",
+      "ex-b763-wings.png"
+    ],
+    "engineTexture": null,
+    "resolution": 2048,
+    "textureSize": [
+      2048,
+      2048
+    ],
+    "special": false,
+    "note": "CF6-80C2 · 标准翼尖 · 现行鹤丸涂装",
+    "sources": [
+      {
+        "file": "ex-b763-JAL.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 741364,
+        "sha256": "5b5fab31484c33d36deae44ff0aec47977eeb889131e36ed512f0e233fd87f1c",
+        "recipe": "scripts/expansion/paint_japan.py",
+        "derivedFrom": [
+          {
+            "file": "template.png",
+            "sha256": "d45cabfef41800b2bc8de78aa8c1b4900e1dfab3339a8ba5d0e97f8f7e8b9449"
+          },
+          {
+            "file": "extra-2bcc9343a8728b.png",
+            "url": "https://raw.githubusercontent.com/sriemmanuel787/FG-Liveries/eae9eaf1d079afd4a558ad115209d25cf9346205/A350/JAL.png",
+            "sha256": "65ee351f6723ec0b443f3de0166634b588b621361d1a75be2d3d0c01005c2df9",
+            "size": [
+              4096,
+              4096
+            ],
+            "bytes": 528496
+          }
+        ]
+      },
+      {
+        "file": "ex-b763-wings.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 3135880,
+        "sha256": "d16bc45436373f55f21af540105fec68f09d5730352efcfa29e17939d24dcd78",
+        "url": "https://raw.githubusercontent.com/FGMEMBERS/767-300/2afcefc662fa815fd3a369d23433dddd337e646c/Models/Wings.png"
+      }
+    ],
+    "credit": "Liam Gathercole, Isaías V. Prestes, John Williams and FGMEMBERS/767-300 contributors · FGMEMBERS/A350XWB and contributors",
+    "provenance": "ThirdParty/Expansion/japan/NOTES.md"
+  },
+  {
+    "id": "b763-cf6-ANA",
+    "code": "ANA",
+    "title": "全日空",
+    "english": "All Nippon Airways",
+    "region": "亚洲与中东",
+    "aircraft": "b763",
+    "model": "b763-cf6",
+    "texture": "ex-b763-ANA.png",
+    "textures": [
+      "ex-b763-ANA.png",
+      "ex-b763-wings.png"
+    ],
+    "engineTexture": null,
+    "resolution": 2048,
+    "textureSize": [
+      2048,
+      2048
+    ],
+    "special": false,
+    "note": "CF6-80C2 · 标准翼尖 · ANA 蓝色横带涂装",
+    "sources": [
+      {
+        "file": "ex-b763-ANA.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 1482288,
+        "sha256": "e4fcfa53628c1b11dc88be63eae6d8422806f4097e464de6fed5926e2d663777",
+        "recipe": "scripts/expansion/paint_japan.py",
+        "derivedFrom": [
+          {
+            "file": "ANA.png",
+            "sha256": "c501464bbc6b2a04c4f923bb2ca308b885976ca32a00196eb3c5a83542f9d645"
+          }
+        ]
+      },
+      {
+        "file": "ex-b763-wings.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 3135880,
+        "sha256": "d16bc45436373f55f21af540105fec68f09d5730352efcfa29e17939d24dcd78",
+        "url": "https://raw.githubusercontent.com/FGMEMBERS/767-300/2afcefc662fa815fd3a369d23433dddd337e646c/Models/Wings.png"
+      }
+    ],
+    "credit": "Liam Gathercole, Isaías V. Prestes, John Williams and FGMEMBERS/767-300 contributors",
+    "provenance": "ThirdParty/Expansion/japan/NOTES.md"
+  },
+  {
+    "id": "airbus-SFJ",
+    "code": "SFJ",
+    "title": "星悦航空",
+    "english": "StarFlyer (JA07MC)",
+    "region": "亚洲与中东",
+    "aircraft": "airbus",
+    "model": "airbus",
+    "texture": "airbus-SFJ.png",
+    "textures": [
+      "airbus-SFJ.png",
+      "engine-SFJ.png"
+    ],
+    "engineTexture": "engine-SFJ.png",
+    "resolution": 4096,
+    "textureSize": [
+      4096,
+      4096
+    ],
+    "special": false,
+    "note": "A320-214 · CFM56-5B4/3 · 左黑右白垂尾 · 原生 UV 重绘",
+    "sources": [
+      {
+        "file": "airbus-SFJ.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 1197835,
+        "sha256": "8be17e25feac2d635434c184219058329eac25bb1196128db5b7f85d368ec486",
+        "recipe": "scripts/expansion/paint_japan.py"
+      },
+      {
+        "file": "engine-SFJ.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 492072,
+        "sha256": "de91c1c3530f75d1ef9dba10d013ad73b7b476cc10a412fec037b26c18a07de3",
+        "recipe": "scripts/expansion/paint_japan.py"
+      }
+    ],
+    "credit": "StarFlyer artwork · legoboyvdlp/A320-family contributors",
+    "provenance": "ThirdParty/Expansion/japan/NOTES.md"
   }
 ]

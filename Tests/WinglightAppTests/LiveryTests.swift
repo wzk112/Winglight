@@ -6,10 +6,10 @@ import WinglightCore
 final class LiveryTests: XCTestCase {
     func testCatalogAssetsHaveCorrectResolutionAndCanLoadOnGPU() throws {
         let all=Livery.catalog
-        XCTAssertEqual(all.count,350)
+        XCTAssertEqual(all.count,355)
         XCTAssertEqual(Set(all.map(\.aircraft)),Set(Aircraft.allCases.map(\.rawValue)))
         XCTAssertEqual(Set(all.map(\.id)).count,all.count)
-        XCTAssertEqual(Livery.available(for:.airbus).count,50)
+        XCTAssertEqual(Livery.available(for:.airbus).count,51)
         XCTAssertEqual(Livery.available(for:.boeing).count,58)
         let device=try XCTUnwrap(MTLCreateSystemDefaultDevice())
         let loader=MTKTextureLoader(device:device)
@@ -84,6 +84,16 @@ final class LiveryTests: XCTestCase {
             XCTAssertEqual(reference.asset(for:aircraft),aircraft.defaultAsset)
             XCTAssertFalse(try XCTUnwrap(reference.atlasURLs).isEmpty,reference.id)
         }
+    }
+    func testJapaneseFleetUsesTheRequestedEngineAssemblies() throws {
+        for (aircraft, code, model) in [
+            (Aircraft.b788,"JAL","b788-genx"), (.b789,"JAL","b789-genx"),
+            (.b763,"JAL","b763-cf6"), (.b763,"ANA","b763-cf6"), (.airbus,"SFJ","airbus")
+        ] {
+            let livery = try XCTUnwrap(Livery.matching(code,aircraft:aircraft))
+            XCTAssertEqual(livery.asset(for:aircraft),model)
+        }
+        XCTAssertNotNil(Livery.matching("SFJ",aircraft:.airbus)?.engineTexture)
     }
     @MainActor func testAirlineSearchSelectionKeepsTheCorrectVariantAndRejectsForeignPaint() throws {
         let defaults=UserDefaults.standard, key="livery-a321"

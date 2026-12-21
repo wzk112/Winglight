@@ -1,0 +1,63 @@
+{
+  "id": "airbus",
+  "length": 37.57,
+  "span": 34.1,
+  "bodyWidth": 3.95,
+  "tailSpan": 12.45,
+  "engineXY": [
+    5.75,
+    -2.26943
+  ],
+  "bodyCenterY": -0.12,
+  "finHeight": 8.5,
+  "lights": {
+    "nav": [
+      16.71,
+      0.33,
+      1.89
+    ],
+    "strobe": [
+      16.79,
+      0.35,
+      2.06
+    ],
+    "landing": [
+      2.28,
+      -1.74,
+      -2.16
+    ],
+    "logo": [
+      2.3,
+      1.2,
+      14.5
+    ],
+    "tail": [
+      0,
+      0.67,
+      18.84
+    ],
+    "upper": [
+      0,
+      2.01,
+      -3.58
+    ],
+    "lower": [
+      0,
+      -2.58,
+      -3.97
+    ],
+    "logoTarget": [
+      0,
+      5.3,
+      16
+    ]
+  },
+  "aircraft": "airbus",
+  "engine": "cfm",
+  "textureSlots": [
+    "paint",
+    "engine"
+  ],
+  "triangles": 712648,
+  "sha256": "c513dede3b76712e674f90d2fdf29966eee3bea0c68ea9f5ef56e613aea5df0b"
+}

@@ -6,9 +6,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 PLANES = dict(zip(
-    'airbus a20n a321 a21n a332 a333 a339 a359 a35k boeing b38m b744 b748 b77w b788 b789 b78x e190'.split(),
+    'airbus a20n a321 a21n a332 a333 a339 a359 a35k boeing b38m b744 b748 b763 b77w b788 b789 b78x e190'.split(),
     ['A320-200', 'A320neo', 'A321-200', 'A321neo', 'A330-200', 'A330-300', 'A330-900',
-     'A350-900', 'A350-1000', '737-800', '737 MAX 8', '747-400', '747-8i', '777-300ER',
+     'A350-900', 'A350-1000', '737-800', '737 MAX 8', '747-400', '747-8i', '767-300ER', '777-300ER',
      '787-8', '787-9', '787-10', 'E190']))
 REGIONS = ['中国', '亚洲与中东', '欧洲', '美洲', '大洋洲', '非洲']
 
@@ -51,7 +51,7 @@ def main():
     assert {k for bytype in brands.values() for k in bytype} == set(PLANES)
     assert sum(counts.values()) + 1 == len(catalog)
     pairs = sum(map(len, brands.values()))
-    out = ['# Winglight 1.7.0 · 航司与机型对照表', '',
+    out = ['# Winglight 1.8.0 · 航司与机型对照表', '',
            f'Mac 版共收录 **{len(brands)} 个航司品牌、{len(PLANES)} 种机型、{pairs} 个航司机型组合**。'
            f'{sum(counts.values())} 款航司涂装加上 1 款波音 787-8 原厂涂装，共 {len(catalog)} 款。', '',
            '机型或航司后的 × 数字表示同一组合的涂装数量，未标数字的为 1 款。表中含历史和适配涂装。'
