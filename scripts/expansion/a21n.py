@@ -1,6 +1,6 @@
 """Build A321neo aircraft from independent GPL v2 FlightGear meshes, in metres.
 
-.venv/bin/python scripts/expansion/a21n.py [--preview] [leap|pw|leap-acf]
+.venv/bin/python scripts/expansion/a21n.py [--preview] [leap|pw|leap-acf|pw-acf]
 """
 import argparse
 from functools import lru_cache
@@ -24,7 +24,7 @@ DEST = ROOT / "Sources/Winglight/Resources/Models"
 WORK = ROOT / ".build/expansion/a21n"
 LENGTH, SPAN, WIDTH, TAIL = 44.51, 35.80, 3.95, 12.45
 ENGINE_X, INLET = 5.75, 15.40
-ASSEMBLIES = ("leap", "pw", "leap-acf")
+ASSEMBLIES = ("leap", "pw", "leap-acf", "pw-acf")
 
 
 def remove_inner_skin(obj):

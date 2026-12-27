@@ -2,6 +2,10 @@
 
 **GLB 是交换格式。把文件用于 Unreal Engine 项目之前，需要另行核对授权。** 本批机体包含 FlightGear 社区的 GPL 素材，导出时仍保留上游许可。没有证据表明所有上游作者另行授予了与 UE 兼容的许可。
 
+## 1.9.0 澳新机场机队
+
+ATR 72、两款 Dash 8、Saab 340B、A220 和 A380 由 Winglight 根据截面和站位参数生成。767-300F 沿用下表 767-300ER 的 GPL v3 机体和机翼。澳航货运的袋鼠与字标来自 GPL v2 的 FG-Liveries。各素材保留各自的许可和署名。其他装配的来源、涂装借用范围与起落架制作方式见[澳新机队说明](../ThirdParty/Expansion/oceania/NOTES.md)。
+
 ## 在 UE 中使用前
 
 [Epic 的导入文档](https://dev.epicgames.com/documentation/en-us/unreal-engine/importing-gltf-files-into-unreal-engine)说明 UE 可以读取包含模型、二进制数据和贴图的单文件 GLB。格式验证或其他软件的导入结果只能证明对应测试的技术表现。

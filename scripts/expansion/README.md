@@ -1,4 +1,59 @@
-# Winglight 1.7.0 扩展模型
+# Winglight 扩展模型
+
+## 1.9.0 奥克兰与墨尔本
+
+从 v1.9.0 源码根目录运行。使用 Python 3.11+。在新副本中先按下面的步骤恢复资源。仅使用模型时可直接解压[停机模型包](https://github.com/wzk112/Winglight/releases/download/v1.9.0/Winglight-1.9.0-GLB.zip)，打开 `index.html`。
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install -r scripts/requirements-assets.txt
+python3 scripts/assets.py fetch
+.venv/bin/python scripts/expansion/paint_oceania.py --from-runtime
+```
+
+如果要改动原始截面、翼面、发动机或涂装，在独立副本中执行以下可选步骤。重绘会覆盖运行资源，需要 macOS、Clang 和系统字体。生成后的字形与贴图摘要可能随工具版本变化。模型站位、涂装来源和精度说明见[制作记录](../../ThirdParty/Expansion/oceania/NOTES.md)。
+
+```sh
+.venv/bin/python scripts/expansion/a21n.py pw-acf
+.venv/bin/python scripts/expansion/oceania.py
+.venv/bin/python scripts/expansion/paint_oceania.py --install
+.venv/bin/python scripts/expansion/airlines.py
+```
+
+### 导出和回导
+
+`--parked` 在本批 13 种机型上添加静态起落架和接地根节点。省略时导出飞行外形。回导检查使用 Blender 5.x，设置 `BLENDER` 即可指定程序路径。Khronos 验证工具的安装步骤见本文末尾。
+
+```sh
+out=outputs/Oceania
+mkdir -p "$out/Validation"
+cp .build/oceania/rows.json "$out/expansion.json"
+cp docs/releases/1.9.0.md "$out/README.md"
+python3 scripts/expansion/notices.py "$out/Legal"
+.venv/bin/python scripts/expansion/airframe_check.py --complete --report "$out/Validation/geometry.json"
+.venv/bin/python scripts/expansion/export_glb.py --parked --catalog "$out/expansion.json" \
+  --output "$out/GLB" --report "$out/Validation/export.json"
+.venv/bin/python scripts/expansion/inspect_glb.py "$out/GLB" \
+  --catalog "$out/expansion.json" --report "$out/Validation/blender.json"
+node .build/expansion/validator/validate.mjs "$out/GLB" > "$out/Validation/validator.log"
+```
+
+### 离线图册
+
+用匹配资源的 Mac 应用生成四个飞行视角，另用 Blender Cycles 渲染停机视角。下例使用 `./scripts/build.sh` 默认输出路径。打包时保留 `Legal` 目录中的署名和许可。
+
+```sh
+out=outputs/Oceania
+filter=$(python3 -c 'import json,sys; print(",".join(r["id"] for r in json.load(open(sys.argv[1]))))' "$out/expansion.json")
+dist/Winglight.app/Contents/MacOS/Winglight --audit-catalog "$PWD/.build/oceania/metal" \
+  --audit-filter "$filter" --audit-softbox
+cp .build/oceania/metal/audit.json "$out/Validation/metal.json"
+"${BLENDER:-/Applications/Blender.app/Contents/MacOS/Blender}" -b --factory-startup --python-exit-code 1 \
+  -P scripts/expansion/parked_preview.py -- "$out"
+.venv/bin/python scripts/expansion/gallery.py --output "$out" --metal .build/oceania/metal
+```
+
+## 1.8.0 日系机队
 
 在 1.8.0 源码及资源就绪后，以下命令可重建 767-300ER、五款日系涂装和对应 GLB。星悦标志的栅格化使用 librsvg 的 `rsvg-convert`。
 

@@ -21,7 +21,7 @@ ROOT = Path(__file__).resolve().parents[2]
 ASSETS = ROOT / "Sources/Winglight/Resources"
 MODELS = ASSETS / "Models"
 REPORT = ROOT / ".build/expansion/geometry-check.json"
-DEFAULTS = "a339-rr a35k-xwb b38m-leap b744-cf6 b748-genx a20n-pw a21n-leap a321-cfm e190-cf34".split()
+DEFAULTS = "a339-rr a35k-xwb b38m-leap b744-cf6 b748-genx a20n-pw a21n-leap a321-cfm e190-cf34 a388-trent900 at76-pw127 dh8c-pw123 dh8d-pw150 sf34-ct7 a223-pw1500g b763f-cf6".split()
 FAMILIES = {k.split("-")[0] for k in DEFAULTS}
 REQUIRED = {"nav", "strobe", "landing", "logo", "tail", "upper", "lower", "logoTarget"}
 SHADER_PARTS = {1, 2, 3, 4, 5, 6, 7, 8, 9, 12, 13}
@@ -212,7 +212,7 @@ def check_objects(meta, xyz, out):
 
 def check_engines(meta, mesh, out):
     x, y = meta["engineXY"]
-    quad = meta["aircraft"] in ("b744", "b748")
+    quad = meta["aircraft"] in ("b744", "b748", "a388")
     axes = np.asarray(meta["engineCenters"] if quad else [[-x, y], [x, y]], float)
     if (axes.shape != (4 if quad else 2, 2) or not np.isfinite(axes).all()
             or x <= 0 or len(np.unique(axes[:, 0])) != len(axes)):
@@ -229,15 +229,15 @@ def check_engines(meta, mesh, out):
     if quad:
         stations = np.asarray(meta["engineZ"], float)
         if stations.shape != (4,) or not np.isfinite(stations).all():
-            out["errors"].append("invalid 747 engine stations")
+            out["errors"].append("invalid four-engine stations")
             return
         stations = stations[order]
         if np.max(abs(stations - stations[::-1])) > .05 or stations[2] >= stations[3]:
-            out["errors"].append("747 engine stations asymmetric or reversed")
+            out["errors"].append("four-engine stations asymmetric or reversed")
         moving = mesh[np.isin(mesh[:, 15], [6, 8])]
         closest = np.argmin(abs(moving[:, 0, None] - axes[:, 0]), axis=1)
         if np.any(abs(moving[:, 8:10] - axes[closest]) > 1e-4):
-            out["errors"].append("747 fan/lip centres do not match signed shader axes")
+            out["errors"].append("four-engine fan/lip centres do not match signed shader axes")
     hits = np.argmin(abs(fan[:, 0, None] - axes[:, 0]), axis=1)
     results = []
     for i, axis in enumerate(axes):
@@ -252,7 +252,7 @@ def check_engines(meta, mesh, out):
         if error >= .002:
             out["errors"].append(f"rotor off-axis by {error:.5f} m at x={axis[0]:.2f}")
         if quad and not pts[:, 2].min() - .005 <= stations[i] <= pts[:, 2].max() + .005:
-            out["errors"].append(f"747 fan outside engineZ station at x={axis[0]:.2f}")
+            out["errors"].append(f"four-engine fan outside engineZ station at x={axis[0]:.2f}")
         if radius < .3 or radius > 2.1:
             out["warnings"].append(f"unexpected fan radius {radius:.2f} m at x={axis[0]:.2f}")
     out["rotors"] = results

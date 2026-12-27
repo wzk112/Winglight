@@ -35,7 +35,7 @@ class EngineTests(unittest.TestCase):
     def check_rotors(self, profile):
         data=np.memmap(ROOT/'Sources/Winglight/Resources/Models'/(profile['id']+'.mesh'),
                        dtype='<f4',mode='r').reshape(-1,16)
-        quad=profile['id'].startswith(('b744-','b748-'))
+        quad=profile['id'].startswith(('b744-','b748-','a388-'))
         x,y=profile['engineXY']
         axes=np.array(profile['engineCenters'] if quad else [[-x,y],[x,y]])
         order=axes[:,0].argsort()

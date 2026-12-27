@@ -354,3 +354,20 @@ b789,b789-genx-JAL,日本航空,Japan Airlines (JA862J),False,8192,8192,b789-gen
 b763,b763-cf6-JAL,日本航空,Japan Airlines (JA622J),False,2048,2048,b763-cf6,CF6-80C2 · 标准翼尖 · 现行鹤丸涂装
 b763,b763-cf6-ANA,全日空,All Nippon Airways,False,2048,2048,b763-cf6,CF6-80C2 · 标准翼尖 · ANA 蓝色横带涂装
 airbus,airbus-SFJ,星悦航空,StarFlyer (JA07MC),False,4096,4096,airbus,A320-214 · CFM56-5B4/3 · 左黑右白垂尾 · 原生 UV 重绘
+at76,at76-pw127-ANZ,新西兰航空,Air New Zealand (ZK-MVA),False,4096,4096,at76-pw127,ATR 72-600 · 六叶桨 · 机场场景外观近似
+dh8c,dh8c-pw123-ANZ,新西兰航空,Air New Zealand (ZK-NEA),False,4096,4096,dh8c-pw123,Q300 · 四叶桨 · 机场场景外观近似
+a388,a388-trent900-QFA,澳洲航空,Qantas (VH-OQA),False,4096,4096,a388-trent900,A380-800 · Trent 900 · 机场场景外观近似
+a388,a388-trent900-UAE,阿联酋航空,Emirates (A6-EVA),False,4096,4096,a388-trent900,A380-800 · Trent 900 · 机场场景外观近似
+dh8d,dh8d-pw150-QLK,澳航支线,QantasLink (VH-QOA),False,4096,4096,dh8d-pw150,Q400 · 六叶桨 · 机场场景外观近似
+sf34,sf34-ct7-RXA,雷克斯航空,Rex Regional Express (VH-ZLA),False,4096,4096,sf34-ct7,Saab 340B · 四叶桨 · 机场场景外观近似
+b763f,b763f-cf6-DHL,敦豪快递,DHL Express,False,4096,4096,b763f-cf6,767-300F · DHL 黄红涂装 · 机场场景外观近似
+b763f,b763f-cf6-QFA,澳航货运,Qantas Freight (VH-EFR),False,4096,4096,b763f-cf6,767-300F · 澳航货运 · 历史涂装 · 机场场景外观近似
+b763f,b763f-cf6-FDX,联邦快递,FedEx Express,False,4096,4096,b763f-cf6,767-300F · 联邦快递 · 机场场景外观近似
+b763f,b763f-cf6-TMN,塔斯曼货运航空,Tasman Cargo Airlines · DHL,False,4096,4096,b763f-cf6,767-300F · 塔斯曼货运 DHL 合作涂装 · 机场场景外观近似
+a223,a223-pw1500g-QLK,澳航支线,QantasLink (VH-X4B),False,4096,4096,a223-pw1500g,A220-300 · 标准支线涂装 · 机场场景外观近似
+b788,b788-genx-JST,捷星航空,Jetstar Airways (VH-VKA),False,8192,8192,b788-genx,787-8 · GEnx-1B · 机场场景外观近似
+b38m,b38m-leap-voz-VOZ,维珍澳洲航空,Virgin Australia (VH-8IA),False,4096,4096,b38m-leap-voz,737 MAX 8 · LEAP-1B · 机场场景外观近似
+e190,e190-cf34-QLK,澳航支线,QantasLink (VH-UZD),False,4096,2048,e190-cf34,E190 · Alliance 代飞涂装 · 机场场景外观近似
+boeing,boeing-RXA,雷克斯航空,Rex Regional Express (VH-REX),False,4096,4096,boeing,737-800 · 历史涂装 · 机场场景外观近似
+a20n,a20n-pw-ANZ,新西兰航空,Air New Zealand (ZK-NHA),False,4096,4096,a20n-pw,A320neo · PW1100G · 机场场景外观近似
+a21n,a21n-pw-acf-ANZ,新西兰航空,Air New Zealand (ZK-NNA),False,4096,2048,a21n-pw-acf,A321neo · PW1100G · ACF · 机场场景外观近似

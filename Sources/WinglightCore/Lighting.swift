@@ -5,11 +5,18 @@ public enum Aircraft: String, CaseIterable, Identifiable, Sendable {
     // Raw values are persistent preference keys and asset directory identifiers.
     case airbus, a20n, a321, a21n, a332, a333, a339, a359, a35k
     case boeing, b38m, b744, b748, b763, b77w, b788, b789, b78x
-    case e190
+    case e190, at76, dh8c, dh8d, sf34, a223, a388, b763f
     public var id: String { rawValue }
-    public var title: String { maker.capitalized + " " + modelName }
+    public var title: String { (self == .at76 ? maker : maker.capitalized) + " " + modelName }
     public var modelName: String {
         switch self {
+        case .at76: "72-600"
+        case .dh8c: "Dash 8-300"
+        case .dh8d: "Dash 8 Q400"
+        case .sf34: "340B"
+        case .a223: "A220-300"
+        case .a388: "A380-800"
+        case .b763f: "767-300F"
         case .airbus: "A320-200"
         case .a20n: "A320neo"
         case .a321: "A321-200"
@@ -34,15 +41,26 @@ public enum Aircraft: String, CaseIterable, Identifiable, Sendable {
     public var shortName: String { self == .airbus ? "A320" : self == .boeing ? "B738" : rawValue.uppercased() }
     public var maker: String {
         switch self {
-        case .airbus,.a20n,.a321,.a21n,.a332,.a333,.a339,.a359,.a35k: "AIRBUS"
-        case .boeing,.b38m,.b744,.b748,.b763,.b77w,.b788,.b789,.b78x: "BOEING"
+        case .airbus,.a20n,.a321,.a21n,.a332,.a333,.a339,.a359,.a35k,.a223,.a388: "AIRBUS"
+        case .boeing,.b38m,.b744,.b748,.b763,.b763f,.b77w,.b788,.b789,.b78x: "BOEING"
+        case .at76: "ATR"
+        case .dh8c,.dh8d: "DE HAVILLAND"
+        case .sf34: "SAAB"
         case .e190: "EMBRAER"
         }
     }
     public var isWidebody: Bool {
         switch self {
-        case .a332,.a333,.a339,.a359,.a35k,.b744,.b748,.b763,.b77w,.b788,.b789,.b78x: true
-        case .airbus,.a20n,.a321,.a21n,.boeing,.b38m,.e190: false
+        case .a332,.a333,.a339,.a359,.a35k,.a388,.b763f,.b744,.b748,.b763,.b77w,.b788,.b789,.b78x: true
+        case .airbus,.a20n,.a321,.a21n,.boeing,.b38m,.e190,.a223,.dh8c,.dh8d,.at76,.sf34: false
+        }
+    }
+    public var category: String {
+        switch self {
+        case .b763f: "宽体货机"
+        case .dh8c,.dh8d,.at76,.sf34: "涡桨支线客机"
+        case .e190,.a223: "支线客机"
+        default: isWidebody ? "宽体客机" : "窄体客机"
         }
     }
     /// The two original models use dedicated shader inputs. New single-aisle
@@ -54,7 +72,12 @@ public enum Aircraft: String, CaseIterable, Identifiable, Sendable {
         case .a321,.a21n: "A321"
         case .boeing,.b38m: "737"
         case .b744,.b748: "747"
-        case .b763: "767"
+        case .b763,.b763f: "767"
+        case .at76: "ATR 72"
+        case .dh8c,.dh8d: "Dash 8"
+        case .sf34: "Saab 340"
+        case .a223: "A220"
+        case .a388: "A380"
         case .b77w: "777"
         case .b788,.b789,.b78x: "787"
         case .a332,.a333,.a339: "A330"
@@ -68,7 +91,13 @@ public enum Aircraft: String, CaseIterable, Identifiable, Sendable {
         case .a20n: "a20n-pw"
         case .a321: "a321-cfm"
         case .a21n,.b38m: rawValue+"-leap"
-        case .b744,.b763: rawValue+"-cf6"
+        case .b744,.b763,.b763f: rawValue+"-cf6"
+        case .at76: "at76-pw127"
+        case .dh8c: "dh8c-pw123"
+        case .dh8d: "dh8d-pw150"
+        case .sf34: "sf34-ct7"
+        case .a223: "a223-pw1500g"
+        case .a388: "a388-trent900"
         case .b77w: "b77w-ge90"
         case .b748,.b788,.b789,.b78x: rawValue+"-genx"
         case .a332,.a333,.a339: rawValue+"-rr"
@@ -83,8 +112,8 @@ public enum Aircraft: String, CaseIterable, Identifiable, Sendable {
     public var tailSpan: Double { geometry.tailSpan }
     fileprivate var doubleWingFlash: Bool {
         switch self {
-        case .airbus,.a20n,.a321,.a21n,.a332,.a333,.a339,.a359,.a35k: true
-        case .boeing,.b38m,.b744,.b748,.b763,.b77w,.b788,.b789,.b78x,.e190: false
+        case .airbus,.a20n,.a321,.a21n,.a332,.a333,.a339,.a359,.a35k,.a223,.a388: true
+        case .boeing,.b38m,.b744,.b748,.b763,.b763f,.b77w,.b788,.b789,.b78x,.e190,.at76,.dh8c,.dh8d,.sf34: false
         }
     }
     public var patternDescription: String {
@@ -94,6 +123,13 @@ public enum Aircraft: String, CaseIterable, Identifiable, Sendable {
     }
     private var aliases: [String] {
         switch self {
+        case .at76: ["ATR 72","ATR72-600"]
+        case .dh8c: ["Q300","DHC-8-300","Dash 8 Q300"]
+        case .dh8d: ["Q400","DHC-8-400","Dash 8-400"]
+        case .sf34: ["Saab 340","萨博340"]
+        case .a223: ["A220","CS300","BCS3"]
+        case .a388: ["A380","A380-800"]
+        case .b763f: ["B76F","767F"]
         case .airbus: ["A320ceo"]
         case .a20n: ["320neo","A320N"]
         case .a321: ["A321ceo"]
@@ -123,8 +159,15 @@ public enum Aircraft: String, CaseIterable, Identifiable, Sendable {
         if q.isEmpty { return true }
         // A complete MAX designation should not be a prefix search on the NG.
         if self == .boeing && ["7378","b7378","boeing7378"].contains(q) { return false }
-        let localMaker = maker=="AIRBUS" ? "空客 空中客车" : maker=="BOEING" ? "波音" : "巴航工 巴西航空工业"
-        return localMaker.contains(q) || identifiers.contains { $0.contains(q) }
+        let localMaker = switch maker {
+        case "AIRBUS": "空客 空中客车"
+        case "BOEING": "波音"
+        case "EMBRAER": "巴航工 巴西航空工业"
+        case "SAAB": "萨博"
+        case "DE HAVILLAND": "德哈维兰 庞巴迪"
+        default: ""
+        }
+        return localMaker.contains(q) || category.contains(q) || identifiers.contains { $0.contains(q) }
     }
     public static func parse(_ value: String) -> Aircraft? {
         let q=normalized(value)

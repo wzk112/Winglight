@@ -75,7 +75,8 @@ final class LightingTests: XCTestCase {
     }
     func testAssemblySpecificLightPositions() throws {
         // A livery can switch wingtip style or engine assembly on the same model.
-        for aircraft in [Aircraft.a20n, .a321, .a21n, .a339, .a35k, .b38m, .b744, .b748, .e190] {
+        for aircraft in [Aircraft.a20n, .a321, .a21n, .a339, .a35k, .b38m, .b744, .b748, .e190,
+                         .a388, .a223, .b763f, .at76, .dh8c, .dh8d, .sf34] {
             let variants = AircraftGeometry.catalog.values.filter { $0.id.hasPrefix(aircraft.rawValue + "-") }
             XCTAssertTrue(variants.contains { $0.id == aircraft.defaultAsset }, aircraft.title)
             for geometry in variants {

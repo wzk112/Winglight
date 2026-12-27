@@ -8,6 +8,18 @@ permission to use later GPL versions where stated upstream.
 [Package.swift](Package.swift) declares no external Swift packages.
 FlightGear's engine is not linked; its community projects provide model and artwork data.
 
+## Release 1.9.0 for macOS and parked GLB files
+
+See the [Oceania sources and modifications](ThirdParty/Expansion/oceania/NOTES.md)
+for six procedural airframes, the 767 freighter conversion, additional assemblies,
+paint donors and static landing gear. The [Japanese fleet](ThirdParty/Expansion/japan/NOTES.md)
+and [767 source](ThirdParty/Expansion/b763/NOTES.md) from 1.8.0 are retained.
+The [v1.9.0 source tree](https://github.com/wzk112/Winglight/tree/v1.9.0)
+and [matching resource archive](https://github.com/wzk112/Winglight/releases/download/v1.9.0/Winglight-1.9.0-assets.tar.gz)
+supply the code, input materials and corresponding notices.
+See [rebuild instructions](scripts/expansion/README.md) and
+[license limitations](docs/EXPANSION_RIGHTS.md).
+
 ## Release 1.7.0 for macOS and GLB files
 
 The new aircraft and paints have a [per-type source and license index](docs/EXPANSION_RIGHTS.md).

@@ -156,12 +156,12 @@ def rotor_groups(tris, parts, meta):
     fan = np.flatnonzero(parts == 6)
     if not len(fan):
         raise ValueError('No rotating fans in ' + meta['id'])
-    if meta['aircraft'] in ('b744', 'b748'):
-        # For the 747 the actual signed axis of each fan is encoded in color.xy.
+    if 'engineCenters' in meta:
+        # For a four-engine model the actual signed axis of each fan is encoded in color.xy.
         xy = tris[fan, 0, 8:10]
         expected = np.asarray(meta['engineCenters'])
         if expected.shape != (4, 2):
-            raise ValueError('Expected four independent 747 engine centers')
+            raise ValueError('Expected four independent engine centers')
     else:
         x, y = meta['engineXY']
         expected = np.array([[-x, y], [x, y]])
@@ -182,7 +182,7 @@ def rotor_groups(tris, parts, meta):
     return rotor, groups
 
 
-def geometry(mesh_path, meta):
+def geometry(mesh_path, meta, parked=False):
     tris = np.fromfile(mesh_path, dtype='<f4').reshape(-1, 3, 16)
     if (len(tris) != meta['triangles'] or not np.isfinite(tris).all() or
             (tris[:, :, 14:16] != tris[:, 0:1, 14:16]).any()):
@@ -204,11 +204,26 @@ def geometry(mesh_path, meta):
     if meta['aircraft'] == 'airbus':
         # The legacy A320 binds skin and nacelles as two separate materials.
         slots = np.select([slots == 1, slots == 2], [10, 11], default=0)
+    elif meta['aircraft'] == 'boeing':
+        slots = np.where(slots == 4, 10, 0)
     if ((slots != 0) & ((slots < 10) | (slots >= 26))).any():
         raise ValueError('Only atlas assemblies are supported: ' + str(mesh_path))
     slots[np.isin(parts, [5, 7, 8, 9, 12, 13])] = 0
     parts[(parts == 4) & (slots == 0) & (tris[:, 0, 8] < .1)] = -4
     rotor, groups = rotor_groups(tris, parts, meta)
+    fan_count = len(groups)-1
+    gear_info = {}
+    if parked:
+        from apron import gear
+        undercarriage,lift,wheels = gear(meta)
+        if dimensions[1] <= 0 or tris[:,:,1].min() <= -lift:
+            raise ValueError('Airframe intersects the ground')
+        rotor = np.r_[rotor,np.full(len(undercarriage),len(groups),np.int32)]
+        groups.append(('LandingGear',np.zeros(3,dtype='<f4')))
+        tris = np.concatenate([tris,undercarriage])
+        parts = np.r_[parts,undercarriage[:,0,15].astype(np.int32)]
+        slots = np.r_[slots,np.zeros(len(undercarriage),np.int32)]
+        gear_info = dict(gearTriangles=len(undercarriage),wheels=wheels,datumHeightM=lift)
     doc = dict(meshes=[], nodes=[], materials=[], bufferViews=[], accessors=[],
                scene=0, scenes=[dict(nodes=list(range(len(groups))))])
     blob = bytearray()
@@ -216,7 +231,7 @@ def geometry(mesh_path, meta):
     textures = {}
     for i, (name, pivot) in enumerate(groups):
         node = dict(name=name, mesh=i)
-        if i:
+        if 0 < i <= fan_count:
             node.update(translation=(pivot * TO_GLTF).tolist(), extras=dict(rotationAxis=[0, 0, 1]))
         doc['nodes'].append(node)
         mesh = dict(name=name, primitives=[])
@@ -243,11 +258,17 @@ def geometry(mesh_path, meta):
             prim = indexed_primitive(doc, blob, tris[subset], pivot, slot != 0)
             prim['material'] = material_ids[key]
             mesh['primitives'].append(prim)
+    if parked:
+        # Put the origin on the apron. A single parent moves the whole aircraft.
+        for node in doc['nodes']:
+            node.setdefault('translation',[0,0,0])[1] += lift
+        doc['nodes'].append(dict(name='Parked',children=list(range(len(groups)))))
+        doc['scenes'][0]['nodes'] = [len(groups)]
     if not textures:
         raise ValueError('Assembly contains no atlas-mapped surfaces')
     count = sum(a['count'] for a in doc['accessors'] if a['type'] == 'SCALAR') // 3
     stats = dict(triangles=count, correctedWinding=int(flip.sum()), duplicatesRemoved=len(tris)-count,
-                 degenerateRemoved=int((~valid).sum()), fans=len(groups)-1,
+                 degenerateRemoved=int((~valid).sum()), fans=fan_count, **gear_info,
                  vertices=sum(a['count'] for a in doc['accessors'] if a['type']=='VEC3' and 'min' in a),
                  lengthM=float(dimensions[2]), spanM=float(dimensions[0]))
     return doc, blob, list(textures), stats
@@ -354,6 +375,7 @@ def main():
     p.add_argument('--catalog', required=True, type=Path)
     p.add_argument('--output', required=True, type=Path)
     p.add_argument('--report', type=Path, help='Optional JSON file listing outputs and their checksums')
+    p.add_argument('--parked', action='store_true', help='Fit Oceania landing gear and put the origin on the apron')
     p.add_argument('--force', action='store_true', help='Do not reuse previously exported GLBs')
     args = p.parse_args()
     rows = json.loads(args.catalog.read_text())
@@ -370,6 +392,9 @@ def main():
         groups.setdefault(row['model'], []).append(row)
     args.output.mkdir(parents=True, exist_ok=True)
     script_sha = digest(Path(__file__))
+    if args.parked:
+        for dependency in ('apron.py','oceania.py'):
+            script_sha += digest(Path(__file__).with_name(dependency))
     report, cached = [], {}
     for model, matches in groups.items():
         mesh = MODELS / (model + '.mesh')
@@ -395,7 +420,7 @@ def main():
             action = 'Reused'
             if doc is None:
                 if geom is None:
-                    geom = geometry(mesh, meta)
+                    geom = geometry(mesh, meta, args.parked)
                 doc, blob = scene(geom, row, files, key)
                 write_glb(output, doc, blob)
                 del blob

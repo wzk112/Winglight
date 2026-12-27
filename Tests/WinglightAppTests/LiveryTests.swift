@@ -6,11 +6,11 @@ import WinglightCore
 final class LiveryTests: XCTestCase {
     func testCatalogAssetsHaveCorrectResolutionAndCanLoadOnGPU() throws {
         let all=Livery.catalog
-        XCTAssertEqual(all.count,355)
+        XCTAssertEqual(all.count,372)
         XCTAssertEqual(Set(all.map(\.aircraft)),Set(Aircraft.allCases.map(\.rawValue)))
         XCTAssertEqual(Set(all.map(\.id)).count,all.count)
         XCTAssertEqual(Livery.available(for:.airbus).count,51)
-        XCTAssertEqual(Livery.available(for:.boeing).count,58)
+        XCTAssertEqual(Livery.available(for:.boeing).count,59)
         let device=try XCTUnwrap(MTLCreateSystemDefaultDevice())
         let loader=MTKTextureLoader(device:device)
         var loaded=Set<URL>()
@@ -84,6 +84,29 @@ final class LiveryTests: XCTestCase {
             XCTAssertEqual(reference.asset(for:aircraft),aircraft.defaultAsset)
             XCTAssertFalse(try XCTUnwrap(reference.atlasURLs).isEmpty,reference.id)
         }
+    }
+    func testAucklandMelbourneFleet() throws {
+        let requested: [Aircraft:[String]] = [
+            .at76:["ANZ"], .dh8c:["ANZ"], .a388:["QFA","UAE"], .dh8d:["QLK"],
+            .sf34:["RXA"], .b763f:["DHL","QFA","FDX","TMN"], .a223:["QLK"],
+            .b788:["JST"], .b38m:["VOZ"], .e190:["QLK"], .boeing:["RXA"],
+            .a20n:["ANZ"], .a21n:["ANZ"]
+        ]
+        var ids = Set<String>()
+        for (aircraft, codes) in requested {
+            for code in codes {
+                let row = try XCTUnwrap(Livery.matching(code,aircraft:aircraft))
+                XCTAssertEqual(row.aircraft,aircraft.rawValue)
+                XCTAssertTrue(ids.insert(row.id).inserted)
+                XCTAssertTrue(row.matches(code.lowercased()))
+                XCTAssertNotNil(AircraftGeometry.catalog[row.asset(for:aircraft)])
+            }
+        }
+        XCTAssertEqual(ids.count,17)
+        XCTAssertEqual(Livery.matching("ANZ",aircraft:.a21n)?.model,"a21n-pw-acf")
+        XCTAssertEqual(Livery.matching("VOZ",aircraft:.b38m)?.model,"b38m-leap-voz")
+        XCTAssertTrue(try XCTUnwrap(Livery.matching("RXA",aircraft:.boeing)).note.contains("历史"))
+        XCTAssertTrue(try XCTUnwrap(Livery.matching("QLK",aircraft:.e190)).matches("澳航支线"))
     }
     func testJapaneseFleetUsesTheRequestedEngineAssemblies() throws {
         for (aircraft, code, model) in [

@@ -111,7 +111,7 @@ def inspect(path, models):
     require(spec['id'] == model and info.get('id', path.stem) == path.stem, 'ID mismatch')
     x, y = spec['engineXY']
     centers = sorted(spec.get('engineCenters', [[-x, y], [x, y]]))
-    require(len(centers) == (4 if spec['aircraft'] in ('b744', 'b748') else 2),
+    require(len(centers) == (4 if spec['aircraft'] in ('b744', 'b748', 'a388') else 2),
             'Unexpected number of engine centers in model report')
 
     bpy.ops.wm.read_factory_settings(use_empty=True)
@@ -120,7 +120,13 @@ def inspect(path, models):
     require('FINISHED' in result, 'Blender import failed')
     bpy.context.view_layer.update()
     objects = [o for o in bpy.context.scene.objects if o.type == 'MESH']
-    require(len(objects) == 1 + len(centers), 'Expected one airframe and separate fans')
+    lift = info.get('datumHeightM',0)
+    gear = [o for o in objects if o.name.endswith('_LandingGear')]
+    if lift:
+        require(len(gear)==1 and info['wheels'] in (6,10,22), 'Missing extended gear')
+        require(len(gear[0].data.polygons)==info['gearTriangles'], 'Unexpected gear triangle count')
+        require(len({obj.parent for obj in objects})==1 and gear[0].parent is not None,'Missing aircraft root')
+    require(len(objects) == 1 + len(centers) + int(bool(lift)), 'Expected one airframe and separate fans')
     images = {}
     materials = set()
     fans = []
@@ -147,6 +153,12 @@ def inspect(path, models):
         p0, p1 = points.min(0), points.max(0)
         low = np.minimum(low, p0 + pivot)
         high = np.maximum(high, p1 + pivot)
+        if lift:
+            if obj in gear:
+                require(abs(p0[2]+pivot[2])<TOLERANCE_M,'Tyres above or below apron')
+            else:
+                require(p0[2]+pivot[2]>0,'Airframe intersects apron')
+            pivot = pivot - [0,0,lift]
         # glTF (port, up, forward) becomes Blender (port, aft, up).
         if re.search(r'(^|_)Fan_', obj.name):
             require((p0 < 0).all() and (p1 > 0).all(), 'Fan pivot lies outside its geometry')
@@ -193,7 +205,7 @@ def inspect(path, models):
     require(len(images) == len(doc['images']) and len(materials) == len(doc['materials']),
             'Not all images and materials are in use')
     require(uv_loops > 0, 'No textured triangles imported')
-    require(triangles == spec['triangles'] - info.get('degenerateRemoved', 0)
+    require(triangles == spec['triangles'] + info.get('gearTriangles',0) - info.get('degenerateRemoved', 0)
             - info.get('duplicatesRemoved', 0) and triangles == info.get('triangles', triangles),
             f'Unexpected triangle count {triangles} vs source {spec["triangles"]}')
     span, length, height = high - low
@@ -202,7 +214,7 @@ def inspect(path, models):
     if reverse:
         warnings.append(f'{reverse} faces had normals opposing their imported corner average')
     return dict(blender=bpy.app.version_string, model=model, vertices=vertices, triangles=triangles,
-                spanM=round(span, 6), lengthM=round(length, 6), heightM=round(height, 6),
+                spanM=round(span, 6), lengthM=round(length, 6), heightM=round(height, 6),wheels=info.get("wheels",0),groundM=round(low[2],6),
                 maxDimensionErrorM=round(error, 8), engineCentersXY=sorted(fans),
                 materials=len(materials), images=images, texturedCorners=uv_loops,
                 reversedNormalFaces=reverse, warnings=warnings)

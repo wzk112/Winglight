@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "version": "1.8.0",
-  "url": "https://github.com/wzk112/Winglight/releases/download/v1.8.0/Winglight-1.8.0-assets.tar.gz",
+  "version": "1.9.0",
+  "url": "https://github.com/wzk112/Winglight/releases/download/v1.9.0/Winglight-1.9.0-assets.tar.gz",
   "archive": {
-    "name": "Winglight-1.8.0-assets.tar.gz",
-    "bytes": 1409709956,
-    "sha256": "64e00784ddc21293341559907a74910f070029758ee4dc22b9dd28fe18a43fc8"
+    "name": "Winglight-1.9.0-assets.tar.gz",
+    "bytes": 1475818174,
+    "sha256": "4419c8f05aa5ba68de28c2b241677028ea3618bd40ad9336cb55c69f46c8500c"
   },
   "files": [
     {
@@ -2814,6 +2814,111 @@
       "sha256": "2417ee81a50a27a2f38aee4d96dcc386d1c20e4a1f44f82773a78a29812818b8"
     },
     {
+      "path": "Sources/Winglight/Resources/Liveries/oc-a20n-pw-ANZ-0.png",
+      "bytes": 1786183,
+      "sha256": "77ad3ba997e251188daee30b0aba45186c1b603b4d067f5df953f601c11bb1a1"
+    },
+    {
+      "path": "Sources/Winglight/Resources/Liveries/oc-a21n-pw-acf-ANZ-0.png",
+      "bytes": 338820,
+      "sha256": "e24810f5d351dcb40c6d1dcac80a0191a3ba8ce174cc0cde797ad7b7ae71d5fa"
+    },
+    {
+      "path": "Sources/Winglight/Resources/Liveries/oc-a223-pw1500g-QLK-0.png",
+      "bytes": 211477,
+      "sha256": "f8041ccadf9976be4349255343eb44e0afc170bad7d26607694b9d98741ec638"
+    },
+    {
+      "path": "Sources/Winglight/Resources/Liveries/oc-a388-trent900-QFA-0.png",
+      "bytes": 262452,
+      "sha256": "f507ee5d73414884a3ddc77079b808f66eb4ace97c873a4503c552c1112b83f0"
+    },
+    {
+      "path": "Sources/Winglight/Resources/Liveries/oc-a388-trent900-UAE-0.png",
+      "bytes": 289263,
+      "sha256": "e549ff9b07d81f0595814328c1dbfec82012136050001506faac7313f74ff404"
+    },
+    {
+      "path": "Sources/Winglight/Resources/Liveries/oc-at76-pw127-ANZ-0.png",
+      "bytes": 447460,
+      "sha256": "253a035a4331080f27a6cbcaca2f221a7608a4a8818b986b19fca6e2589a1e29"
+    },
+    {
+      "path": "Sources/Winglight/Resources/Liveries/oc-b38m-leap-voz-VOZ-0.png",
+      "bytes": 816197,
+      "sha256": "b8e694ee2b6d382733796d8ce1b56421f64befbaf28a727ae2309178e61b61c4"
+    },
+    {
+      "path": "Sources/Winglight/Resources/Liveries/oc-b763f-cf6-DHL-0.png",
+      "bytes": 170121,
+      "sha256": "58d2b8e32ace541a00ff7953a97367fcd78028f995c0633926bf4e66a2bc29f9"
+    },
+    {
+      "path": "Sources/Winglight/Resources/Liveries/oc-b763f-cf6-FDX-0.png",
+      "bytes": 218456,
+      "sha256": "0d07730e5cd0408940086ff66c8fb9f0ef4b6657be0848ae72cea0e2a97e213f"
+    },
+    {
+      "path": "Sources/Winglight/Resources/Liveries/oc-b763f-cf6-QFA-0.png",
+      "bytes": 235159,
+      "sha256": "bb7c3b9217c157b5de01a4a8f39a363ce7056456c0689c0495308862ce5f8df6"
+    },
+    {
+      "path": "Sources/Winglight/Resources/Liveries/oc-b763f-cf6-TMN-0.png",
+      "bytes": 257912,
+      "sha256": "8c296c7cd86299ebb7f6e03481ab403af8c9d6ba4abd323bb0dfa366421dc781"
+    },
+    {
+      "path": "Sources/Winglight/Resources/Liveries/oc-b788-genx-JST-0.png",
+      "bytes": 3368805,
+      "sha256": "39064d5d1535b33fbbb1b7fd5f769de51a3c1ed2f4bd4d22065791f7c5c60cd6"
+    },
+    {
+      "path": "Sources/Winglight/Resources/Liveries/oc-boeing-RXA-0.png",
+      "bytes": 290812,
+      "sha256": "677d023c05a76f07a563eb59c1a7fb8546185405341bb11629b2c9909b2e8708"
+    },
+    {
+      "path": "Sources/Winglight/Resources/Liveries/oc-dh8c-pw123-ANZ-0.png",
+      "bytes": 466675,
+      "sha256": "9cca67b1009b9dccfd0696e404fd6459b1339347e9faa924843afb3f344bfa70"
+    },
+    {
+      "path": "Sources/Winglight/Resources/Liveries/oc-dh8d-pw150-QLK-0.png",
+      "bytes": 213761,
+      "sha256": "eb72638110af21a90402e54874664639c4dc2e84829042c36f249bf7e01b7774"
+    },
+    {
+      "path": "Sources/Winglight/Resources/Liveries/oc-e190-cf34-QLK-0.png",
+      "bytes": 180550,
+      "sha256": "a46fdfa1d3c15a111cabd6ff6c83357539b32949279ae79e8a4503520443ad55"
+    },
+    {
+      "path": "Sources/Winglight/Resources/Liveries/oc-e190-cf34-QLK-1.png",
+      "bytes": 52438,
+      "sha256": "3fd947eba5efb82745a1cb51c97673a6aee40259a367f88e287867bdb0f6b60d"
+    },
+    {
+      "path": "Sources/Winglight/Resources/Liveries/oc-e190-cf34-QLK-3.png",
+      "bytes": 5339,
+      "sha256": "cb91abbb65613e15fe040fac9dcf0031b2c77f95b48bc2ce8d100b986360adfe"
+    },
+    {
+      "path": "Sources/Winglight/Resources/Liveries/oc-jet-details.png",
+      "bytes": 23549,
+      "sha256": "fcfbfc9a680748072d2d586fc00682a406a06604e77e0cc5610e6142baa57ef7"
+    },
+    {
+      "path": "Sources/Winglight/Resources/Liveries/oc-prop-details.png",
+      "bytes": 23412,
+      "sha256": "218d81355db50071a762cf63658eb1db128e10a9808d68c444762224bf80e943"
+    },
+    {
+      "path": "Sources/Winglight/Resources/Liveries/oc-sf34-ct7-RXA-0.png",
+      "bytes": 320601,
+      "sha256": "72f0257f0e1133c2c91942779e7c2298e2a844a62df2d84a74e2b61eceae6d2f"
+    },
+    {
       "path": "Sources/Winglight/Resources/Models/a20n-leap-windows.png",
       "bytes": 79047,
       "sha256": "5b1098e47571d481df48cc035905b5585dc2f1f863aca556e52349cf688f897c"
@@ -2864,6 +2969,16 @@
       "sha256": "6a03b985a9f98f315813a796693a991ff9a9842422a43ce554cdec798f505ea9"
     },
     {
+      "path": "Sources/Winglight/Resources/Models/a21n-pw-acf.bvh",
+      "bytes": 11784676,
+      "sha256": "325eb26ea141b54f5dbf02adadafc3d730e2470edd792c970dae756bebf2f5ac"
+    },
+    {
+      "path": "Sources/Winglight/Resources/Models/a21n-pw-acf.mesh",
+      "bytes": 48870720,
+      "sha256": "5b5bd6cf8b7f14e8c9c5dad7011c874064dc8477cd8c04cc4a864b22a531afc9"
+    },
+    {
       "path": "Sources/Winglight/Resources/Models/a21n-pw.bvh",
       "bytes": 11724196,
       "sha256": "ee2e9224d44b798d4bc2197dfa2f48cb271f46bff6e16b96c941f373366f7e65"
@@ -2872,6 +2987,16 @@
       "path": "Sources/Winglight/Resources/Models/a21n-pw.mesh",
       "bytes": 48548160,
       "sha256": "a0e2e91e0bda6e51aca846dbc5ffa0fd3fdb58a4c320288d981edf1afba5d07a"
+    },
+    {
+      "path": "Sources/Winglight/Resources/Models/a223-pw1500g.bvh",
+      "bytes": 8014144,
+      "sha256": "94778c880658323c8302a539ebcb9ca563f9a176fb35e3b8b7607cc8edd9b244"
+    },
+    {
+      "path": "Sources/Winglight/Resources/Models/a223-pw1500g.mesh",
+      "bytes": 28761216,
+      "sha256": "6f73c5af46c8af81ea7adfb4a47c7090d6802da641456070e3bdb0fc4fb84c95"
     },
     {
       "path": "Sources/Winglight/Resources/Models/a321-cfm-sl.bvh",
@@ -2999,6 +3124,16 @@
       "sha256": "1390fa144422be6ddf5a44dc4c97058bc1251e23b8244ff466742e37acdfdaf9"
     },
     {
+      "path": "Sources/Winglight/Resources/Models/a388-trent900.bvh",
+      "bytes": 12012592,
+      "sha256": "a6dbd4a2e7ca04effc444eb726685fb2a07d272ef28326f74ef6f17a616fc80b"
+    },
+    {
+      "path": "Sources/Winglight/Resources/Models/a388-trent900.mesh",
+      "bytes": 50086272,
+      "sha256": "11861c26a0efc00ac2f5749cdd8ce7424a76176880d8ee888f6adcf768c56fb5"
+    },
+    {
       "path": "Sources/Winglight/Resources/Models/airbus-windows.png",
       "bytes": 79047,
       "sha256": "5b1098e47571d481df48cc035905b5585dc2f1f863aca556e52349cf688f897c"
@@ -3012,6 +3147,31 @@
       "path": "Sources/Winglight/Resources/Models/airbus.mesh",
       "bytes": 136828416,
       "sha256": "c513dede3b76712e674f90d2fdf29966eee3bea0c68ea9f5ef56e613aea5df0b"
+    },
+    {
+      "path": "Sources/Winglight/Resources/Models/at76-pw127.bvh",
+      "bytes": 5529536,
+      "sha256": "408660064a00c5495b61a6e74cffede71ec7ad345702a611927939cc2dac48c2"
+    },
+    {
+      "path": "Sources/Winglight/Resources/Models/at76-pw127.mesh",
+      "bytes": 22500480,
+      "sha256": "d49f546cc3b27283a226239404044c606722295356e3358e2aa33648af3a3629"
+    },
+    {
+      "path": "Sources/Winglight/Resources/Models/b38m-leap-voz-windows.png",
+      "bytes": 25093,
+      "sha256": "5a5b5836ad4f1626d1a1bfe9b339aa070dc2c1124054b8833abbeeadd052846c"
+    },
+    {
+      "path": "Sources/Winglight/Resources/Models/b38m-leap-voz.bvh",
+      "bytes": 25058796,
+      "sha256": "299de58d2ac5e6d925efe6d97a64e7b5f9943b99373d59adaecaba4bb5207fe7"
+    },
+    {
+      "path": "Sources/Winglight/Resources/Models/b38m-leap-voz.mesh",
+      "bytes": 102221760,
+      "sha256": "3692f9afe6e48c856b4e485ad0c5782168049d76dcc007b7d21bc1f06f0c2ee2"
     },
     {
       "path": "Sources/Winglight/Resources/Models/b38m-leap-windows.png",
@@ -3072,6 +3232,16 @@
       "path": "Sources/Winglight/Resources/Models/b763-cf6.mesh",
       "bytes": 22495680,
       "sha256": "3e958ccadfce3df934cf65432bf03afb2fc39f1855ad67dc8355707a5b680117"
+    },
+    {
+      "path": "Sources/Winglight/Resources/Models/b763f-cf6.bvh",
+      "bytes": 5528636,
+      "sha256": "21a312098144a268ff4b3931dabe8a96de74b1c115e210af989f407b40dd1981"
+    },
+    {
+      "path": "Sources/Winglight/Resources/Models/b763f-cf6.mesh",
+      "bytes": 22495680,
+      "sha256": "60d28fe999dbcb3795b6cb4417a7f1e0773867d92f6e31dd9a9857c35cef635d"
     },
     {
       "path": "Sources/Winglight/Resources/Models/b77w-ge90.bvh",
@@ -3169,6 +3339,26 @@
       "sha256": "adf92266965218d95d1f775c5e216a053e5b4cc53d8684596b5305caf165c8ca"
     },
     {
+      "path": "Sources/Winglight/Resources/Models/dh8c-pw123.bvh",
+      "bytes": 5100992,
+      "sha256": "455006d7a6c658456caa81962113e2a3dfcec26b04dd8cae448f0f6d1ad87f58"
+    },
+    {
+      "path": "Sources/Winglight/Resources/Models/dh8c-pw123.mesh",
+      "bytes": 20214912,
+      "sha256": "c97333eb3b0fa6f5c0ef89425442dcfc2e1182278885c163b9e14cf097782c82"
+    },
+    {
+      "path": "Sources/Winglight/Resources/Models/dh8d-pw150.bvh",
+      "bytes": 5322176,
+      "sha256": "692de16020d673c7eb73e39bb2aa68af10db0000d3a9da6ae2110a23a57e9ad0"
+    },
+    {
+      "path": "Sources/Winglight/Resources/Models/dh8d-pw150.mesh",
+      "bytes": 21394560,
+      "sha256": "e10da749bfc5462bc3fa9b3d86d3aa1776b70b42581d5af495838ae7e637629f"
+    },
+    {
       "path": "Sources/Winglight/Resources/Models/e190-cf34.bvh",
       "bytes": 13857064,
       "sha256": "a97be2c4595864efc0466d2a7f1379a9fd9c4fcf703b0716a078b29bedee1af3"
@@ -3177,6 +3367,16 @@
       "path": "Sources/Winglight/Resources/Models/e190-cf34.mesh",
       "bytes": 53308416,
       "sha256": "b150aab982ed9401495bd79f60d5e21042ab151d0eb54e35771abe623e738de0"
+    },
+    {
+      "path": "Sources/Winglight/Resources/Models/sf34-ct7.bvh",
+      "bytes": 5180480,
+      "sha256": "cfdca992a78cc6a5d714e6f54260feae32ba8bc9b1b98800ac0ab074f6325f13"
+    },
+    {
+      "path": "Sources/Winglight/Resources/Models/sf34-ct7.mesh",
+      "bytes": 20638848,
+      "sha256": "52dab292853378b8caf82d8f8ef17cb6d07522c85344207de980da76138b011c"
     },
     {
       "path": "Sources/Winglight/Resources/Textures/AirChina-A320.png",
@@ -3247,8 +3447,8 @@
     },
     {
       "path": "THIRD_PARTY.md",
-      "bytes": 9983,
-      "sha256": "935eb3e4a55204c7c8412d92af20ba8f89268bd3bea319d0242914070b0aa903"
+      "bytes": 10740,
+      "sha256": "fedaf6774dc881a6ecb929be2f9d3f4640dc33590f582a8d2e1b0b79a0b49ea8"
     },
     {
       "path": "ThirdParty/Expansion/a20n/A320neo-CFM.xml",
@@ -3614,6 +3814,11 @@
       "path": "ThirdParty/Expansion/japan/NOTES.md",
       "bytes": 1863,
       "sha256": "747967257b5da719d16f32dfa357e49bfd936627d777662a2ffb12bf6b3abd8e"
+    },
+    {
+      "path": "ThirdParty/Expansion/oceania/NOTES.md",
+      "bytes": 4892,
+      "sha256": "ce4168b584de31a066f7cf2e4d8f5eca8aa0f8527c1b8f43586dfd67173e88dc"
     },
     {
       "path": "ThirdParty/Expansion/paint_a320neo/NOTES.md",
@@ -3997,13 +4202,13 @@
     },
     {
       "path": "docs/EXPANSION_FLEETS.md",
-      "bytes": 8787,
-      "sha256": "1f1d652973a86b0b38a9f96c1178ecf155bb3f863b483facc07b74beaa3bda21"
+      "bytes": 9171,
+      "sha256": "94d033fff75cfeb66f0c1a717d36b2413edfd9ee5a1301a9b1cd7b68d5e55c0e"
     },
     {
       "path": "docs/EXPANSION_RIGHTS.md",
-      "bytes": 8089,
-      "sha256": "e0e3bf5fe9b8ec5a56c33fcf08f79b2dab9d7f549b9be2c992e1013b594a0a76"
+      "bytes": 8520,
+      "sha256": "3f9b68e77262d42ecc94c2f3fafe2d44252e49402cb706c35f1d265eacf904f5"
     }
   ]
 }

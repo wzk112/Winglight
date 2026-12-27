@@ -20,11 +20,11 @@ set `SIGNING_IDENTITY`. Stable signing helps retain location permission identity
 Offline restoration:
 
 ```sh
-python3 scripts/assets.py fetch --archive /path/to/Winglight-1.7.0-assets.tar.gz
+python3 scripts/assets.py fetch --archive /path/to/Winglight-1.9.0-assets.tar.gz
 python3 scripts/assets.py verify
 ```
 
-Git tracks sources and metadata; the resource archive contains 636 large/binary
+Git tracks sources and metadata; the resource archive contains 685 large/binary
 files including meshes, BVHs, textures, original Air China XCF and GeoFS WebPs.
 It also includes the project and upstream license/attribution texts; fetch keeps
 those copies in `.build/downloads/legal` without overwriting tracked documents.
@@ -32,7 +32,7 @@ It complements the corresponding repository source; it is not standalone source.
 
 ## Asset regeneration
 
-For 1.7.0, restore the complete resource pack and follow [the expansion
+For 1.9.0, restore the complete resource pack and follow [the expansion
 instructions](../scripts/expansion/README.md) for model generation, paint
 conversion, GLB export and validation. Use `--audit-catalog` with
 `--audit-softbox` to reduce fuselage glare in catalog previews.
@@ -90,10 +90,9 @@ license texts in `Contents/Resources/Legal`. Preserve GPL corresponding source,
 conversion instructions, artist credits and original grants for distributed versions.
 See [THIRD_PARTY.md](../THIRD_PARTY.md).
 
-The 1.7.0 Apple Silicon application ZIP contains the signed `Winglight.app`,
-installation/release notes, notices and `SOURCE.txt`. Its source is the exact
-release commit at `v1.7.0`, complemented by the complete 1.7.0 resource archive.
-`SHA256SUMS.txt` identifies the application, GLB, source and resource downloads.
+The 1.9.0 Apple Silicon ZIP contains the signed `Winglight.app` and bundled notices.
+Its source is the release commit at `v1.9.0` and the matching resource archive.
+`SHA256SUMS.txt` identifies the application, GLB and resource downloads.
 Apple Development signing is separate from Developer ID notarization; this build
 has not been notarized. Validate the extracted archive, then download the public
 assets and verify hashes, signature and rendered output before reporting completion.

@@ -79,7 +79,7 @@ def check_assembly(model):
         magic, n, triangles, version = struct.unpack("<4s3I", f.read(16))
         require(magic == b"WBVH" and n and triangles == meta["triangles"] and version == 1, model+" BVH")
     require(set("nav strobe upper lower landing logo tail logoTarget".split()) <= set(meta["lights"]), model+" lights")
-    if model.startswith(("b744-", "b748-")):
+    if model.startswith(("b744-", "b748-", "a388-")):
         require(all(len(meta[k]) == 4 for k in EXTRA), model+" rotors")
     return meta
 
@@ -148,7 +148,7 @@ def main():
     source.add_argument("--catalog",type=Path,help="Read an already consolidated expansion.json")
     args = p.parse_args()
     base = [r for r in load(CAT) if pair(r) not in PAIRS]
-    original_count = sum(r.get("provenance") != "ThirdParty/Expansion/japan/NOTES.md" for r in base)
+    original_count = sum(r.get("provenance") not in ("ThirdParty/Expansion/japan/NOTES.md", "ThirdParty/Expansion/oceania/NOTES.md") for r in base)
     require(original_count == 309, "Unexpected base livery count, refusing to overwrite")
     original = {r.get("model",r["aircraft"]) for r in base}
     core = [r for r in load(CORE) if r["id"] in original]

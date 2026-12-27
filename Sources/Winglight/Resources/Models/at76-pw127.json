@@ -1,0 +1,802 @@
+{
+  "aircraft": "at76",
+  "family": "at76",
+  "objects": [
+    {
+      "name": "Hull-0",
+      "triangles": 54720
+    },
+    {
+      "name": "Frame-1",
+      "triangles": 224
+    },
+    {
+      "name": "Windscreen-2",
+      "triangles": 224
+    },
+    {
+      "name": "Frame-3",
+      "triangles": 224
+    },
+    {
+      "name": "Windscreen-4",
+      "triangles": 224
+    },
+    {
+      "name": "Frame-5",
+      "triangles": 224
+    },
+    {
+      "name": "Windscreen-6",
+      "triangles": 224
+    },
+    {
+      "name": "Frame-7",
+      "triangles": 96
+    },
+    {
+      "name": "Pane-8",
+      "triangles": 96
+    },
+    {
+      "name": "Frame-9",
+      "triangles": 96
+    },
+    {
+      "name": "Pane-10",
+      "triangles": 96
+    },
+    {
+      "name": "Frame-11",
+      "triangles": 96
+    },
+    {
+      "name": "Pane-12",
+      "triangles": 96
+    },
+    {
+      "name": "Frame-13",
+      "triangles": 96
+    },
+    {
+      "name": "Pane-14",
+      "triangles": 96
+    },
+    {
+      "name": "Frame-15",
+      "triangles": 96
+    },
+    {
+      "name": "Pane-16",
+      "triangles": 96
+    },
+    {
+      "name": "Frame-17",
+      "triangles": 96
+    },
+    {
+      "name": "Pane-18",
+      "triangles": 96
+    },
+    {
+      "name": "Frame-19",
+      "triangles": 96
+    },
+    {
+      "name": "Pane-20",
+      "triangles": 96
+    },
+    {
+      "name": "Frame-21",
+      "triangles": 96
+    },
+    {
+      "name": "Pane-22",
+      "triangles": 96
+    },
+    {
+      "name": "Frame-23",
+      "triangles": 96
+    },
+    {
+      "name": "Pane-24",
+      "triangles": 96
+    },
+    {
+      "name": "Frame-25",
+      "triangles": 96
+    },
+    {
+      "name": "Pane-26",
+      "triangles": 96
+    },
+    {
+      "name": "Frame-27",
+      "triangles": 96
+    },
+    {
+      "name": "Pane-28",
+      "triangles": 96
+    },
+    {
+      "name": "Frame-29",
+      "triangles": 96
+    },
+    {
+      "name": "Pane-30",
+      "triangles": 96
+    },
+    {
+      "name": "Frame-31",
+      "triangles": 96
+    },
+    {
+      "name": "Pane-32",
+      "triangles": 96
+    },
+    {
+      "name": "Frame-33",
+      "triangles": 96
+    },
+    {
+      "name": "Pane-34",
+      "triangles": 96
+    },
+    {
+      "name": "Frame-35",
+      "triangles": 96
+    },
+    {
+      "name": "Pane-36",
+      "triangles": 96
+    },
+    {
+      "name": "Frame-37",
+      "triangles": 96
+    },
+    {
+      "name": "Pane-38",
+      "triangles": 96
+    },
+    {
+      "name": "Frame-39",
+      "triangles": 96
+    },
+    {
+      "name": "Pane-40",
+      "triangles": 96
+    },
+    {
+      "name": "Frame-41",
+      "triangles": 96
+    },
+    {
+      "name": "Pane-42",
+      "triangles": 96
+    },
+    {
+      "name": "Frame-43",
+      "triangles": 96
+    },
+    {
+      "name": "Pane-44",
+      "triangles": 96
+    },
+    {
+      "name": "Frame-45",
+      "triangles": 224
+    },
+    {
+      "name": "Windscreen-46",
+      "triangles": 224
+    },
+    {
+      "name": "Frame-47",
+      "triangles": 224
+    },
+    {
+      "name": "Windscreen-48",
+      "triangles": 224
+    },
+    {
+      "name": "Frame-49",
+      "triangles": 224
+    },
+    {
+      "name": "Windscreen-50",
+      "triangles": 224
+    },
+    {
+      "name": "Frame-51",
+      "triangles": 96
+    },
+    {
+      "name": "Pane-52",
+      "triangles": 96
+    },
+    {
+      "name": "Frame-53",
+      "triangles": 96
+    },
+    {
+      "name": "Pane-54",
+      "triangles": 96
+    },
+    {
+      "name": "Frame-55",
+      "triangles": 96
+    },
+    {
+      "name": "Pane-56",
+      "triangles": 96
+    },
+    {
+      "name": "Frame-57",
+      "triangles": 96
+    },
+    {
+      "name": "Pane-58",
+      "triangles": 96
+    },
+    {
+      "name": "Frame-59",
+      "triangles": 96
+    },
+    {
+      "name": "Pane-60",
+      "triangles": 96
+    },
+    {
+      "name": "Frame-61",
+      "triangles": 96
+    },
+    {
+      "name": "Pane-62",
+      "triangles": 96
+    },
+    {
+      "name": "Frame-63",
+      "triangles": 96
+    },
+    {
+      "name": "Pane-64",
+      "triangles": 96
+    },
+    {
+      "name": "Frame-65",
+      "triangles": 96
+    },
+    {
+      "name": "Pane-66",
+      "triangles": 96
+    },
+    {
+      "name": "Frame-67",
+      "triangles": 96
+    },
+    {
+      "name": "Pane-68",
+      "triangles": 96
+    },
+    {
+      "name": "Frame-69",
+      "triangles": 96
+    },
+    {
+      "name": "Pane-70",
+      "triangles": 96
+    },
+    {
+      "name": "Frame-71",
+      "triangles": 96
+    },
+    {
+      "name": "Pane-72",
+      "triangles": 96
+    },
+    {
+      "name": "Frame-73",
+      "triangles": 96
+    },
+    {
+      "name": "Pane-74",
+      "triangles": 96
+    },
+    {
+      "name": "Frame-75",
+      "triangles": 96
+    },
+    {
+      "name": "Pane-76",
+      "triangles": 96
+    },
+    {
+      "name": "Frame-77",
+      "triangles": 96
+    },
+    {
+      "name": "Pane-78",
+      "triangles": 96
+    },
+    {
+      "name": "Frame-79",
+      "triangles": 96
+    },
+    {
+      "name": "Pane-80",
+      "triangles": 96
+    },
+    {
+      "name": "Frame-81",
+      "triangles": 96
+    },
+    {
+      "name": "Pane-82",
+      "triangles": 96
+    },
+    {
+      "name": "Frame-83",
+      "triangles": 96
+    },
+    {
+      "name": "Pane-84",
+      "triangles": 96
+    },
+    {
+      "name": "Frame-85",
+      "triangles": 96
+    },
+    {
+      "name": "Pane-86",
+      "triangles": 96
+    },
+    {
+      "name": "Frame-87",
+      "triangles": 96
+    },
+    {
+      "name": "Pane-88",
+      "triangles": 96
+    },
+    {
+      "name": "Hull-89",
+      "triangles": 3264
+    },
+    {
+      "name": "Hull-90",
+      "triangles": 3264
+    },
+    {
+      "name": "Hull-91",
+      "triangles": 2400
+    },
+    {
+      "name": "Fin-92",
+      "triangles": 2132
+    },
+    {
+      "name": "Frame-93",
+      "triangles": 52
+    },
+    {
+      "name": "Fin-94",
+      "triangles": 2132
+    },
+    {
+      "name": "Frame-95",
+      "triangles": 52
+    },
+    {
+      "name": "Fin-96",
+      "triangles": 81
+    },
+    {
+      "name": "Fin-97",
+      "triangles": 81
+    },
+    {
+      "name": "Fin-98",
+      "triangles": 52
+    },
+    {
+      "name": "Wing-99",
+      "triangles": 2132
+    },
+    {
+      "name": "Frame-100",
+      "triangles": 52
+    },
+    {
+      "name": "Frame-101",
+      "triangles": 52
+    },
+    {
+      "name": "Wing-102",
+      "triangles": 2132
+    },
+    {
+      "name": "Frame-103",
+      "triangles": 52
+    },
+    {
+      "name": "Frame-104",
+      "triangles": 52
+    },
+    {
+      "name": "Wing-105",
+      "triangles": 81
+    },
+    {
+      "name": "Wing-106",
+      "triangles": 81
+    },
+    {
+      "name": "Wing-107",
+      "triangles": 52
+    },
+    {
+      "name": "Wing-108",
+      "triangles": 1968
+    },
+    {
+      "name": "Frame-109",
+      "triangles": 48
+    },
+    {
+      "name": "Frame-110",
+      "triangles": 48
+    },
+    {
+      "name": "Wing-111",
+      "triangles": 1968
+    },
+    {
+      "name": "Frame-112",
+      "triangles": 48
+    },
+    {
+      "name": "Frame-113",
+      "triangles": 48
+    },
+    {
+      "name": "Wing-114",
+      "triangles": 81
+    },
+    {
+      "name": "Wing-115",
+      "triangles": 81
+    },
+    {
+      "name": "Wing-116",
+      "triangles": 48
+    },
+    {
+      "name": "Frame-117",
+      "triangles": 792
+    },
+    {
+      "name": "Frame-118",
+      "triangles": 792
+    },
+    {
+      "name": "Frame-119",
+      "triangles": 792
+    },
+    {
+      "name": "Frame-120",
+      "triangles": 792
+    },
+    {
+      "name": "Wing-121",
+      "triangles": 2132
+    },
+    {
+      "name": "Frame-122",
+      "triangles": 52
+    },
+    {
+      "name": "Frame-123",
+      "triangles": 52
+    },
+    {
+      "name": "Wing-124",
+      "triangles": 2132
+    },
+    {
+      "name": "Frame-125",
+      "triangles": 52
+    },
+    {
+      "name": "Frame-126",
+      "triangles": 52
+    },
+    {
+      "name": "Wing-127",
+      "triangles": 81
+    },
+    {
+      "name": "Wing-128",
+      "triangles": 81
+    },
+    {
+      "name": "Wing-129",
+      "triangles": 52
+    },
+    {
+      "name": "Wing-130",
+      "triangles": 1968
+    },
+    {
+      "name": "Frame-131",
+      "triangles": 48
+    },
+    {
+      "name": "Frame-132",
+      "triangles": 48
+    },
+    {
+      "name": "Wing-133",
+      "triangles": 1968
+    },
+    {
+      "name": "Frame-134",
+      "triangles": 48
+    },
+    {
+      "name": "Frame-135",
+      "triangles": 48
+    },
+    {
+      "name": "Wing-136",
+      "triangles": 81
+    },
+    {
+      "name": "Wing-137",
+      "triangles": 81
+    },
+    {
+      "name": "Wing-138",
+      "triangles": 48
+    },
+    {
+      "name": "Frame-139",
+      "triangles": 792
+    },
+    {
+      "name": "Frame-140",
+      "triangles": 792
+    },
+    {
+      "name": "Frame-141",
+      "triangles": 792
+    },
+    {
+      "name": "Frame-142",
+      "triangles": 792
+    },
+    {
+      "name": "Engine-143",
+      "triangles": 768
+    },
+    {
+      "name": "Intake-144",
+      "triangles": 256
+    },
+    {
+      "name": "Engine-145",
+      "triangles": 128
+    },
+    {
+      "name": "Alloy-146",
+      "triangles": 192
+    },
+    {
+      "name": "Engine-147",
+      "triangles": 96
+    },
+    {
+      "name": "Alloy-148",
+      "triangles": 192
+    },
+    {
+      "name": "Engine-149",
+      "triangles": 96
+    },
+    {
+      "name": "Rotor-150",
+      "triangles": 828
+    },
+    {
+      "name": "Rotor-151",
+      "triangles": 36
+    },
+    {
+      "name": "Rotor-152",
+      "triangles": 828
+    },
+    {
+      "name": "Rotor-153",
+      "triangles": 36
+    },
+    {
+      "name": "Rotor-154",
+      "triangles": 828
+    },
+    {
+      "name": "Rotor-155",
+      "triangles": 36
+    },
+    {
+      "name": "Rotor-156",
+      "triangles": 828
+    },
+    {
+      "name": "Rotor-157",
+      "triangles": 36
+    },
+    {
+      "name": "Rotor-158",
+      "triangles": 828
+    },
+    {
+      "name": "Rotor-159",
+      "triangles": 36
+    },
+    {
+      "name": "Rotor-160",
+      "triangles": 828
+    },
+    {
+      "name": "Rotor-161",
+      "triangles": 36
+    },
+    {
+      "name": "Rotor-162",
+      "triangles": 384
+    },
+    {
+      "name": "Engine-163",
+      "triangles": 768
+    },
+    {
+      "name": "Intake-164",
+      "triangles": 256
+    },
+    {
+      "name": "Engine-165",
+      "triangles": 128
+    },
+    {
+      "name": "Alloy-166",
+      "triangles": 192
+    },
+    {
+      "name": "Engine-167",
+      "triangles": 96
+    },
+    {
+      "name": "Alloy-168",
+      "triangles": 192
+    },
+    {
+      "name": "Engine-169",
+      "triangles": 96
+    },
+    {
+      "name": "Rotor-170",
+      "triangles": 828
+    },
+    {
+      "name": "Rotor-171",
+      "triangles": 36
+    },
+    {
+      "name": "Rotor-172",
+      "triangles": 828
+    },
+    {
+      "name": "Rotor-173",
+      "triangles": 36
+    },
+    {
+      "name": "Rotor-174",
+      "triangles": 828
+    },
+    {
+      "name": "Rotor-175",
+      "triangles": 36
+    },
+    {
+      "name": "Rotor-176",
+      "triangles": 828
+    },
+    {
+      "name": "Rotor-177",
+      "triangles": 36
+    },
+    {
+      "name": "Rotor-178",
+      "triangles": 828
+    },
+    {
+      "name": "Rotor-179",
+      "triangles": 36
+    },
+    {
+      "name": "Rotor-180",
+      "triangles": 828
+    },
+    {
+      "name": "Rotor-181",
+      "triangles": 36
+    },
+    {
+      "name": "Rotor-182",
+      "triangles": 384
+    }
+  ],
+  "engine": "pw127",
+  "length": 27.17,
+  "span": 27.05,
+  "bodyWidth": 2.865,
+  "bodyCenterY": 0,
+  "tailSpan": 8.57,
+  "finHeight": 5.2700000000000005,
+  "engineXY": [
+    4.15,
+    0.4
+  ],
+  "lights": {
+    "nav": [
+      13.525,
+      1.62,
+      -2.370000000000001
+    ],
+    "strobe": [
+      13.525,
+      1.62,
+      -2.0930000000000013
+    ],
+    "upper": [
+      0,
+      1.48,
+      -5.3253200000000005
+    ],
+    "lower": [
+      0,
+      -1.485,
+      -3.6951200000000006
+    ],
+    "logo": [
+      2.2282,
+      4.997740321600001,
+      11.221927295999997
+    ],
+    "logoTarget": [
+      0,
+      3.4782000000000006,
+      10.0625
+    ],
+    "landing": [
+      2.03415,
+      1.22,
+      -3.1695490825688077
+    ],
+    "tail": [
+      0,
+      0.90405,
+      13.610000000000001
+    ]
+  },
+  "textureSlots": [
+    "paint",
+    "details"
+  ],
+  "rotorBlades": 6,
+  "groundClearance": 2.38,
+  "source": "scripts/expansion/oceania.py",
+  "id": "at76-pw127",
+  "triangles": 117190,
+  "vertices": 351570,
+  "sha256": "d49f546cc3b27283a226239404044c606722295356e3358e2aa33648af3a3629"
+}

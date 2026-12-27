@@ -5,7 +5,7 @@
     [--metal .build/expansion/metal] [--catalog outputs/Expansion/expansion.json]
 
 Output contains relative links only. No HTTP server, CDN or live model viewer
-is involved. The four source images for every aircraft come from CatalogAudit.
+is involved. The four flight views come from CatalogAudit. Parked GLBs also use a Blender preview.
 """
 from __future__ import annotations
 
@@ -22,12 +22,18 @@ from PIL import Image, ImageChops, ImageFilter
 ROOT = Path(__file__).resolve().parents[2]
 VIEWS = ('left', 'right', 'nose', 'tail')
 PLANES = {
+    'at76': 'ATR 72-600', 'dh8c': 'Dash 8-300 (Q300)', 'dh8d': 'Dash 8 Q400',
+    'sf34': 'Saab 340B', 'a223': 'A220-300', 'a388': 'A380-800', 'b763f': '767-300F',
+    'boeing': '737-800', 'b788': '787-8',
     'a20n': 'A320neo', 'a321': 'A321-200', 'a21n': 'A321neo',
     'a332': 'A330-200', 'a339': 'A330-900', 'a359': 'A350-900', 'a35k': 'A350-1000',
     'b38m': '737 MAX 8', 'b744': '747-400', 'b748': '747-8i',
     'b77w': '777-300ER', 'b789': '787-9', 'b78x': '787-10', 'e190': 'E190',
 }
 ENGINES = {
+    'at76-pw127': 'PW127', 'dh8c-pw123': 'PW123', 'dh8d-pw150': 'PW150', 'sf34-ct7': 'CT7',
+    'a223-pw1500g': 'PW1500G', 'a388-trent900': 'Trent 900', 'b763f-cf6': 'CF6-80C2',
+    'boeing': 'CFM56-7B', 'b788-genx': 'GEnx-1B',
     'a20n-pw': 'PW1100G', 'a20n-leap': 'LEAP-1A', 'a21n-pw': 'PW1100G',
     'a21n-leap': 'LEAP-1A', 'a321-cfm': 'CFM56-5B', 'a321-iae': 'V2500',
     'a332-rr': 'Trent 700', 'a332-pw': 'PW4000', 'a332-ge': 'CF6-80E1',
@@ -38,10 +44,11 @@ ENGINES = {
     'e190-cf34': 'CF34-10E',
 }
 VARIANTS = {
-    'a21n-leap-acf': 'ACF 舱门布局', 'a321-cfm-sl': '鲨鳍小翼',
+    'a21n-pw-acf': 'ACF 舱门布局', 'a21n-leap-acf': 'ACF 舱门布局', 'a321-cfm-sl': '鲨鳍小翼',
     'a321-cfm': '翼尖围栏',
 }
 ALIASES = {
+    'QLK': '澳航支线 QantasLink', 'RXA': 'Rex', 'VOZ': '维珍澳大利亚',
     'CCA': '国航', 'CES': '东航', 'CHH': '海航', 'CSN': '南航', 'CXA': '厦航',
     'DAL': '达美', 'JAL': '日航', 'BAW': '英航', 'UAL': '美联航', 'QFA': '澳航',
     'CPA': '国泰', 'ANA': '全日空', 'AAL': '美航', 'ANZ': '纽航', 'ALK': '斯航',
@@ -50,6 +57,8 @@ ALIASES = {
 DOCS = [
     ('README.md', '使用说明'), ('Docs/EXPANSION_RIGHTS.md', '许可与限制'),
     ('Docs/EXPANSION_FLEETS.md', '机队核对'), ('Docs/SOURCES.md', '素材来源'),
+    ('Legal/docs/EXPANSION_RIGHTS.md', '许可与限制'),
+    ('Legal/ThirdParty/Expansion/oceania/NOTES.md', '机队与来源'),
     ('Validation/', '检查记录'), ('expansion.json', '涂装数据'),
 ]
 
@@ -68,7 +77,7 @@ def read_glb(path, row):
     if bool(details.get('fictional')) != bool(row.get('fictional')):
         raise ValueError(f'Concept-livery flag differs: {path}')
     return dict(length=f"{details['lengthM']:.2f}", span=f"{details['spanM']:.2f}",
-                fans=details['fans'], tris=f"{details['triangles']:,}",
+                parked=bool(details.get('gearTriangles')), fans=details['fans'], tris=f"{details['triangles']:,}",
                 size=f'{length / 1e6:.1f} MB', images=len(doc['images']))
 
 
@@ -121,7 +130,9 @@ def build(root, metal, catalog):
             path = metal / f'{ident}-{view}.png'
             if not path.is_file():
                 raise FileNotFoundError(path)
-        maker = {'a': 'Airbus', 'b': 'Boeing', 'e': 'Embraer'}[aircraft[0]]
+        maker = {'a': 'Airbus', 'b': 'Boeing', 'e': 'Embraer', 's': 'Saab', 'd': 'De Havilland'}[aircraft[0]]
+        if aircraft == 'at76':
+            maker = 'ATR'
         model = row['model']
         engine = ENGINES.get(model)
         if not engine:
@@ -143,10 +154,14 @@ def build(root, metal, catalog):
     preview_dir = root / 'Preview'
     preview_dir.mkdir(exist_ok=True)
     for d in entries:
+        if d['parked']:
+            with Image.open(preview_dir / f"{d['id']}-parked.png") as image:
+                image.thumbnail((1000, 1000), Image.Resampling.LANCZOS)
+                image.convert('RGB').save(preview_dir / f"{d['id']}.jpg", quality=95, subsampling=0)
         for view in VIEWS:
             name = f"{d['id']}-{view}.png"
             dest = preview_dir / name
-            thumbnail = preview_dir / f"{d['id']}.jpg" if view == 'left' else None
+            thumbnail = preview_dir / f"{d['id']}.jpg" if view == 'left' and not d['parked'] else None
             preview(metal / name, dest, thumbnail)
 
     counts = Counter(d['aircraft'] for d in entries)
@@ -154,16 +169,29 @@ def build(root, metal, catalog):
                       for key, text in PLANES.items() if counts[key])
     docs = ''.join(f'<a href="{url}" target="_blank" rel="noopener">{label}</a>'
                    for url, label in DOCS if (root / url).exists())
-    unique = len({r['code'] for r in entries})
+    unique = len({r['title'] for r in entries})
     concepts = sum(d['concept'] for d in entries)
-    stats = f'{len(counts)} 款机型　{unique} 家航司　{len(entries)} 份模型'
+    stats = f'{len(counts)} 款机型　{unique} 个品牌　{len(entries)} 份模型'
     if concepts:
         stats += f'<span class="concepts">（含 {concepts} 款概念涂装）</span>'
     data = json.dumps(entries, ensure_ascii=False, separators=(',', ':')).replace('<', r'\u003c')
     page = (PAGE.replace('@@STATS@@', stats).replace('@@OPTIONS@@', options)
             .replace('@@DOCS@@', docs).replace('@@DATA@@', data))
+    parked = sum(d['parked'] for d in entries)
+    page = (page.replace('@@GUIDE@@', 'Blender 导入与许可' if parked else 'UE5 导入与许可')
+            .replace('@@VIEWS@@', '点开图片可查看 Blender 停机预览和 Winglight 的四个飞行视角。'
+                     if parked else '点击图片查看 Winglight 四向渲染。')
+            .replace('@@BLENDER@@', BLENDER_HELP if parked else '')
+            .replace('@@RENDER@@', '停机图来自 Blender，飞行图来自 Winglight 的 Metal 渲染。'
+                     if parked else '预览图来自 Winglight 的 Metal 渲染。'))
     (root / 'index.html').write_text(page, encoding='utf-8')
-    print(f'{root}/index.html • {len(entries)} GLB • {4 * len(entries)} rendered views')
+    print(f'{root}/index.html • {len(entries)} GLB • {4 * len(entries) + parked} rendered views')
+
+
+BLENDER_HELP = """
+   <li>在 Blender 中选择「文件 → 导入 → glTF 2.0」，选取 GLB。移动 Parked 根节点即可整机定位。
+   轮胎接地面为 Z = 0，机头朝 −Y。起落架为静态独立网格。</li>
+"""
 
 
 PAGE = r"""<!doctype html>
@@ -216,6 +244,7 @@ select{padding:0 27px 0 14px}
 #list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
 .entry{background:var(--page);border-radius:13px;overflow:hidden;box-shadow:0 1px 2px #0b28400a,0 0 0 1px var(--rule);display:flex;flex-direction:column}
 .preview{position:relative;display:block;width:100%;background:#aab6c2;overflow:hidden;aspect-ratio:2.48}
+.preview.parked{aspect-ratio:1250/680}
 .preview:focus-visible{outline-offset:-4px}
 .preview img{width:100%;height:100%;display:block;object-fit:cover}
 .expand{position:absolute;right:11px;bottom:10px;width:28px;height:28px;display:grid;place-items:center;background:#172839c7;color:white;border-radius:50%}
@@ -315,7 +344,7 @@ dd{font-weight:550;font-size:15px;font-variant-numeric:tabular-nums}
   <path fill="#b3e7f8" d="M20 4Q22 5 22 12v3l12 9v2l-12-4-1 8 4 4v1l-5-1-5 1v-1l4-4-1-8-12 4v-2l12-9v-3q0-7 2-8"/>
   <circle cx="6" cy="25" r="1.6" fill="#ff6f62"/><circle cx="34" cy="25" r="1.6" fill="#61e3b6"/>
  </svg>Winglight</div>
- <button class="guidebtn" type="button">UE5 导入与许可</button>
+ <button class="guidebtn" type="button">@@GUIDE@@</button>
 </header>
 <div class="line">
  <div><h1>航司与机型</h1><p class="muted">@@STATS@@</p></div>
@@ -326,7 +355,7 @@ dd{font-weight:550;font-size:15px;font-variant-numeric:tabular-nums}
  <svg width="15" height="15" aria-hidden="true" class="down" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m4 7 6 6 6-6"/></svg></label>
  </div>
 </div>
-<p class="alert">点击图片查看 Winglight 四向渲染。<strong>模型包含 GPL 素材，可能与 Epic 许可条款冲突。</strong> <button class="guidebtn" type="button">使用前查看限制</button></p>
+<p class="alert">@@VIEWS@@<strong>模型包含 GPL 素材，可能与 Epic 许可条款冲突。</strong> <button class="guidebtn" type="button">使用前查看限制</button></p>
 <noscript>请在浏览器中启用 JavaScript 以查看预览，或直接打开 GLB 文件夹。</noscript>
 <p id="matching" class="muted" role="status" hidden></p>
 <section id="list" aria-label="机型与涂装"></section>
@@ -359,6 +388,7 @@ dd{font-weight:550;font-size:15px;font-variant-numeric:tabular-nums}
    <button class="icon" id="close" type="button" aria-label="关闭预览"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><use href="#x"/></svg></button>
   </div>
   <div class="tabs" role="group" aria-label="查看角度">
+   <button data-view="parked" hidden>停机</button>
    <button data-view="left">左侧</button><button data-view="right">右侧</button>
    <button data-view="nose">左前</button><button data-view="tail">右后</button>
    <button data-view="compare">两侧对比</button>
@@ -376,16 +406,16 @@ dd{font-weight:550;font-size:15px;font-variant-numeric:tabular-nums}
 <dialog id="instructions" aria-labelledby="help">
  <div class="dialogpad">
   <div class="views">
-   <h2 id="help">UE5 导入与许可</h2>
+   <h2 id="help">@@GUIDE@@</h2>
    <button class="icon" type="button" aria-label="关闭说明"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><use href="#x"/></svg></button>
   </div>
   <p>Epic 将 GPL 列为不兼容许可。将这些模型与 Unreal Engine 结合使用可能违反许可条款。请在导入前核实相关授权，必要时取得独立许可。模型、涂装和航司标识的权利分别归相应权利人。</p>
-  <ol>
+  <ol>@@BLENDER@@
    <li>确认授权后，在 UE5 选择 <b>File → Import Into Level</b>，从 GLB 文件夹选取一份模型，指定独立的内容目录。</li>
    <li>使用 Interchange 导入静态网格、材质和纹理。保留原始法线，关闭合并网格以保留各个风扇的轴心。可用选项随引擎版本变化。</li>
    <li>导入缩放保持为 1。GLB 使用米，UE 默认使用厘米。用详情里的机长和翼展核对导入结果。</li>
   </ol>
-  <div class="muted">预览图来自 Winglight 的 Metal 渲染。GLB 是带内嵌贴图的静态外观模型，灯光、天气和风扇动画由应用提供。不同机型的预览比例各自适配画面。</div>
+  <div class="muted">@@RENDER@@GLB 是带内嵌贴图的静态外观模型，灯光、天气和风扇动画由应用提供。不同机型的预览比例各自适配画面。</div>
   <nav aria-label="许可及随附资料" style="margin-top:18px">@@DOCS@@</nav>
  </div>
 </dialog>
@@ -428,14 +458,16 @@ function openView(d){
     term.textContent=label;text.textContent=value;
     group.append(term,text);dl.append(group);
   }
-  setView("left");
+  $('[data-view="parked"]').hidden=!d.parked;
+  setView(d.parked?"parked":"left");
   detail.showModal();detail.scrollTop=0;
 }
 for(const d of rows){
   const card=$("#card").content.firstElementChild.cloneNode(true);
   const el=s=>card.querySelector(s);
+  el(".preview").classList.toggle("parked",d.parked);
   el("img").src="Preview/"+d.id+".jpg";
-  el(".preview").setAttribute("aria-label","查看 "+d.title+" "+d.plane+" 四向预览");
+  el(".preview").setAttribute("aria-label","查看 "+d.title+" "+d.plane+" 多角度预览");
   el(".preview").addEventListener("click",()=>openView(d));
   el("h2").textContent=d.title;
   el(".eng").textContent=d.english;
@@ -448,7 +480,7 @@ for(const d of rows){
   el(".get").setAttribute("aria-label","下载 "+d.title+" "+d.plane+" GLB");
   $("#list").append(card);
   const airframe=d.maker==="Boeing"?"B"+d.plane:d.plane;
-  entries.push({card,aircraft:d.aircraft,index:[d.id,d.aircraft,d.maker,d.plane,d.title,d.english,d.code,d.engine,d.aliases,d.variant,airframe].map(norm)});
+  entries.push({card,aircraft:d.aircraft,index:[d.id,d.aircraft,d.maker,d.plane,d.title,d.english,d.code,d.engine,d.aliases,d.variant,d.note,airframe].map(norm)});
 }
 function filter(){
   const type=$("#aircraft").value, tokens=$("#search").value.trim().split(/\s+/).map(norm);

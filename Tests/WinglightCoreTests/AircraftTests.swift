@@ -13,7 +13,9 @@ final class AircraftTests: XCTestCase {
             ("A320", .airbus), ("A320neo", .a20n), ("A321-200", .a321), ("A321neo", .a21n),
             ("A330neo", .a339), ("A350-1000", .a35k), ("737-800", .boeing), ("738", .boeing),
             ("737-8", .b38m), ("7M8", .b38m), ("B737 MAX 8", .b38m), ("747-400", .b744),
-            ("747-8i", .b748), ("77W", .b77w), ("ERJ-190", .e190)
+            ("747-8i", .b748), ("77W", .b77w), ("ERJ-190", .e190),
+            ("ATR72-600", .at76), ("Q300", .dh8c), ("Q400", .dh8d), ("DHC-8-300", .dh8c),
+            ("Saab 340", .sf34), ("A220", .a223), ("A380", .a388), ("B767-300F", .b763f)
         ]
         for (key, aircraft) in aliases {
             XCTAssertEqual(Aircraft.parse(key), aircraft, key)
@@ -39,12 +41,12 @@ final class AircraftTests: XCTestCase {
         }
     }
 
-    func test747HasTwoMirroredPairsOfDistinctFanAxes() throws {
+    func testFourEngineAircraftHaveTwoMirroredPairsOfDistinctFanAxes() throws {
         let catalog = AircraftGeometry.catalog
-        for aircraft in [Aircraft.b744, .b748] {
+        for aircraft in [Aircraft.b744, .b748, .a388] {
             XCTAssertNotNil(catalog[aircraft.defaultAsset], aircraft.title)
         }
-        for (id, geometry) in catalog where id.hasPrefix("b744-") || id.hasPrefix("b748-") {
+        for (id, geometry) in catalog where id.hasPrefix("b744-") || id.hasPrefix("b748-") || id.hasPrefix("a388-") {
             let centers = try XCTUnwrap(geometry.engineCenters, id)
             let fanZ = try XCTUnwrap(geometry.engineZ, id)
             guard centers.count == 4, centers.allSatisfy({ $0.count == 2 && $0.allSatisfy(\.isFinite) }),
@@ -67,7 +69,8 @@ final class AircraftTests: XCTestCase {
             }
             XCTAssertGreaterThan(axes[3].z, axes[2].z, "Outboard fan must sit aft of inboard fan on \(id)")
             // Inboard / outboard stations, measured from the centreline in metres.
-            let stations = id.hasPrefix("b744-") ? [11.68, 21.00] : [11.93, 21.18]
+            let stations = id.hasPrefix("a388-") ? [13.32,25.77] :
+                (id.hasPrefix("b744-") ? [11.68, 21.00] : [11.93, 21.18])
             XCTAssertEqual(axes[2].x, stations[0], accuracy: 0.05, id)
             XCTAssertEqual(axes[3].x, stations[1], accuracy: 0.05, id)
             for component in [0, 1] {

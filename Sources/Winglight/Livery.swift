@@ -66,7 +66,8 @@ struct Livery: Codable, Identifiable, Hashable {
         "UAL":"美联航 美国联合航空","JAL":"日航","ANA":"全日空","KAL":"大韩 韩航","KLM":"荷航","SWR":"瑞航",
         "CPA":"国泰","CEB":"宿务 宿雾太平洋","AAL":"美航 美国航空","ANZ":"纽航 新西兰航空",
         "CSH":"上航 上海航空","AMX":"墨航 墨西哥航空","WJA":"西捷","APJ":"乐桃 桃子航空",
-        "JST":"捷星","JTA":"日本越洋","ALK":"斯航 斯里兰卡"
+        "QLK":"澳航支线 澳洲航空 QantasLink","RXA":"雷克斯 区域快线 Rex","TMN":"塔斯曼货运",
+        "VOZ":"维珍澳洲 维珍澳大利亚","FDX":"联邦快递","JST":"捷星","JTA":"日本越洋","ALK":"斯航 斯里兰卡"
     ]
     func matches(_ query: String) -> Bool {
         let q=query.trimmingCharacters(in:.whitespacesAndNewlines)

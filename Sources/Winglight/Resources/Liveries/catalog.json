@@ -23894,5 +23894,853 @@
     ],
     "credit": "StarFlyer artwork · legoboyvdlp/A320-family contributors",
     "provenance": "ThirdParty/Expansion/japan/NOTES.md"
+  },
+  {
+    "id": "at76-pw127-ANZ",
+    "aircraft": "at76",
+    "code": "ANZ",
+    "model": "at76-pw127",
+    "title": "新西兰航空",
+    "english": "Air New Zealand (ZK-MVA)",
+    "region": "大洋洲",
+    "resolution": 4096,
+    "textureSize": [
+      4096,
+      4096
+    ],
+    "texture": "oc-at76-pw127-ANZ-0.png",
+    "textures": [
+      "oc-at76-pw127-ANZ-0.png",
+      "oc-prop-details.png"
+    ],
+    "engineTexture": null,
+    "special": false,
+    "note": "ATR 72-600 · 六叶桨 · 机场场景外观近似",
+    "credit": "Winglight · sriemmanuel787 / FG-Liveries",
+    "sources": [
+      {
+        "file": "oc-at76-pw127-ANZ-0.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 447460,
+        "sha256": "253a035a4331080f27a6cbcaca2f221a7608a4a8818b986b19fca6e2589a1e29",
+        "recipe": "scripts/expansion/paint_oceania.py"
+      },
+      {
+        "file": "oc-prop-details.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 23412,
+        "sha256": "218d81355db50071a762cf63658eb1db128e10a9808d68c444762224bf80e943",
+        "recipe": "scripts/expansion/paint_oceania.py"
+      }
+    ],
+    "provenance": "ThirdParty/Expansion/oceania/NOTES.md"
+  },
+  {
+    "id": "dh8c-pw123-ANZ",
+    "aircraft": "dh8c",
+    "code": "ANZ",
+    "model": "dh8c-pw123",
+    "title": "新西兰航空",
+    "english": "Air New Zealand (ZK-NEA)",
+    "region": "大洋洲",
+    "resolution": 4096,
+    "textureSize": [
+      4096,
+      4096
+    ],
+    "texture": "oc-dh8c-pw123-ANZ-0.png",
+    "textures": [
+      "oc-dh8c-pw123-ANZ-0.png",
+      "oc-prop-details.png"
+    ],
+    "engineTexture": null,
+    "special": false,
+    "note": "Q300 · 四叶桨 · 机场场景外观近似",
+    "credit": "Winglight · sriemmanuel787 / FG-Liveries",
+    "sources": [
+      {
+        "file": "oc-dh8c-pw123-ANZ-0.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 466675,
+        "sha256": "9cca67b1009b9dccfd0696e404fd6459b1339347e9faa924843afb3f344bfa70",
+        "recipe": "scripts/expansion/paint_oceania.py"
+      },
+      {
+        "file": "oc-prop-details.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 23412,
+        "sha256": "218d81355db50071a762cf63658eb1db128e10a9808d68c444762224bf80e943",
+        "recipe": "scripts/expansion/paint_oceania.py"
+      }
+    ],
+    "provenance": "ThirdParty/Expansion/oceania/NOTES.md"
+  },
+  {
+    "id": "a388-trent900-QFA",
+    "aircraft": "a388",
+    "code": "QFA",
+    "model": "a388-trent900",
+    "title": "澳洲航空",
+    "english": "Qantas (VH-OQA)",
+    "region": "大洋洲",
+    "resolution": 4096,
+    "textureSize": [
+      4096,
+      4096
+    ],
+    "texture": "oc-a388-trent900-QFA-0.png",
+    "textures": [
+      "oc-a388-trent900-QFA-0.png",
+      "oc-jet-details.png"
+    ],
+    "engineTexture": null,
+    "special": false,
+    "note": "A380-800 · Trent 900 · 机场场景外观近似",
+    "credit": "Winglight · sriemmanuel787 / FG-Liveries",
+    "sources": [
+      {
+        "file": "oc-a388-trent900-QFA-0.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 262452,
+        "sha256": "f507ee5d73414884a3ddc77079b808f66eb4ace97c873a4503c552c1112b83f0",
+        "recipe": "scripts/expansion/paint_oceania.py"
+      },
+      {
+        "file": "oc-jet-details.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 23549,
+        "sha256": "fcfbfc9a680748072d2d586fc00682a406a06604e77e0cc5610e6142baa57ef7",
+        "recipe": "scripts/expansion/paint_oceania.py"
+      }
+    ],
+    "provenance": "ThirdParty/Expansion/oceania/NOTES.md"
+  },
+  {
+    "id": "a388-trent900-UAE",
+    "aircraft": "a388",
+    "code": "UAE",
+    "model": "a388-trent900",
+    "title": "阿联酋航空",
+    "english": "Emirates (A6-EVA)",
+    "region": "亚洲与中东",
+    "resolution": 4096,
+    "textureSize": [
+      4096,
+      4096
+    ],
+    "texture": "oc-a388-trent900-UAE-0.png",
+    "textures": [
+      "oc-a388-trent900-UAE-0.png",
+      "oc-jet-details.png"
+    ],
+    "engineTexture": null,
+    "special": false,
+    "note": "A380-800 · Trent 900 · 机场场景外观近似",
+    "credit": "Winglight · franck-vmd / Boeing-777-Flightgear",
+    "sources": [
+      {
+        "file": "oc-a388-trent900-UAE-0.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 289263,
+        "sha256": "e549ff9b07d81f0595814328c1dbfec82012136050001506faac7313f74ff404",
+        "recipe": "scripts/expansion/paint_oceania.py"
+      },
+      {
+        "file": "oc-jet-details.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 23549,
+        "sha256": "fcfbfc9a680748072d2d586fc00682a406a06604e77e0cc5610e6142baa57ef7",
+        "recipe": "scripts/expansion/paint_oceania.py"
+      }
+    ],
+    "provenance": "ThirdParty/Expansion/oceania/NOTES.md"
+  },
+  {
+    "id": "dh8d-pw150-QLK",
+    "aircraft": "dh8d",
+    "code": "QLK",
+    "model": "dh8d-pw150",
+    "title": "澳航支线",
+    "english": "QantasLink (VH-QOA)",
+    "region": "大洋洲",
+    "resolution": 4096,
+    "textureSize": [
+      4096,
+      4096
+    ],
+    "texture": "oc-dh8d-pw150-QLK-0.png",
+    "textures": [
+      "oc-dh8d-pw150-QLK-0.png",
+      "oc-prop-details.png"
+    ],
+    "engineTexture": null,
+    "special": false,
+    "note": "Q400 · 六叶桨 · 机场场景外观近似",
+    "credit": "Winglight · sriemmanuel787 / FG-Liveries",
+    "sources": [
+      {
+        "file": "oc-dh8d-pw150-QLK-0.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 213761,
+        "sha256": "eb72638110af21a90402e54874664639c4dc2e84829042c36f249bf7e01b7774",
+        "recipe": "scripts/expansion/paint_oceania.py"
+      },
+      {
+        "file": "oc-prop-details.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 23412,
+        "sha256": "218d81355db50071a762cf63658eb1db128e10a9808d68c444762224bf80e943",
+        "recipe": "scripts/expansion/paint_oceania.py"
+      }
+    ],
+    "provenance": "ThirdParty/Expansion/oceania/NOTES.md"
+  },
+  {
+    "id": "sf34-ct7-RXA",
+    "aircraft": "sf34",
+    "code": "RXA",
+    "model": "sf34-ct7",
+    "title": "雷克斯航空",
+    "english": "Rex Regional Express (VH-ZLA)",
+    "region": "大洋洲",
+    "resolution": 4096,
+    "textureSize": [
+      4096,
+      4096
+    ],
+    "texture": "oc-sf34-ct7-RXA-0.png",
+    "textures": [
+      "oc-sf34-ct7-RXA-0.png",
+      "oc-prop-details.png"
+    ],
+    "engineTexture": null,
+    "special": false,
+    "note": "Saab 340B · 四叶桨 · 机场场景外观近似",
+    "credit": "Winglight · Oceania series",
+    "sources": [
+      {
+        "file": "oc-sf34-ct7-RXA-0.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 320601,
+        "sha256": "72f0257f0e1133c2c91942779e7c2298e2a844a62df2d84a74e2b61eceae6d2f",
+        "recipe": "scripts/expansion/paint_oceania.py"
+      },
+      {
+        "file": "oc-prop-details.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 23412,
+        "sha256": "218d81355db50071a762cf63658eb1db128e10a9808d68c444762224bf80e943",
+        "recipe": "scripts/expansion/paint_oceania.py"
+      }
+    ],
+    "provenance": "ThirdParty/Expansion/oceania/NOTES.md"
+  },
+  {
+    "id": "b763f-cf6-DHL",
+    "aircraft": "b763f",
+    "code": "DHL",
+    "model": "b763f-cf6",
+    "title": "敦豪快递",
+    "english": "DHL Express",
+    "region": "欧洲",
+    "resolution": 4096,
+    "textureSize": [
+      4096,
+      4096
+    ],
+    "texture": "oc-b763f-cf6-DHL-0.png",
+    "textures": [
+      "oc-b763f-cf6-DHL-0.png",
+      "ex-b763-wings.png"
+    ],
+    "engineTexture": null,
+    "special": false,
+    "note": "767-300F · DHL 黄红涂装 · 机场场景外观近似",
+    "credit": "Winglight · Oceania series · FGMEMBERS / 767-300",
+    "sources": [
+      {
+        "file": "oc-b763f-cf6-DHL-0.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 170121,
+        "sha256": "58d2b8e32ace541a00ff7953a97367fcd78028f995c0633926bf4e66a2bc29f9",
+        "recipe": "scripts/expansion/paint_oceania.py"
+      },
+      {
+        "file": "ex-b763-wings.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 3135880,
+        "sha256": "d16bc45436373f55f21af540105fec68f09d5730352efcfa29e17939d24dcd78",
+        "url": "https://raw.githubusercontent.com/FGMEMBERS/767-300/2afcefc662fa815fd3a369d23433dddd337e646c/Models/Wings.png"
+      }
+    ],
+    "provenance": "ThirdParty/Expansion/oceania/NOTES.md"
+  },
+  {
+    "id": "b763f-cf6-QFA",
+    "aircraft": "b763f",
+    "code": "QFA",
+    "model": "b763f-cf6",
+    "title": "澳航货运",
+    "english": "Qantas Freight (VH-EFR)",
+    "region": "大洋洲",
+    "resolution": 4096,
+    "textureSize": [
+      4096,
+      4096
+    ],
+    "texture": "oc-b763f-cf6-QFA-0.png",
+    "textures": [
+      "oc-b763f-cf6-QFA-0.png",
+      "ex-b763-wings.png"
+    ],
+    "engineTexture": null,
+    "special": false,
+    "note": "767-300F · 澳航货运 · 历史涂装 · 机场场景外观近似",
+    "credit": "Winglight · sriemmanuel787 / FG-Liveries · FGMEMBERS / 767-300",
+    "sources": [
+      {
+        "file": "oc-b763f-cf6-QFA-0.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 235159,
+        "sha256": "bb7c3b9217c157b5de01a4a8f39a363ce7056456c0689c0495308862ce5f8df6",
+        "recipe": "scripts/expansion/paint_oceania.py"
+      },
+      {
+        "file": "ex-b763-wings.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 3135880,
+        "sha256": "d16bc45436373f55f21af540105fec68f09d5730352efcfa29e17939d24dcd78",
+        "url": "https://raw.githubusercontent.com/FGMEMBERS/767-300/2afcefc662fa815fd3a369d23433dddd337e646c/Models/Wings.png"
+      }
+    ],
+    "provenance": "ThirdParty/Expansion/oceania/NOTES.md"
+  },
+  {
+    "id": "b763f-cf6-FDX",
+    "aircraft": "b763f",
+    "code": "FDX",
+    "model": "b763f-cf6",
+    "title": "联邦快递",
+    "english": "FedEx Express",
+    "region": "美洲",
+    "resolution": 4096,
+    "textureSize": [
+      4096,
+      4096
+    ],
+    "texture": "oc-b763f-cf6-FDX-0.png",
+    "textures": [
+      "oc-b763f-cf6-FDX-0.png",
+      "ex-b763-wings.png"
+    ],
+    "engineTexture": null,
+    "special": false,
+    "note": "767-300F · 联邦快递 · 机场场景外观近似",
+    "credit": "Winglight · Oceania series · FGMEMBERS / 767-300",
+    "sources": [
+      {
+        "file": "oc-b763f-cf6-FDX-0.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 218456,
+        "sha256": "0d07730e5cd0408940086ff66c8fb9f0ef4b6657be0848ae72cea0e2a97e213f",
+        "recipe": "scripts/expansion/paint_oceania.py"
+      },
+      {
+        "file": "ex-b763-wings.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 3135880,
+        "sha256": "d16bc45436373f55f21af540105fec68f09d5730352efcfa29e17939d24dcd78",
+        "url": "https://raw.githubusercontent.com/FGMEMBERS/767-300/2afcefc662fa815fd3a369d23433dddd337e646c/Models/Wings.png"
+      }
+    ],
+    "provenance": "ThirdParty/Expansion/oceania/NOTES.md"
+  },
+  {
+    "id": "b763f-cf6-TMN",
+    "aircraft": "b763f",
+    "code": "TMN",
+    "model": "b763f-cf6",
+    "title": "塔斯曼货运航空",
+    "english": "Tasman Cargo Airlines · DHL",
+    "region": "大洋洲",
+    "resolution": 4096,
+    "textureSize": [
+      4096,
+      4096
+    ],
+    "texture": "oc-b763f-cf6-TMN-0.png",
+    "textures": [
+      "oc-b763f-cf6-TMN-0.png",
+      "ex-b763-wings.png"
+    ],
+    "engineTexture": null,
+    "special": false,
+    "note": "767-300F · 塔斯曼货运 DHL 合作涂装 · 机场场景外观近似",
+    "credit": "Winglight · Oceania series · FGMEMBERS / 767-300",
+    "sources": [
+      {
+        "file": "oc-b763f-cf6-TMN-0.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 257912,
+        "sha256": "8c296c7cd86299ebb7f6e03481ab403af8c9d6ba4abd323bb0dfa366421dc781",
+        "recipe": "scripts/expansion/paint_oceania.py"
+      },
+      {
+        "file": "ex-b763-wings.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 3135880,
+        "sha256": "d16bc45436373f55f21af540105fec68f09d5730352efcfa29e17939d24dcd78",
+        "url": "https://raw.githubusercontent.com/FGMEMBERS/767-300/2afcefc662fa815fd3a369d23433dddd337e646c/Models/Wings.png"
+      }
+    ],
+    "provenance": "ThirdParty/Expansion/oceania/NOTES.md"
+  },
+  {
+    "id": "a223-pw1500g-QLK",
+    "aircraft": "a223",
+    "code": "QLK",
+    "model": "a223-pw1500g",
+    "title": "澳航支线",
+    "english": "QantasLink (VH-X4B)",
+    "region": "大洋洲",
+    "resolution": 4096,
+    "textureSize": [
+      4096,
+      4096
+    ],
+    "texture": "oc-a223-pw1500g-QLK-0.png",
+    "textures": [
+      "oc-a223-pw1500g-QLK-0.png",
+      "oc-jet-details.png"
+    ],
+    "engineTexture": null,
+    "special": false,
+    "note": "A220-300 · 标准支线涂装 · 机场场景外观近似",
+    "credit": "Winglight · sriemmanuel787 / FG-Liveries",
+    "sources": [
+      {
+        "file": "oc-a223-pw1500g-QLK-0.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 211477,
+        "sha256": "f8041ccadf9976be4349255343eb44e0afc170bad7d26607694b9d98741ec638",
+        "recipe": "scripts/expansion/paint_oceania.py"
+      },
+      {
+        "file": "oc-jet-details.png",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 23549,
+        "sha256": "fcfbfc9a680748072d2d586fc00682a406a06604e77e0cc5610e6142baa57ef7",
+        "recipe": "scripts/expansion/paint_oceania.py"
+      }
+    ],
+    "provenance": "ThirdParty/Expansion/oceania/NOTES.md"
+  },
+  {
+    "id": "b788-genx-JST",
+    "aircraft": "b788",
+    "code": "JST",
+    "model": "b788-genx",
+    "title": "捷星航空",
+    "english": "Jetstar Airways (VH-VKA)",
+    "region": "大洋洲",
+    "resolution": 8192,
+    "textureSize": [
+      8192,
+      8192
+    ],
+    "texture": "oc-b788-genx-JST-0.png",
+    "textures": [
+      "oc-b788-genx-JST-0.png",
+      "787-8a761a7e2b430a.png",
+      "787-2a8774bd162d54.png"
+    ],
+    "engineTexture": null,
+    "special": false,
+    "note": "787-8 · GEnx-1B · 机场场景外观近似",
+    "credit": "Winglight · IskenderWang / 787-family",
+    "sources": [
+      {
+        "file": "oc-b788-genx-JST-0.png",
+        "size": [
+          8192,
+          8192
+        ],
+        "bytes": 3368805,
+        "sha256": "39064d5d1535b33fbbb1b7fd5f769de51a3c1ed2f4bd4d22065791f7c5c60cd6",
+        "recipe": "scripts/expansion/paint_oceania.py"
+      },
+      {
+        "file": "787-8a761a7e2b430a.png",
+        "url": "https://raw.githubusercontent.com/IskenderWang/787-family/02626b5b659d89b9399943ee167bbb0b46f0c871/Models/wings.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 760726,
+        "sha256": "ce31e2c6fa8cb883c0cbdd3bb9201d18a4bfaa1944d4b579a5978c36b0a563a6"
+      },
+      {
+        "file": "787-2a8774bd162d54.png",
+        "url": "https://raw.githubusercontent.com/IskenderWang/787-family/02626b5b659d89b9399943ee167bbb0b46f0c871/Models/Liveries-engines/GEnx.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 2910905,
+        "sha256": "0c9b0403638681a6f9c246f9c2893853c810fca0a9721dce6288c3b10bd263bb"
+      }
+    ],
+    "provenance": "ThirdParty/Expansion/oceania/NOTES.md"
+  },
+  {
+    "id": "b38m-leap-voz-VOZ",
+    "aircraft": "b38m",
+    "code": "VOZ",
+    "model": "b38m-leap-voz",
+    "title": "维珍澳洲航空",
+    "english": "Virgin Australia (VH-8IA)",
+    "region": "大洋洲",
+    "resolution": 4096,
+    "textureSize": [
+      4096,
+      4096
+    ],
+    "texture": "oc-b38m-leap-voz-VOZ-0.png",
+    "textures": [
+      "oc-b38m-leap-voz-VOZ-0.png"
+    ],
+    "engineTexture": null,
+    "special": false,
+    "note": "737 MAX 8 · LEAP-1B · 机场场景外观近似",
+    "credit": "Winglight · YV3399 / 737-800YV",
+    "sources": [
+      {
+        "file": "oc-b38m-leap-voz-VOZ-0.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 816197,
+        "sha256": "b8e694ee2b6d382733796d8ce1b56421f64befbaf28a727ae2309178e61b61c4",
+        "recipe": "scripts/expansion/paint_oceania.py"
+      }
+    ],
+    "provenance": "ThirdParty/Expansion/oceania/NOTES.md"
+  },
+  {
+    "id": "e190-cf34-QLK",
+    "aircraft": "e190",
+    "code": "QLK",
+    "model": "e190-cf34",
+    "title": "澳航支线",
+    "english": "QantasLink (VH-UZD)",
+    "region": "大洋洲",
+    "resolution": 4096,
+    "textureSize": [
+      4096,
+      2048
+    ],
+    "texture": "oc-e190-cf34-QLK-0.png",
+    "textures": [
+      "oc-e190-cf34-QLK-0.png",
+      "oc-e190-cf34-QLK-1.png",
+      "ex-e190-JTA-cf34.png",
+      "oc-e190-cf34-QLK-3.png",
+      "ex-e190-wing.png",
+      "ex-e190-wing.png"
+    ],
+    "engineTexture": null,
+    "special": false,
+    "note": "E190 · Alliance 代飞涂装 · 机场场景外观近似",
+    "credit": "Winglight · sriemmanuel787 / FG-Liveries",
+    "sources": [
+      {
+        "file": "oc-e190-cf34-QLK-0.png",
+        "size": [
+          4096,
+          2048
+        ],
+        "bytes": 180550,
+        "sha256": "a46fdfa1d3c15a111cabd6ff6c83357539b32949279ae79e8a4503520443ad55",
+        "recipe": "scripts/expansion/paint_oceania.py"
+      },
+      {
+        "file": "oc-e190-cf34-QLK-1.png",
+        "size": [
+          1024,
+          2048
+        ],
+        "bytes": 52438,
+        "sha256": "3fd947eba5efb82745a1cb51c97673a6aee40259a367f88e287867bdb0f6b60d",
+        "recipe": "scripts/expansion/paint_oceania.py"
+      },
+      {
+        "file": "ex-e190-JTA-cf34.png",
+        "url": "https://raw.githubusercontent.com/YV3399/E-jet-family-YV/1338d8f4a3cb884171f7136488e069e219d06611/Models/blank.png",
+        "sha256": "64dba293861a162aa812fa17ed3603539f8263f4e0308db3144b5bfbf201036c",
+        "size": [
+          2048,
+          1024
+        ],
+        "bytes": 79713,
+        "adapted": true
+      },
+      {
+        "file": "oc-e190-cf34-QLK-3.png",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 5339,
+        "sha256": "cb91abbb65613e15fe040fac9dcf0031b2c77f95b48bc2ce8d100b986360adfe",
+        "recipe": "scripts/expansion/paint_oceania.py"
+      },
+      {
+        "file": "ex-e190-wing.png",
+        "url": "https://raw.githubusercontent.com/YV3399/E-jet-family-YV/1338d8f4a3cb884171f7136488e069e219d06611/Models/wing.png",
+        "sha256": "de22d20bec3526d2235a2f8d71ff03d598cf5820cf740835be3d2f5033fd8834",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 601634,
+        "adapted": false
+      },
+      {
+        "file": "ex-e190-wing.png",
+        "url": "https://raw.githubusercontent.com/YV3399/E-jet-family-YV/1338d8f4a3cb884171f7136488e069e219d06611/Models/wing.png",
+        "sha256": "de22d20bec3526d2235a2f8d71ff03d598cf5820cf740835be3d2f5033fd8834",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 601634,
+        "adapted": false
+      }
+    ],
+    "provenance": "ThirdParty/Expansion/oceania/NOTES.md"
+  },
+  {
+    "id": "boeing-RXA",
+    "aircraft": "boeing",
+    "code": "RXA",
+    "model": "boeing",
+    "title": "雷克斯航空",
+    "english": "Rex Regional Express (VH-REX)",
+    "region": "大洋洲",
+    "resolution": 4096,
+    "textureSize": [
+      4096,
+      4096
+    ],
+    "texture": "oc-boeing-RXA-0.png",
+    "textures": [
+      "oc-boeing-RXA-0.png"
+    ],
+    "engineTexture": null,
+    "special": false,
+    "note": "737-800 · 历史涂装 · 机场场景外观近似",
+    "credit": "Winglight · Oceania series",
+    "sources": [
+      {
+        "file": "oc-boeing-RXA-0.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 290812,
+        "sha256": "677d023c05a76f07a563eb59c1a7fb8546185405341bb11629b2c9909b2e8708",
+        "recipe": "scripts/expansion/paint_oceania.py"
+      }
+    ],
+    "provenance": "ThirdParty/Expansion/oceania/NOTES.md"
+  },
+  {
+    "id": "a20n-pw-ANZ",
+    "aircraft": "a20n",
+    "code": "ANZ",
+    "model": "a20n-pw",
+    "title": "新西兰航空",
+    "english": "Air New Zealand (ZK-NHA)",
+    "region": "大洋洲",
+    "resolution": 4096,
+    "textureSize": [
+      4096,
+      4096
+    ],
+    "texture": "oc-a20n-pw-ANZ-0.png",
+    "textures": [
+      "oc-a20n-pw-ANZ-0.png",
+      "ex-a20n-ANA-engine.png",
+      "ex-a20n-Static-Elements.png"
+    ],
+    "engineTexture": null,
+    "special": false,
+    "note": "A320neo · PW1100G · 机场场景外观近似",
+    "credit": "Winglight · sriemmanuel787 / FG-Liveries",
+    "sources": [
+      {
+        "file": "oc-a20n-pw-ANZ-0.png",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 1786183,
+        "sha256": "77ad3ba997e251188daee30b0aba45186c1b603b4d067f5df953f601c11bb1a1",
+        "recipe": "scripts/expansion/paint_oceania.py"
+      },
+      {
+        "file": "ex-a20n-ANA-engine.png",
+        "url": "https://raw.githubusercontent.com/legoboyvdlp/A320-family-liveries/6673dc43d191163c1a4456b3bd7b00ace35f47f6/Liveries/PW-NEO/2k/ANA-engine.png",
+        "sha256": "f579c9b4436e1a70f15917ada1ecc8b91c79d087f91563763ae1acfbc27a617e",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 477173,
+        "sourceFile": "ANA-engine.png",
+        "sourceSHA256": "f579c9b4436e1a70f15917ada1ecc8b91c79d087f91563763ae1acfbc27a617e",
+        "inputSHA256": "f579c9b4436e1a70f15917ada1ecc8b91c79d087f91563763ae1acfbc27a617e",
+        "license": "GPL-2.0-only"
+      },
+      {
+        "file": "ex-a20n-Static-Elements.png",
+        "url": "https://raw.githubusercontent.com/legoboyvdlp/A320-family/fec1ecba767c8fffd145337b27012e89c01e3ade/Models/Fuselage/res/Static-Elements.png",
+        "sha256": "8685bfe5fd628f3ca3bc2b949b4f0e2d6ac8eff480c685ae84728e935ecaefc9",
+        "size": [
+          4096,
+          4096
+        ],
+        "bytes": 1033775,
+        "sourceFile": "Static-Elements.png",
+        "sourceSHA256": "8685bfe5fd628f3ca3bc2b949b4f0e2d6ac8eff480c685ae84728e935ecaefc9",
+        "inputSHA256": "8685bfe5fd628f3ca3bc2b949b4f0e2d6ac8eff480c685ae84728e935ecaefc9",
+        "license": "GPL-2.0-only"
+      }
+    ],
+    "provenance": "ThirdParty/Expansion/oceania/NOTES.md"
+  },
+  {
+    "id": "a21n-pw-acf-ANZ",
+    "aircraft": "a21n",
+    "code": "ANZ",
+    "model": "a21n-pw-acf",
+    "title": "新西兰航空",
+    "english": "Air New Zealand (ZK-NNA)",
+    "region": "大洋洲",
+    "resolution": 4096,
+    "textureSize": [
+      4096,
+      2048
+    ],
+    "texture": "oc-a21n-pw-acf-ANZ-0.png",
+    "textures": [
+      "oc-a21n-pw-acf-ANZ-0.png",
+      "ex-a21n-pw.png",
+      "ex-a21n-wing.png"
+    ],
+    "engineTexture": null,
+    "special": false,
+    "note": "A321neo · PW1100G · ACF · 机场场景外观近似",
+    "credit": "Winglight · sriemmanuel787 / FG-Liveries",
+    "sources": [
+      {
+        "file": "oc-a21n-pw-acf-ANZ-0.png",
+        "size": [
+          4096,
+          2048
+        ],
+        "bytes": 338820,
+        "sha256": "e24810f5d351dcb40c6d1dcac80a0191a3ba8ce174cc0cde797ad7b7ae71d5fa",
+        "recipe": "scripts/expansion/paint_oceania.py"
+      },
+      {
+        "file": "ex-a21n-pw.png",
+        "url": "https://raw.githubusercontent.com/legoboyvdlp/A320-family-liveries/6673dc43d191163c1a4456b3bd7b00ace35f47f6/Liveries/PW-NEO/2k/ANA-engine.png",
+        "sha256": "f579c9b4436e1a70f15917ada1ecc8b91c79d087f91563763ae1acfbc27a617e",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 477173
+      },
+      {
+        "file": "ex-a21n-wing.png",
+        "url": "https://raw.githubusercontent.com/FGMEMBERS/A320neo/2b867a721e2bed334fdc47bfed7ae6d9e55e5004/Models/Wings/res/wings_texture.png",
+        "sha256": "f411574362373f7f898478d0a1bd4553c63b6ce4d1b29371bedbe4c2c8be7aa4",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 867019
+      }
+    ],
+    "provenance": "ThirdParty/Expansion/oceania/NOTES.md"
   }
 ]

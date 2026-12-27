@@ -102,7 +102,7 @@ struct ContentView: View {
                                 VStack(alignment:.leading,spacing:5) {
                                     Text(state.settings.aircraft.maker).font(.system(size:9,weight:.semibold)).tracking(1.2).foregroundStyle(.secondary)
                                     Text(state.settings.aircraft.modelName).font(.system(size:19,weight:.semibold,design:.rounded))
-                                    Text(state.settings.aircraft == .e190 ? "支线客机" : (state.settings.aircraft.isWidebody ? "宽体客机" : "窄体客机")).font(.system(size:10)).foregroundStyle(.secondary)
+                                    Text(state.settings.aircraft.category).font(.system(size:10)).foregroundStyle(.secondary)
                                 }
                                 Spacer()
                                 Image(systemName:"chevron.up.chevron.down").font(.system(size:12,weight:.medium)).foregroundStyle(accent)
